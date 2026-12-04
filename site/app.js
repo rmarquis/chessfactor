@@ -129,6 +129,7 @@ function render() {
     const ids = l.units.flatMap((u) => u.videos);
     return `<a href="#${l.key}" ${!q && route === l.key ? 'aria-current="page"' : ""}>${esc(l.name)}<small>${pct(countWatched(ids), ids.length)}%</small></a>`;
   }).join("") + `<a href="#topics" ${!q && route === "topics" ? 'aria-current="page"' : ""}>Topics</a>`;
+  $("#progress-count").textContent = `${watched.size} lessons watched`;
   const scroll = window.scrollY;
   $("#view").innerHTML = q ? renderSearch(q) : route === "topics" ? renderTopics() : renderLevel(DATA.levels.find((l) => l.key === route));
   window.scrollTo(0, scroll);
@@ -182,6 +183,41 @@ $("#player-done").addEventListener("click", () => {
   watched.add(queue[queuePos]); save();
   const next = queue.slice(queuePos + 1).find((id) => !watched.has(id));
   next ? play(next, queue) : closePlayer();
+});
+/* ---------- export / import ---------- */
+const VIDEO_ID = /^[\w-]{11}$/;
+function flash(msg, isError = false) {
+  const el = $("#progress-msg");
+  el.textContent = msg;
+  el.classList.toggle("error", isError);
+  clearTimeout(flash.t);
+  flash.t = setTimeout(() => (el.textContent = ""), 6000);
+}
+$("#export").addEventListener("click", () => {
+  const data = { app: "chess-learning-paths", version: 1, exported: new Date().toISOString(), watched: [...watched].sort() };
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: "application/json" }));
+  const a = Object.assign(document.createElement("a"), { href: url, download: `chess-paths-progress-${data.exported.slice(0, 10)}.json` });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  flash(`Exported ${watched.size} watched lessons.`);
+});
+$("#import").addEventListener("click", () => $("#import-file").click());
+$("#import-file").addEventListener("change", async (e) => {
+  const file = e.target.files[0];
+  e.target.value = "";
+  if (!file) return;
+  try {
+    const data = JSON.parse(await file.text());
+    const ids = Array.isArray(data) ? data : data?.watched;
+    if (!Array.isArray(ids)) throw new Error("no 'watched' list found");
+    const valid = ids.filter((id) => typeof id === "string" && VIDEO_ID.test(id));
+    const added = valid.filter((id) => !watched.has(id));
+    added.forEach((id) => watched.add(id));
+    save(); render();
+    flash(`Imported ${valid.length} lessons (${added.length} new). Existing progress was kept.`);
+  } catch (err) {
+    flash(`Import failed: ${err.message}`, true);
+  }
 });
 $("#search").addEventListener("input", render);
 window.addEventListener("hashchange", () => { $("#search").value = ""; window.scrollTo(0, 0); render(); });

@@ -19,9 +19,17 @@
   <main id="view" class="wrap"></main>
 
   <footer class="wrap foot">
+    <div class="progress-tools">
+      <strong>Your progress</strong>
+      <span id="progress-count"></span>
+      <button class="ghost" id="export">Export</button>
+      <button class="ghost" id="import">Import…</button>
+      <input type="file" id="import-file" accept=".json,application/json" hidden>
+      <span id="progress-msg" role="status"></span>
+    </div>
     <p>Independent, non-commercial project, not affiliated with ChessFactor. All lessons are hosted on
       <a href="https://www.youtube.com/@Chessfactor" target="_blank" rel="noopener">YouTube</a> and belong to their creators.
-      Progress is stored only in this browser.</p>
+      Progress is stored only in this browser: use Export to back it up or move it to another device.</p>
     <p><span class="badge confirmed">Official unit</span> taken from a ChessFactor unit playlist ·
       <span class="badge inferred">Reconstructed</span> grouped by us from the level playlist and lesson titles ·
       <span class="badge unplaced">Extra</span> level lessons that fit no unit.</p>
