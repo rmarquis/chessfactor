@@ -1,0 +1,141 @@
+"""Build site/data/paths.json and reports/build_report.md from raw/ + curation/paths.toml.
+
+Usage:  uv run scripts/build.py
+"""
+import json
+import re
+import tomllib
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW = ROOT / "raw"
+
+TITLED = re.compile(r"\b(GM|IM|FM|WGM|WIM)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)")
+LEVEL_PL = re.compile(r"^(Beginner|Improver|Intermediate|Advanced) Level \|")
+UNIT_PL = re.compile(r"^(Beginner|Improver|Intermediate|Advanced) - \d+\.Unit")
+
+TOPIC_CATEGORIES = [
+    ("Openings", r"Opening|Gambit|Defense - |Caro-Kann|Ruy|Italian|Sicilian|French|London|Catalan|English|Queen's Gambit|King's Gambit|Tricks and Traps"),
+    ("Endgames", r"Endgame"),
+    ("Tactics & Checkmates", r"Tactic|Checkmate|Mating"),
+    ("Visualization & Calculation", r"Visuali|Calculat|Vision"),
+    ("Strategy & Thinking", r"Strateg|Positional|Prophyla|Decision|Exchanges|Understanding|Essentials|Mastergames|analyze"),
+]
+
+
+def load_raw():
+    playlists = {}
+    for f in (RAW / "playlists").glob("*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        playlists[d["id"]] = {"id": d["id"], "title": d["title"], "videos": [e["id"] for e in d["entries"]]}
+    videos = {}
+    def add(e):
+        v = videos.setdefault(e["id"], {"id": e["id"], "title": e["title"], "duration": e.get("duration"), "views": e.get("view_count")})
+        if v["duration"] is None:
+            v["duration"] = e.get("duration")
+    for e in json.loads((RAW / "channel_videos.json").read_text(encoding="utf-8"))["entries"]:
+        add(e)
+    for f in (RAW / "playlists").glob("*.json"):
+        for e in json.loads(f.read_text(encoding="utf-8"))["entries"]:
+            add(e)
+    for v in videos.values():
+        m = TITLED.search(v["title"])
+        v["coach"] = f"{m.group(1)} {m.group(2)}" if m else None
+    return playlists, videos
+
+
+def main():
+    playlists, videos = load_raw()
+    cur = tomllib.loads((ROOT / "curation" / "paths.toml").read_text(encoding="utf-8"))
+    problems, used = [], Counter()
+    levels_out = []
+
+    for lvl in cur["level"]:
+        units_out = []
+        for u in lvl["unit"]:
+            ids = playlists[u["playlist"]]["videos"] if "playlist" in u else u["videos"]
+            for vid in ids:
+                if vid not in videos:
+                    problems.append(f"{lvl['name']} / {u['title']}: unknown video id {vid}")
+                used[vid] += 1
+            units_out.append({
+                "number": u.get("number"), "title": u["title"], "status": u["status"],
+                "source_playlist": u.get("playlist"), "note": u.get("note"),
+                "videos": [vid for vid in ids if vid in videos],
+            })
+        levels_out.append({"key": lvl["key"], "name": lvl["name"], "rating": lvl["rating"],
+                           "source_playlist": lvl["playlist"], "units": units_out})
+
+    # Every video of a level playlist should be placed somewhere in that level.
+    coverage = []
+    for lvl, lo in zip(cur["level"], levels_out):
+        placed = {v for u in lo["units"] for v in u["videos"]}
+        lp = playlists[lvl["playlist"]]["videos"]
+        missing = [v for v in lp if v not in placed]
+        extra = len(placed - set(lp))
+        coverage.append((lvl["name"], len(lp), len(lp) - len(missing), extra, missing))
+        for v in missing:
+            problems.append(f"{lvl['name']} level playlist video not placed: {v} {videos[v]['title']}")
+
+    for vid, n in used.items():
+        if n > 1:
+            problems.append(f"video used in {n} units: {vid} {videos[vid]['title']}")
+
+    # Topic tracks: every other playlist, as-is.
+    topics = []
+    for p in sorted(playlists.values(), key=lambda p: p["title"]):
+        if LEVEL_PL.match(p["title"]) or UNIT_PL.match(p["title"]):
+            continue
+        cat = next((c for c, rx in TOPIC_CATEGORIES if re.search(rx, p["title"], re.I)), "Other")
+        if p["title"] == "Livestreams":
+            cat = "Livestreams"
+        topics.append({"id": p["id"], "title": p["title"], "category": cat, "videos": p["videos"]})
+
+    referenced = {v for lo in levels_out for u in lo["units"] for v in u["videos"]} | {v for t in topics for v in t["videos"]}
+    out = {
+        "source": "https://www.youtube.com/@Chessfactor",
+        "levels": levels_out,
+        "topics": topics,
+        "videos": {vid: videos[vid] for vid in sorted(referenced)},
+        "unlisted_in_playlists": sorted(set(videos) - referenced),
+    }
+    (ROOT / "site" / "data").mkdir(parents=True, exist_ok=True)
+    (ROOT / "site" / "data" / "paths.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # Report
+    L = ["# Build report", ""]
+    L += ["| Level | Units (confirmed / inferred / extra) | Videos in path | Level playlist covered | Added beyond level playlist |",
+          "|---|---|---|---|---|"]
+    for lo, (name, n, cov, extra, _) in zip(levels_out, coverage):
+        st = Counter(u["status"] for u in lo["units"])
+        nv = sum(len(u["videos"]) for u in lo["units"])
+        L.append(f"| {name} | {st['confirmed']} / {st['inferred']} / {st['unplaced']} | {nv} | {cov}/{n} | {extra} |")
+    L += ["", f"Topic tracks: {len(topics)} playlists, categories: " + ", ".join(f"{c} ({n})" for c, n in Counter(t['category'] for t in topics).most_common()),
+          f"Catalog: {len(videos)} videos; {len(out['unlisted_in_playlists'])} are in no path and no playlist.", ""]
+    for lo in levels_out:
+        L += [f"## {lo['name']} ({lo['rating']})", ""]
+        for u in lo["units"]:
+            num = f"Unit {u['number']}" if u["number"] else "Unit ?"
+            L.append(f"### {num}: {u['title']} — *{u['status']}*")
+            if u["note"]:
+                L.append(f"> {u['note']}")
+            L.append("")
+            for i, vid in enumerate(u["videos"], 1):
+                v = videos[vid]
+                L.append(f"{i}. [{v['title']}](https://youtu.be/{vid})")
+            L.append("")
+    L += ["## Videos in no playlist and no path", ""]
+    L += [f"- [{videos[v]['title']}](https://youtu.be/{v})" for v in sorted(out["unlisted_in_playlists"], key=lambda v: videos[v]["title"])]
+    L += ["", "## Problems", ""] + ([f"- {p}" for p in problems] or ["None."])
+    (ROOT / "reports").mkdir(exist_ok=True)
+    (ROOT / "reports" / "build_report.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+    print("\n".join(L[:8]))
+    print(f"\n{len(problems)} problems")
+    for p in problems:
+        print("  -", p)
+
+
+if __name__ == "__main__":
+    main()

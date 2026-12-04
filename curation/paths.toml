@@ -1,0 +1,419 @@
+# Chessfactor learning paths — curation source of truth.
+#
+# Each [[level.unit]] is either:
+#   status = "confirmed"  -> taken verbatim (content + order) from an official "<Level> - N.Unit: ..." playlist
+#   status = "inferred"   -> reconstructed by us from the level playlist + title/series analysis
+#
+# Display order = order in this file. Confirmed units sit at their known number; inferred units
+# fill the gaps in a best-guess pedagogical order (the level playlists are in release order,
+# round-robin across units, so they do not reveal the original unit order).
+#
+# Video IDs are YouTube IDs. Titles in comments are for humans only; the build reads titles from raw/.
+
+[[level]]
+key = "beginner"
+name = "Beginner"
+rating = "1000+"
+playlist = "PL9RQPxG_e-LkKfDgKp5AVNcW5cppg-7ZW"
+
+  [[level.unit]]
+  number = 1
+  title = "Board Vision and Visualization"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LnpifIOcQKEgoVCuwBTmlIU"
+
+  [[level.unit]]
+  number = 2
+  title = "Basic Tactics - Part I"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-Lmllo_8Za-d6RpjBFJmrdCV"
+
+  [[level.unit]]
+  number = 3
+  title = "Opening Principles"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LlcpwD2uKdmypPhayspKGJf"
+
+  [[level.unit]]
+  number = 4
+  title = "Basic Planning"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-Ll8xvI8LkyedJ3ozT5eYqxF"
+
+  [[level.unit]]
+  number = 5
+  title = "Piece Improvement"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LlqmhPXmeD0L0bNtpmoT706"
+
+  [[level.unit]]
+  number = 6
+  title = "Basic Strategy"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LkPg_Y3jd5D5Nv5_NC4ziTn"
+
+  [[level.unit]]
+  number = 7
+  title = "Basic Attack and Defense"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LmZg8Z88FcKUrU_4OK5-B0o"
+
+  [[level.unit]]
+  number = 8
+  title = "Basic Tactics - Part II"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LlxJBUh3iCGazt485gXzefK"
+
+  [[level.unit]]
+  number = 9
+  title = "Pawn Endgame Principles"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LnTJZ1g3gkUVCQsM9-cAh4w"
+
+  [[level.unit]]
+  number = 10
+  title = "Introduction to Sacrifices"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA"
+
+  [[level.unit]]
+  title = "Fundamental Rook Endgames"
+  status = "inferred"
+  note = "First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', all tagged Beginner Level; 8 of them are in the Beginner level playlist."
+  videos = [
+    "FXxgPK5AceU", # Learn the Philidor Position
+    "7-LUSW1HX-w", # Learn the Lucena Position
+    "xB_fuTcVVv0", # The Long Side/Short Side Principle
+    "QUrqG-uAsFQ", # Don't miss this important Rook Endgame Technique
+    "obP_UDIlQv0", # How the Skewer can decide your Rook Endgame
+    "4tCcgI51lXE", # Know your Rook Endgame Technique
+    "aWC4OawZxks", # Improve your Endgame Play with this instructive Mastergame
+    "jJpyixzzL2w", # Rook Endgame with Doubled Pawns
+    "LotvVXXTNxk", # Vancura Position
+  ]
+
+  [[level.unit]]
+  title = "Extra lessons"
+  status = "unplaced"
+  note = "In the Beginner level playlist but in no unit playlist."
+  videos = [
+    "uhQhasudq9M", # The most important Mating Patterns in Chess (Kavutskiy)
+    "fkFXB2V3SY8", # Key Squares in K+P Endgames Part 1 (Parts 2-3 are in the Improver level playlist)
+  ]
+
+[[level]]
+key = "improver"
+name = "Improver"
+rating = "1200+"
+playlist = "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D"
+
+  [[level.unit]]
+  title = "Attack & Defense: Tactical Patterns"
+  status = "inferred"
+  videos = [
+    "wkh7EctA7os", # Must-Know Tactical Patterns (Ostrovskiy)
+    "mgPd0OiiCTk", # How to Attack Pinned Pieces (Ostrovskiy)
+  ]
+
+  [[level.unit]]
+  number = 5
+  title = "Tactical Patterns"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LmUT9DTUTh_oHPaQx_YfyBZ"
+
+  [[level.unit]]
+  number = 7
+  title = "Rooks on Open Files"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LlZyd3ACjLtt48mMFZOz9hS"
+
+  [[level.unit]]
+  number = 8
+  title = "Logical Play - Move by Move"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LmXBPqMoD5CqEvFQxu2jJtq"
+
+  [[level.unit]]
+  title = "Diagonals and Batteries"
+  status = "inferred"
+  videos = [
+    "ASsVjtTFdHA", # Attacks on the Long Diagonal
+    "XUoIT4WAw1E", # How to exploit Diagonals in the Middlegame
+    "p8xlK_Enz54", # The Powerful Queen and Bishop Battery
+  ]
+
+  [[level.unit]]
+  title = "Imbalances and Material"
+  status = "inferred"
+  videos = [
+    "O8arEwebHSs", # Static Imbalances
+    "QosucU86QHM", # Dynamic Imbalances
+    "SqSzZe5D-H0", # Don't always stick to the Point System
+    "0-ouahZH8X4", # How to convert a Material Advantage
+  ]
+
+  [[level.unit]]
+  title = "Pawn Structures"
+  status = "inferred"
+  note = "DqtVyF8fGW0 is tagged Improver Level but missing from the level playlist."
+  videos = [
+    "N3z5hSdoYCw", # Introduction to Hanging Pawns
+    "DqtVyF8fGW0", # How to play against Hanging Pawns (Improver Level)
+    "5tiZWfT91eE", # Winning with Hanging Pawns
+    "imajFZUX9hY", # A winning Strategy against a weak Isolated Pawn
+    "ULKs5mrtHUk", # Best Ways to attack Pawn Chains
+    "lVcvValRBg4", # Typical Situations that make the Bishop bad
+  ]
+
+  [[level.unit]]
+  number = 12
+  title = "Controlling the Center"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LlYBc9JmpQhM628GyJ7_dZE"
+
+  [[level.unit]]
+  number = 13
+  title = "Evaluation of the Position"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LkRNT2o2zZVIGVZO8sgxu01"
+
+  [[level.unit]]
+  title = "Attacking the King"
+  status = "inferred"
+  videos = [
+    "8BjDrovds3g", # Basic attacking Concepts against the castled King
+    "zc9IDdRvMlY", # Basic attacking Concepts against the uncastled King
+  ]
+
+  [[level.unit]]
+  title = "King & Pawn Endgame Technique"
+  status = "inferred"
+  note = "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson."
+  videos = [
+    "xBdlgd0utis", # Key Squares Part 2
+    "uqEBlcEvwRs", # Key Squares Part 3
+    "UWVKBx3Sl1w", # When to convert into a King & Pawn Endgame
+  ]
+
+  [[level.unit]]
+  title = "Extra lessons"
+  status = "unplaced"
+  videos = [
+    "MNhVWYLXmVw", # How to defend in a very active Way
+  ]
+
+[[level]]
+key = "intermediate"
+name = "Intermediate"
+rating = "1400+"
+playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
+
+  [[level.unit]]
+  title = "Passed Pawns: Queen vs Pawn and Fortresses"
+  status = "inferred"
+  note = "rNeNDNYf96I and xMyWyR9tGkY are tagged Intermediate Level but missing from the level playlist."
+  videos = [
+    "fKomhFOMVRA", # How to stop the Passed Pawn | Queen vs Pawn
+    "rNeNDNYf96I", # How to Stop Central Pawns from Promotion
+    "xMyWyR9tGkY", # Winning Techniques to Stop the Outside Passed Pawns
+    "k8yZE4p0arw", # How to build a Fortress
+  ]
+
+  [[level.unit]]
+  title = "Defense & Counterattack"
+  status = "inferred"
+  note = "Series completed from the channel: Methods of Defense Part 2, Counterattack Part 1, Active Counterplay Part 2 etc. were not in the level playlist."
+  videos = [
+    "EshtOF41oX0", # Most common Methods of Defense
+    "6Y1TpppMzrM", # Must-Know Methods of Defense Part 1
+    "cH5i0_LvCqU", # Must-Know Methods of Defense Part 2
+    "P5wncBtmFnY", # Must-Know Methods of Defense Part 3
+    "NK8kmdw4MWM", # Understand the main Weaknesses of your own Position
+    "lsYzXZHLPk0", # Reduce the Pressure with Active Defense
+    "UmdyTX5yzQc", # Counterattack Part 1
+    "qIcPZlIeRDo", # Active Counterplay Part 2
+  ]
+
+  [[level.unit]]
+  title = "Learning from Master Games"
+  status = "inferred"
+  videos = [
+    "06oe9mIWBaE", # Think like a Grandmaster | Uhlmann vs Portisch
+    "07B27D_iL2U", # Exploiting Weaknesses | Capablanca - Yates
+    "eXOc9nkBNf8", # IQP Masterpiece | Karpov vs Kasparov
+    "Fx3_D72LATg", # How to play against Weak Squares | Karpov - Polgar
+    "DZK0ptceLqw", # Masterpiece on Weak Squares | Capablanca - Mieses (not in level playlist)
+    "x7Dk7qSPSQ8", # Good vs bad Minor Piece | Karpov vs Polgar
+  ]
+
+  [[level.unit]]
+  title = "Pawn Structures: Wedges and Doubled Pawns"
+  status = "inferred"
+  videos = [
+    "dcQUiEFHFsY", # The Pawn Wedge
+    "NBJOF2rAW-A", # Doubled Pawns in the Center
+    "7pkRdOdFL18", # How Magnus Carlsen used Doubled Pawns
+  ]
+
+  [[level.unit]]
+  title = "The Bishop Pair"
+  status = "inferred"
+  videos = [
+    "PaSbzqI5Yko", # The Advantage of the Bishop Pair
+    "EofHh4cNFRE", # Power of the Bishop Pair - Restricting Mobility
+    "L9USYS0sles", # How the Bishop Pair can decide the Game
+    "9TKtJNUMztI", # The ineffective Bishop Pair (Shankland)
+  ]
+
+  [[level.unit]]
+  title = "Bishop Endgames"
+  status = "inferred"
+  videos = [
+    "YDd3w4Tkkgs", # Opposite Colored Bishops Endgames
+    "Qp1UIGS9Waw", # Connected Passed Pawns in Bishop Endgames
+    "U37aZeUnjYA", # Same Colored Bishops Endgame Part 1
+    "npmH5jE95L0", # Same Colored Bishops Endgame Part 2
+    "cFjWAgENPds", # The important short Diagonal in same colored Bishop Endgames
+  ]
+
+  [[level.unit]]
+  number = 7
+  title = "Attacking Strategies"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LlSbIl3oLJaUGFOOk8MvPuZ"
+
+  [[level.unit]]
+  number = 8
+  title = "Strategic Exchanges"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LkcVnVrPI7FvtzraPWrgrzj"
+
+  [[level.unit]]
+  title = "Maneuvering and Development"
+  status = "inferred"
+  videos = [
+    "e8vRsqXR4H4", # Finding the best Squares with Maneuvering (Shankland)
+    "UEk4UTmcgrg", # How to use Lead in Development (Part 1)
+    "zY6lTSyHhgA", # How to use Lead in Development Part 2
+    "b1Gcg0Ua_Mk", # Crushing the Opponent with Lead in Development
+  ]
+
+  [[level.unit]]
+  title = "Open Files"
+  status = "inferred"
+  videos = [
+    "dRhK33nr5ok", # Open- & Semi-Open Files
+    "SNlgM5k4srQ", # When is the right Moment to create an Open File
+    "wRUtoUUtX-8", # Mamedyarov vs Svidler
+  ]
+
+  [[level.unit]]
+  title = "Space Advantage"
+  status = "inferred"
+  videos = [
+    "eX0VWt3yVAY", # How to play with Space Advantage Part 1 (Lenderman)
+    "M4EsxpF7jlw", # Part 2
+  ]
+
+[[level]]
+key = "advanced"
+name = "Advanced"
+rating = "1600+"
+playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
+
+  [[level.unit]]
+  title = "Isolated and Hanging Pawns"
+  status = "inferred"
+  videos = [
+    "oBsW9tOxwpE", # How to play Isolated Pawn Positions
+    "QPnjrAYn3-8", # How to play with Isolated Pawns
+    "JUcLnAkTOPc", # How to play against Isolated Pawns
+    "UvqBIkQGYqQ", # How to play with Hanging Pawns
+    "rO_orT6HlcM", # How to play against Hanging Pawns Part 1
+    "kapIGFyyN6U", # How to play against Hanging Pawns Part 2
+  ]
+
+  [[level.unit]]
+  title = "Bishop vs Knight"
+  status = "inferred"
+  videos = [
+    "eYU9W94_MAw", # The Advantages of a Bishop against a Knight
+    "ufB2Y2t2J8g", # The Bishop is better than the Knight
+    "2LX0crMn4wU", # When the Knight dominates the Bishop
+    "FbaW0F1UITI", # How to play with equal Minor Pieces
+    "7ychSSEowbo", # Which is the superior Minor Piece
+  ]
+
+  [[level.unit]]
+  title = "Pawn Chains and Pawn Storms"
+  status = "inferred"
+  videos = [
+    "6_togi2fgfU", # Understanding Pawn Chains in the French
+    "JGtvMx3RJS4", # Meaning of the Pawn Chain in the French
+    "dWBt7JPbezk", # Pawn Storms in the French
+    "BzTXK3dEILc", # Pawn Storms in the KID
+    "uQgJdOoCvVc", # Pawn Storms in the Sicilian
+  ]
+
+  [[level.unit]]
+  title = "Pawn Levers"
+  status = "inferred"
+  videos = [
+    "oEO6LhFx0p8", # Understanding Pawn Levers
+    "pTaYHp59vtA", # Disadvantages of Pawn Levers
+    "fLpTz1fIAlg", # Prophylaxis against Pawn Levers
+  ]
+
+  [[level.unit]]
+  title = "Sacrifices and Material Imbalances"
+  status = "inferred"
+  videos = [
+    "1znot5jv1Lw", # When to sacrifice a Pawn? (Naiditsch)
+    "mWqBmxcOBOM", # Decisive Attack with a Pawn Sacrifice (Naiditsch)
+    "5clSsdl8dB4", # Material Imbalances in the Gruenfeld (Sokolov)
+    "jOdER9yAsug", # A very risky Queen Sacrifice (Sokolov)
+    "hAbculqJpqk", # Exchange Sacrifice in the Nimzo-Indian
+  ]
+
+  [[level.unit]]
+  number = 6
+  title = "Carlsbad Structure"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54"
+
+  [[level.unit]]
+  title = "Endgame Strategy"
+  status = "inferred"
+  videos = [
+    "3WNAV8ettuQ", # The Role of the active King (Ernst)
+    "gFbY7vztHkc", # How the active King decides the Endgame
+    "l-IdRQ0O0jo", # Do not hurry in the Endgame
+    "qM27JxB1tlY", # The Principle of Two Weaknesses
+    "QvFEuakb8xc", # Space Advantage in the Endgame
+  ]
+
+  [[level.unit]]
+  title = "Practical Rook Endgames"
+  status = "inferred"
+  note = "Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'."
+  videos = [
+    "ROHaSIps0ws", # Remember the Cheron Position
+    "8b5ubMi75w0", # Important Cheron Positions
+    "sWSsS8eU2Pw", # Attack both Flanks (Rook Endgame Principles)
+    "dltD8cXE54A", # Activate your King (Part 2)
+    "vqmP0Ry68AY", # Rook behind the passed Pawn (Part 3)
+    "HFayM0nahLI", # Analyzing my best Rook Endgame
+  ]
+
+  [[level.unit]]
+  number = 9
+  title = "Chess Structures - The KID"
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR"
+
+  [[level.unit]]
+  title = "Extra lessons"
+  status = "unplaced"
+  videos = [
+    "cvyZwkECjX8", # How powerful Outposts can decide the Game (Lenderman)
+  ]

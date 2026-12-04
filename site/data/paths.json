@@ -1,0 +1,4976 @@
+{
+ "source": "https://www.youtube.com/@Chessfactor",
+ "levels": [
+  {
+   "key": "beginner",
+   "name": "Beginner",
+   "rating": "1000+",
+   "source_playlist": "PL9RQPxG_e-LkKfDgKp5AVNcW5cppg-7ZW",
+   "units": [
+    {
+     "number": 1,
+     "title": "Board Vision and Visualization",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LnpifIOcQKEgoVCuwBTmlIU",
+     "note": null,
+     "videos": [
+      "26V4St2HRP4",
+      "PdmUX2qC5lY",
+      "Iu1f7axtccQ",
+      "AYy2A6HIcU0",
+      "hKZTX8ccOyc",
+      "6w-f16kVz6k",
+      "OWUcrOUadzU",
+      "CH35UUydilY"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Basic Tactics - Part I",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-Lmllo_8Za-d6RpjBFJmrdCV",
+     "note": null,
+     "videos": [
+      "ix_p9sb7mRs",
+      "_iQDhRW9ibg",
+      "BvBKMc_cbaM",
+      "xYOTwOHbVD8",
+      "AefKB19ieFM",
+      "B8XnjFUc8b0",
+      "xnwdcHSvMC8",
+      "pfLz5LtKyVc",
+      "c79gSdgsMBU"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Opening Principles",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LlcpwD2uKdmypPhayspKGJf",
+     "note": null,
+     "videos": [
+      "gpsZAim-mYc",
+      "6mDzYUE_zqo",
+      "c_8_1hXe3JA",
+      "-fBt-is6tAU",
+      "FyvJMCDeeT4"
+     ]
+    },
+    {
+     "number": 4,
+     "title": "Basic Planning",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-Ll8xvI8LkyedJ3ozT5eYqxF",
+     "note": null,
+     "videos": [
+      "ZTNO5R_u4Bw",
+      "BZq7th4wPMg",
+      "UXuxyQdxmp0",
+      "k7A2IE73tX8",
+      "_VNtVAFlSwI",
+      "PzmTEz2hlak",
+      "sABw7tJehZg",
+      "gOFE9H5fKo4",
+      "mfSim0-kmfk"
+     ]
+    },
+    {
+     "number": 5,
+     "title": "Piece Improvement",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LlqmhPXmeD0L0bNtpmoT706",
+     "note": null,
+     "videos": [
+      "6e62CjY4B6A",
+      "oxUuBCBlIdI",
+      "UEeSu6FVYJ4",
+      "AHxYF6Fsc9M",
+      "5w3WtMFwApQ",
+      "fbK-1iHOx30",
+      "KoClhMkqXcs"
+     ]
+    },
+    {
+     "number": 6,
+     "title": "Basic Strategy",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LkPg_Y3jd5D5Nv5_NC4ziTn",
+     "note": null,
+     "videos": [
+      "C5WDfEcKaMw",
+      "XPpwG8gGqco",
+      "kFq2PmJAHRs",
+      "s4gVs7NR63k",
+      "RpVvAwMBucw"
+     ]
+    },
+    {
+     "number": 7,
+     "title": "Basic Attack and Defense",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LmZg8Z88FcKUrU_4OK5-B0o",
+     "note": null,
+     "videos": [
+      "0uLqej7UkrY",
+      "jOefd1mbKjQ",
+      "agvA8NKa-Kw"
+     ]
+    },
+    {
+     "number": 8,
+     "title": "Basic Tactics - Part II",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LlxJBUh3iCGazt485gXzefK",
+     "note": null,
+     "videos": [
+      "GAca-mJFRo0",
+      "hr4NwH_CQgE",
+      "Djsduvpk2Sw",
+      "JaarusbXpJQ",
+      "vWjh4SxZEeg",
+      "4Wlx1_i1W-c",
+      "18e4AgaSrU8"
+     ]
+    },
+    {
+     "number": 9,
+     "title": "Pawn Endgame Principles",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LnTJZ1g3gkUVCQsM9-cAh4w",
+     "note": null,
+     "videos": [
+      "8Blu4IQ8fEA",
+      "XLOzK5gnjwI",
+      "w4h8NyziiyE"
+     ]
+    },
+    {
+     "number": 10,
+     "title": "Introduction to Sacrifices",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA",
+     "note": null,
+     "videos": [
+      "RABEMps2rUM",
+      "dSzNFadG9JU",
+      "nWIRbcFgh8A",
+      "J67FakCQ878",
+      "Upy5pGBZC2k"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Fundamental Rook Endgames",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": "First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', all tagged Beginner Level; 8 of them are in the Beginner level playlist.",
+     "videos": [
+      "FXxgPK5AceU",
+      "7-LUSW1HX-w",
+      "xB_fuTcVVv0",
+      "QUrqG-uAsFQ",
+      "obP_UDIlQv0",
+      "4tCcgI51lXE",
+      "aWC4OawZxks",
+      "jJpyixzzL2w",
+      "LotvVXXTNxk"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Extra lessons",
+     "status": "unplaced",
+     "source_playlist": null,
+     "note": "In the Beginner level playlist but in no unit playlist.",
+     "videos": [
+      "uhQhasudq9M",
+      "fkFXB2V3SY8"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "improver",
+   "name": "Improver",
+   "rating": "1200+",
+   "source_playlist": "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D",
+   "units": [
+    {
+     "number": null,
+     "title": "Attack & Defense: Tactical Patterns",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "wkh7EctA7os",
+      "mgPd0OiiCTk"
+     ]
+    },
+    {
+     "number": 5,
+     "title": "Tactical Patterns",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LmUT9DTUTh_oHPaQx_YfyBZ",
+     "note": null,
+     "videos": [
+      "fRKLAJ0YF-s",
+      "ppoYhW9xhyc",
+      "spMQR31h0-0",
+      "ndt60qkWfZ4",
+      "1ai_OykU0R0",
+      "_xRGqPpI6iE",
+      "NTiNg6h9p3c",
+      "mcXv9M_ZNHc",
+      "P9i_cSdhTto",
+      "Dya-5vqurR4",
+      "boRy4bvM-F0"
+     ]
+    },
+    {
+     "number": 7,
+     "title": "Rooks on Open Files",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LlZyd3ACjLtt48mMFZOz9hS",
+     "note": null,
+     "videos": [
+      "5QtdrkAt4hI",
+      "UGNR3nA6tNc",
+      "qOBtOecnubE",
+      "4dvEZvipOC4"
+     ]
+    },
+    {
+     "number": 8,
+     "title": "Logical Play - Move by Move",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LmXBPqMoD5CqEvFQxu2jJtq",
+     "note": null,
+     "videos": [
+      "9ptbztQBxRA",
+      "78LcnqlzGHk"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Diagonals and Batteries",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "ASsVjtTFdHA",
+      "XUoIT4WAw1E",
+      "p8xlK_Enz54"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Imbalances and Material",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "O8arEwebHSs",
+      "QosucU86QHM",
+      "SqSzZe5D-H0",
+      "0-ouahZH8X4"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Pawn Structures",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": "DqtVyF8fGW0 is tagged Improver Level but missing from the level playlist.",
+     "videos": [
+      "N3z5hSdoYCw",
+      "DqtVyF8fGW0",
+      "5tiZWfT91eE",
+      "imajFZUX9hY",
+      "ULKs5mrtHUk",
+      "lVcvValRBg4"
+     ]
+    },
+    {
+     "number": 12,
+     "title": "Controlling the Center",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LlYBc9JmpQhM628GyJ7_dZE",
+     "note": null,
+     "videos": [
+      "aQtKjqC_htI",
+      "1VrQem7XnQk",
+      "EV-R-u0277Y",
+      "aH8bxdYs_pA",
+      "LgAxCVx3JrI"
+     ]
+    },
+    {
+     "number": 13,
+     "title": "Evaluation of the Position",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LkRNT2o2zZVIGVZO8sgxu01",
+     "note": null,
+     "videos": [
+      "HI8oS-NQp0A",
+      "fwm1oErWoqQ",
+      "ZrnNZwbdxRI",
+      "Pn3XpW06qIw",
+      "UAaBFgwoOzk"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Attacking the King",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "8BjDrovds3g",
+      "zc9IDdRvMlY"
+     ]
+    },
+    {
+     "number": null,
+     "title": "King & Pawn Endgame Technique",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson.",
+     "videos": [
+      "xBdlgd0utis",
+      "uqEBlcEvwRs",
+      "UWVKBx3Sl1w"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Extra lessons",
+     "status": "unplaced",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "MNhVWYLXmVw"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "intermediate",
+   "name": "Intermediate",
+   "rating": "1400+",
+   "source_playlist": "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN",
+   "units": [
+    {
+     "number": null,
+     "title": "Passed Pawns: Queen vs Pawn and Fortresses",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": "rNeNDNYf96I and xMyWyR9tGkY are tagged Intermediate Level but missing from the level playlist.",
+     "videos": [
+      "fKomhFOMVRA",
+      "rNeNDNYf96I",
+      "xMyWyR9tGkY",
+      "k8yZE4p0arw"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Defense & Counterattack",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": "Series completed from the channel: Methods of Defense Part 2, Counterattack Part 1, Active Counterplay Part 2 etc. were not in the level playlist.",
+     "videos": [
+      "EshtOF41oX0",
+      "6Y1TpppMzrM",
+      "cH5i0_LvCqU",
+      "P5wncBtmFnY",
+      "NK8kmdw4MWM",
+      "lsYzXZHLPk0",
+      "UmdyTX5yzQc",
+      "qIcPZlIeRDo"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Learning from Master Games",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "06oe9mIWBaE",
+      "07B27D_iL2U",
+      "eXOc9nkBNf8",
+      "Fx3_D72LATg",
+      "DZK0ptceLqw",
+      "x7Dk7qSPSQ8"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Pawn Structures: Wedges and Doubled Pawns",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "dcQUiEFHFsY",
+      "NBJOF2rAW-A",
+      "7pkRdOdFL18"
+     ]
+    },
+    {
+     "number": null,
+     "title": "The Bishop Pair",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "PaSbzqI5Yko",
+      "EofHh4cNFRE",
+      "L9USYS0sles",
+      "9TKtJNUMztI"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Bishop Endgames",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "YDd3w4Tkkgs",
+      "Qp1UIGS9Waw",
+      "U37aZeUnjYA",
+      "npmH5jE95L0",
+      "cFjWAgENPds"
+     ]
+    },
+    {
+     "number": 7,
+     "title": "Attacking Strategies",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LlSbIl3oLJaUGFOOk8MvPuZ",
+     "note": null,
+     "videos": [
+      "4RAOwpjpWmk",
+      "_2LsiedYuuo",
+      "TmB6Pg-7KI0",
+      "LmEZzUaMLDo",
+      "UFDyNgkIFuw",
+      "avlhIPJvKv0",
+      "uXUgL0Z5h7o",
+      "QOH4arFPn-k"
+     ]
+    },
+    {
+     "number": 8,
+     "title": "Strategic Exchanges",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LkcVnVrPI7FvtzraPWrgrzj",
+     "note": null,
+     "videos": [
+      "9ZZ82siUKUU",
+      "ja0uiAdwlQo",
+      "CNDhCqId5ik",
+      "6cu8svOU0Jw"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Maneuvering and Development",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "e8vRsqXR4H4",
+      "UEk4UTmcgrg",
+      "zY6lTSyHhgA",
+      "b1Gcg0Ua_Mk"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Open Files",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "dRhK33nr5ok",
+      "SNlgM5k4srQ",
+      "wRUtoUUtX-8"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Space Advantage",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "eX0VWt3yVAY",
+      "M4EsxpF7jlw"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "advanced",
+   "name": "Advanced",
+   "rating": "1600+",
+   "source_playlist": "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3",
+   "units": [
+    {
+     "number": null,
+     "title": "Isolated and Hanging Pawns",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "oBsW9tOxwpE",
+      "QPnjrAYn3-8",
+      "JUcLnAkTOPc",
+      "UvqBIkQGYqQ",
+      "rO_orT6HlcM",
+      "kapIGFyyN6U"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Bishop vs Knight",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "eYU9W94_MAw",
+      "ufB2Y2t2J8g",
+      "2LX0crMn4wU",
+      "FbaW0F1UITI",
+      "7ychSSEowbo"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Pawn Chains and Pawn Storms",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "6_togi2fgfU",
+      "JGtvMx3RJS4",
+      "dWBt7JPbezk",
+      "BzTXK3dEILc",
+      "uQgJdOoCvVc"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Pawn Levers",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "oEO6LhFx0p8",
+      "pTaYHp59vtA",
+      "fLpTz1fIAlg"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Sacrifices and Material Imbalances",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "1znot5jv1Lw",
+      "mWqBmxcOBOM",
+      "5clSsdl8dB4",
+      "jOdER9yAsug",
+      "hAbculqJpqk"
+     ]
+    },
+    {
+     "number": 6,
+     "title": "Carlsbad Structure",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54",
+     "note": null,
+     "videos": [
+      "0FVrbaMszUc",
+      "kA0AkVCjoDI",
+      "RnGrkMI7bc0",
+      "P3lXLFhBTgM",
+      "1hIfpEXXMyw",
+      "0VO0ax3BO6I"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Endgame Strategy",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "3WNAV8ettuQ",
+      "gFbY7vztHkc",
+      "l-IdRQ0O0jo",
+      "qM27JxB1tlY",
+      "QvFEuakb8xc"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Practical Rook Endgames",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": "Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'.",
+     "videos": [
+      "ROHaSIps0ws",
+      "8b5ubMi75w0",
+      "sWSsS8eU2Pw",
+      "dltD8cXE54A",
+      "vqmP0Ry68AY",
+      "HFayM0nahLI"
+     ]
+    },
+    {
+     "number": 9,
+     "title": "Chess Structures - The KID",
+     "status": "confirmed",
+     "source_playlist": "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR",
+     "note": null,
+     "videos": [
+      "hRP6mz7IIFY",
+      "wwFuimTfsNk",
+      "nBUeNeIZoss",
+      "DLt_l9BsDu4",
+      "jNGmSgoAQZc",
+      "IlzJvoyms9E"
+     ]
+    },
+    {
+     "number": null,
+     "title": "Extra lessons",
+     "status": "unplaced",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "cvyZwkECjX8"
+     ]
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "PL9RQPxG_e-LlGO4FHVMxvCi73oDp1NrpP",
+   "title": "Advanced Positional Play",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "eYU9W94_MAw",
+    "ufB2Y2t2J8g",
+    "2LX0crMn4wU",
+    "7ychSSEowbo",
+    "FbaW0F1UITI",
+    "YBfrzBIAHv8",
+    "iRvNuhZLMNc",
+    "B-e1sjjCkos",
+    "iU1NoMZD36w",
+    "tIzEpJY4XhA",
+    "59gJIV0R9kY"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lma8xlOMgeaVj80oUb5MiDV",
+   "title": "Advanced Strategy",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "JSnLAaNcsbU",
+    "9TKtJNUMztI",
+    "L9USYS0sles",
+    "UEk4UTmcgrg",
+    "zY6lTSyHhgA",
+    "b1Gcg0Ua_Mk",
+    "pScE5CH-QJ0",
+    "SIYbjlVL_EI",
+    "VOiM1c2H_e8",
+    "velN2LHtBVY",
+    "zL_QjbRN-7w",
+    "j8t368DU_7I",
+    "dlJ7Ri0fHv8"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LkpO79ahGikAgMmgkc5huwQ",
+   "title": "Basic Checkmates",
+   "category": "Tactics & Checkmates",
+   "videos": [
+    "48i1112zy3w",
+    "YMCqdBmF-fY",
+    "GuSUp1b2FNk",
+    "H_oPb4njqCg"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lmo3h9BD1WilxnUUVIGqSBw",
+   "title": "Calculation Techniques in Chess | How to calculate chess variations",
+   "category": "Visualization & Calculation",
+   "videos": [
+    "-OoPm17P8xA",
+    "ar8ygQjESg8",
+    "K_-Yt2NxTU4",
+    "NAh79wD7y-s"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmXOjbqXE_Pccyy7pvRUI1O",
+   "title": "Caro-Kann Defense",
+   "category": "Openings",
+   "videos": [
+    "JASThoSmImw",
+    "86onnhhKHMg",
+    "HgzcN2JnbtU",
+    "kRmwIRYnm8A",
+    "oif3zWWJm1k",
+    "ssLCThsdWcw",
+    "ZWOaonwNGlM",
+    "alLPVK4wCiA",
+    "ruu4d_nG1TE"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LktyUmac6OLRe_2P2PqDkW9",
+   "title": "Chess Essentials | Getting Started",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "yu-r7zQBl7Q",
+    "OL42PYJS4Cg",
+    "e66MbBFukyo",
+    "vQ2Z9n43Ue8",
+    "npN_KIBwWmg",
+    "22eBUGQppQE",
+    "8jlnuOSiSIg",
+    "ODmxr77yCFs",
+    "NNFEZfYJOZc",
+    "Rukux2I5dHY",
+    "i68qa3R1jWI",
+    "osBUmCSgWIs",
+    "1-R2d1DmUew",
+    "BERdCPvMqQI",
+    "Q6IcR-OfYNs",
+    "742bH3GKHy4"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LnDvvzEy20tEqjPZKuGOLrT",
+   "title": "Chess Fundamentals and Chess Strategy for Beginners | 3D",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "uY_ZVJzo03I",
+    "foX9cljqIv8",
+    "nYKFuKWIU98",
+    "wod7uXzkrTc",
+    "dQd7iTNYF4k",
+    "N8IM8s958A8",
+    "wwCJ0YvqsYQ",
+    "o1VL-RoDDEw",
+    "YMCqdBmF-fY",
+    "48i1112zy3w",
+    "H_oPb4njqCg",
+    "GuSUp1b2FNk",
+    "XzitzJzyqbw",
+    "QRVbAx3Sa44",
+    "v-Q6LK8CwfQ",
+    "IKDkxv6PWf8",
+    "98MnVmV2pqw"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Ll1K2NChoHjH56wOLz8eQmV",
+   "title": "Chess Vision and Calculation Training | 3D |",
+   "category": "Visualization & Calculation",
+   "videos": [
+    "WChrD2tXiWQ",
+    "u0fQF8Ula5Q",
+    "1VhH8mZJWbI",
+    "xLuZJhsS9cI",
+    "iI5uwZ46ZcM",
+    "liXNUxdqsmk",
+    "_dmZzWBBei8",
+    "-OoPm17P8xA",
+    "ar8ygQjESg8",
+    "K_-Yt2NxTU4",
+    "NAh79wD7y-s",
+    "5gd2WKJqyu8",
+    "aDyYk5h8jaY",
+    "vppbWFvHi1o",
+    "wV5hI0rZi2E"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LkUUJ7nhzjYW-eHDQZ5WVrI",
+   "title": "Chess Visualization Training - Part II - IM Andrey Ostrovskiy",
+   "category": "Visualization & Calculation",
+   "videos": [
+    "LVw8-VxK-YM",
+    "zEghRZWlhUI",
+    "o41yiARuqM0",
+    "G9LOXXrTzhw",
+    "CzM46Wlvbcg"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lk-3Oe3hddvXQvJjjKi5Bih",
+   "title": "Chess Visualization Training | 2D |",
+   "category": "Visualization & Calculation",
+   "videos": [
+    "WSHBceKlJiY",
+    "98QNKnUPJeQ",
+    "aPLboPLJRGs",
+    "StM_sQj3Z4I",
+    "WUfNLax4WrA",
+    "0Z5DlcxYuUE",
+    "y2bAv7tFaTo",
+    "-OoPm17P8xA",
+    "ar8ygQjESg8",
+    "K_-Yt2NxTU4",
+    "NAh79wD7y-s",
+    "5gd2WKJqyu8",
+    "aDyYk5h8jaY",
+    "vppbWFvHi1o",
+    "wV5hI0rZi2E"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LnwIWNx839n11UU--upwBpB",
+   "title": "Crazy & Exotic Chess Openings",
+   "category": "Openings",
+   "videos": [
+    "vmZ75q-40VY",
+    "f5m6FPxlYFU",
+    "BHRXFb4MyJ0",
+    "irLpE5YZ4Hg",
+    "rAgux17jnZU",
+    "HJ6a045uslk",
+    "VQBSotLDRnA",
+    "x3LSucfWeYw",
+    "0I0VSoQZmLk",
+    "LbrZnV38VMY"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmhD3G00jt9kJLCWutUh2qx",
+   "title": "Decision Making in Chess | How to come up with a Plan",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "5gd2WKJqyu8",
+    "aDyYk5h8jaY",
+    "vppbWFvHi1o",
+    "wV5hI0rZi2E"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lm9gKP5T7dzUuhw_D45SDLP",
+   "title": "French Defense - Opening Theory",
+   "category": "Openings",
+   "videos": [
+    "sgT-VFzd7JQ",
+    "fJ5-GAFR0bQ",
+    "TcxssORt9M8",
+    "rn6HjCVJISg",
+    "g5e0o4tbEzI",
+    "u5HXUHVJHoo",
+    "bYzkeLKPSKY",
+    "HNrNYys9eHU",
+    "fatULnQRPZ4",
+    "brtafGXzj00",
+    "ebJW67yX93g"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LlBUI26f3OqnnCTwYtQHWFY",
+   "title": "Fundamental Checkmates",
+   "category": "Tactics & Checkmates",
+   "videos": [
+    "B4R3gF6pylc",
+    "QNYyv4CZYpY",
+    "FNx7zRoYnGA",
+    "_QdGeFXdujE",
+    "K0VwwtBOfKc"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lno-Z1SChObb-4HwIoSbHDs",
+   "title": "How to improve by looking at your own games? | How to analyze a chess game",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "aAJ5_LsVNCs",
+    "qeMcHEynqG4",
+    "4imZpfMEMlQ",
+    "y7HBxf8tn6I"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LknXaRUkDzgqHQmUmHbVuxl",
+   "title": "How to play the Catalan | Catalan Opening Explained",
+   "category": "Openings",
+   "videos": [
+    "7f5IkAppG3M",
+    "mwgDBoNty2U",
+    "dHkYfxme6Zc",
+    "ZK3LGv1_DSo"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmVMgHtPDAFX492LiVoAOJE",
+   "title": "How to play the English Opening | English Opening Explained",
+   "category": "Openings",
+   "videos": [
+    "R3HDOPWmHHs",
+    "HfziPP7W-rM"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lm6GDFs7a7DSbQziCjeDS1W",
+   "title": "Improve Chess Strategy",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "wwCJ0YvqsYQ",
+    "o1VL-RoDDEw",
+    "2wVVrS5DXKY",
+    "o--plpj7qjY",
+    "xN3J132d2Ak",
+    "6dJneEj4ox4"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LnbKKSY5_QCz1dDOlZvNSi-",
+   "title": "Instructive Mastergames",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "KUzgDLUQ2EU",
+    "WLUDzDL4HZo",
+    "NoX9wHv7da8",
+    "cgwOOSx8GX8"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LlwrRs1AbpHiQ4sAdERLfIf",
+   "title": "Italian Game - Opening Theory",
+   "category": "Openings",
+   "videos": [
+    "3w9-KWUL7k4",
+    "Hdj3Xvl-d-A",
+    "iELaS3EybAE",
+    "ARVXLz8jyTk",
+    "oOCsG4ZODSo",
+    "L-u5leFcSis",
+    "9Q2oa73y5PU",
+    "njQPOkDIyps",
+    "OOC1gSC2Cnw",
+    "xVjeDc7h8OE",
+    "T6IRiLjiN-A",
+    "7Xjp5qSYKA0",
+    "kWhDT2KDzdk",
+    "l1y01MBvZhI",
+    "oBRZp9yOPyQ",
+    "w-3dsGcJeaQ",
+    "FCqmAcU5nNQ",
+    "_Wni9U2JorE",
+    "b_osez_3JF4",
+    "Sb35_qa3yAM",
+    "9wmo_IkGrZQ",
+    "n1389qMsE0c",
+    "v37blYfgwG4",
+    "VWeD6vUq7w8",
+    "a_qVyIACktM",
+    "GDdn5sP2WFc",
+    "qsoHSfdKxMI",
+    "Fbmb5ZBG4DM"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lkff1QDLxNfcTr91AujTr3Y",
+   "title": "King & Pawn Endgames - Endgame Theory",
+   "category": "Endgames",
+   "videos": [
+    "JySK4_6x6Q4",
+    "qHLgo5sSUN8",
+    "SrkP5xvjQZA",
+    "WOK5fSPSHZc",
+    "UxAtqiJ6wtY",
+    "gkuNIFC7XQQ",
+    "xn9JqSNzmxI",
+    "gAxkX9Q1FPE",
+    "1GZrLqDhtk0",
+    "odnBiW86DV0",
+    "bTDmVkvnYro"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmOmOUpzD9w-bzZDh0rry6h",
+   "title": "King's Gambit - Opening Theory",
+   "category": "Openings",
+   "videos": [
+    "-h-E5XbNcGI",
+    "uffF7hbSmZo",
+    "yBSEB2SeFXE",
+    "jmj47Gzplzc",
+    "sKfwNPiFIhw"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lkpq63m0Vl_780qd5RYXKEA",
+   "title": "Livestreams",
+   "category": "Livestreams",
+   "videos": [
+    "X5Eej8GHj5A",
+    "rKkreorcoiw",
+    "bWSCv8RjWaw",
+    "QA9vDCCPb14",
+    "DlGnYqoV5ZM",
+    "uxe2ZqF0b4E",
+    "--4eMFc4MQ0",
+    "rWc2FukxPis",
+    "mL7d3dhO3Is",
+    "6IezWbx4FUs",
+    "_0pAwfuKCKA",
+    "mquqNLsnqn4",
+    "k9HPb_gg4EY",
+    "BdKjn5TjmUM",
+    "iM3NOs41qgo",
+    "B82D4-ZFBoQ",
+    "oLhfliEb9RA",
+    "oI0T4TchIy0",
+    "8uvGcTACrYA",
+    "7FzIFL-AKyg",
+    "eoBa81PXlmA",
+    "SYmRhYnr6UU",
+    "xmHCbXqc8NM",
+    "F-diOL7KUW0",
+    "rEVVLOtEdp8",
+    "B0gGL9MgHpM",
+    "pI1_uUeFQWc",
+    "0VaUzQ7CZv0",
+    "-MrEYqiMU4w",
+    "PaXNiJuzyE0",
+    "cSIwTuzK7gU",
+    "AhzVq9YzYdY",
+    "XsWZX-6n6Zw",
+    "vgOmnJUMbOs",
+    "POQOQdj5RSE",
+    "Sm8LAMf_kVI",
+    "EFMAR4FVuvw",
+    "tVA4EAqPkYk",
+    "hvkgPUTBHBM",
+    "IojBXbAFJp4",
+    "4p6-SJIpaSw",
+    "jxLQZdfUOQ4",
+    "XWXbEIgJIcY",
+    "w_dsCVgg-fY",
+    "rKjG6IL63S0",
+    "KpWjvoQ21Qo",
+    "0EfmCB3d8hE",
+    "VvR0dqawwyU",
+    "ZFOIqjOV0EI",
+    "NSJVVRvW28Y",
+    "PFyLrYSe4jY",
+    "pKaOFBqp1iI",
+    "4uIGd0KaRXY",
+    "ASQVboC3DF4",
+    "37NH3TyFjUg",
+    "r1eAn3RCJgs",
+    "oE9q1x5UfNs",
+    "3xromOXPiiE",
+    "keaS-HKe0lY",
+    "hw8ZdCRJmlk",
+    "1FI1ngBEPII",
+    "f_MC4u6rW64",
+    "bnepKnjTSnc",
+    "gOL4m_Ip4BI",
+    "rq3BQf0EKZ0",
+    "PoPyAa-gApw"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Ln-2uIhSws3CO47PQlADUhx",
+   "title": "London System Opening Theory | London System Explained",
+   "category": "Openings",
+   "videos": [
+    "J5Qr_3boEqM",
+    "fsB2cNjFeg4",
+    "-wgynqCpOmY"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LngCUN6Wjfy6-eCXYJazAZa",
+   "title": "Master Positional Chess | Positional Masterclass | Chess Strategy",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "G9JJuq2xH8c",
+    "18zIbkefSVs",
+    "9SevQ4c1Zyc",
+    "ma2ghPlTT2Y",
+    "pJCEoB_5I2s",
+    "g_ZnkhwsF8Y",
+    "6Kg-udR7LIk"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LnvJqzOQARP42k8X0w5UHXL",
+   "title": "Mastering Tactical & Mating Patterns | Attacking Chess & Defense for Beginners",
+   "category": "Tactics & Checkmates",
+   "videos": [
+    "IKDkxv6PWf8",
+    "v-Q6LK8CwfQ",
+    "XzitzJzyqbw",
+    "QRVbAx3Sa44"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmkUS0hDMsaRBgrJ5iw27DI",
+   "title": "Opening Tricks and Traps to Win Fast",
+   "category": "Openings",
+   "videos": [
+    "NJr9cEKn8uo",
+    "BLDSqzILdBg",
+    "a8EczXRBS0c",
+    "qsoHSfdKxMI",
+    "1obxBdqo4CU",
+    "Fbmb5ZBG4DM",
+    "-XZKHdT--IY",
+    "BZkf_TxnRQ0",
+    "TUoXHQTwBfM",
+    "VWeD6vUq7w8",
+    "1ibnRXoeGyk",
+    "FCqmAcU5nNQ",
+    "ydMe19P7dR8",
+    "0I0VSoQZmLk",
+    "pFHTDarB_uo",
+    "ebJW67yX93g",
+    "KkZOzMa9jNc",
+    "OOC1gSC2Cnw",
+    "a_qVyIACktM"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmVskyIV0oqFjBeDncqn3NQ",
+   "title": "Practical Rook Endgames by GM Alex Ipatov",
+   "category": "Endgames",
+   "videos": [
+    "FXxgPK5AceU",
+    "7-LUSW1HX-w",
+    "xB_fuTcVVv0",
+    "QUrqG-uAsFQ",
+    "obP_UDIlQv0",
+    "4tCcgI51lXE",
+    "aWC4OawZxks",
+    "jJpyixzzL2w",
+    "LotvVXXTNxk",
+    "ROHaSIps0ws",
+    "8b5ubMi75w0",
+    "sWSsS8eU2Pw",
+    "dltD8cXE54A",
+    "vqmP0Ry68AY",
+    "HFayM0nahLI"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmG0q7MSMFYUcvU3Yqu8Ac3",
+   "title": "Prophylactic Thinking",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "2wVVrS5DXKY",
+    "o--plpj7qjY",
+    "xN3J132d2Ak",
+    "6dJneEj4ox4"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmXWQzkgkBOcRn5gD84eFaP",
+   "title": "Queen & Pawn Endgames - Endgame Theory",
+   "category": "Endgames",
+   "videos": [
+    "bjXid12heRA",
+    "7AYAirF0D8w",
+    "_Fr1CFXEFhA",
+    "leoh_pIIq34",
+    "0Zg4YSaeyt8"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Ln7LKSgIniZQNV0gflmcK5K",
+   "title": "Queen's Gambit - Opening Theory",
+   "category": "Openings",
+   "videos": [
+    "ITQwXN9hXms",
+    "kx7-bulFFnA",
+    "xCTnlxo-zRQ",
+    "ckk1pjyfMXQ",
+    "TSTnJNs9wdw",
+    "TUoXHQTwBfM"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LnO2-rAaXtuzGi18UTaGTGg",
+   "title": "Queen's Gambit - Opening Theory  | 2D |",
+   "category": "Openings",
+   "videos": [
+    "Uw3ZL2rnSBs",
+    "Aq7IdhIMicY",
+    "WG0aFQ0UA7c",
+    "e1t_UEltWgA",
+    "sZMnd9oSpa0",
+    "KkZOzMa9jNc"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Ln9GUjOTX3Zb84PqZTg5Zp3",
+   "title": "Ruy Lopez - Opening Theory",
+   "category": "Openings",
+   "videos": [
+    "uGCdGXfvS7w",
+    "grMi1ELFBOo",
+    "1ibnRXoeGyk",
+    "eFzZYlsYMhE",
+    "-XZKHdT--IY",
+    "BZkf_TxnRQ0",
+    "W7RD4QZ8VPI",
+    "ydMe19P7dR8",
+    "X1tFgq8el-E",
+    "U9sN1q8MrTM",
+    "pFHTDarB_uo"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Lk5kqWNNYfnZ_LgtVY4dp4X",
+   "title": "Sicilian Defense - Opening Theory | 2D |",
+   "category": "Openings",
+   "videos": [
+    "hR7LXDrsEII",
+    "h_OegLHZXBg",
+    "T7Lk6Dtv3Bc",
+    "OXINGVBw2KM",
+    "9MZLx0SU1Tc"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LlZd1KglWCASjaLv0cjUpzX",
+   "title": "Sicilian Defense - Opening Theory | 3D |",
+   "category": "Openings",
+   "videos": [
+    "LWUjbWze8FU",
+    "ZqaBtEQUkXQ",
+    "HQKrz1pgluM",
+    "BHmkVqM_zJQ",
+    "F9KtuwB4xIc",
+    "BLDSqzILdBg"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LkcGMtEIlINxAcr1Qg2RhNJ",
+   "title": "Strategic Exchanges by GM Markus Ragger",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "9ZZ82siUKUU",
+    "ja0uiAdwlQo",
+    "CNDhCqId5ik",
+    "6cu8svOU0Jw"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LkYIgOT-un-PHOLn9tv_n89",
+   "title": "The Most Important Chess Tactics | Beginner Tactics",
+   "category": "Tactics & Checkmates",
+   "videos": [
+    "uIVjIxjr2F4",
+    "Jf87lQByoa4",
+    "J7er5uKBvF8",
+    "mbiR0tcdqBY",
+    "VjwSudAqLn8",
+    "g5eAKfi7-k8",
+    "yaYdP9av-qU",
+    "nMADfn1scbI",
+    "ZexQ1kow1MM"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-Ln_veobHkgLEdjKEdupFgyG",
+   "title": "Top Chess Gambits | Chess Opening Tips",
+   "category": "Openings",
+   "videos": [
+    "0I0VSoQZmLk",
+    "x3LSucfWeYw",
+    "VQBSotLDRnA",
+    "HJ6a045uslk",
+    "rAgux17jnZU",
+    "irLpE5YZ4Hg",
+    "BHRXFb4MyJ0",
+    "f5m6FPxlYFU",
+    "XQ1elENBpDI",
+    "vmZ75q-40VY"
+   ]
+  },
+  {
+   "id": "PL9RQPxG_e-LmSZQSh0ikyUpWzpUSY-7t_",
+   "title": "Top Videos to improve your Chess Understanding | Chess Rating 1000+",
+   "category": "Strategy & Thinking",
+   "videos": [
+    "-OoPm17P8xA",
+    "AYy2A6HIcU0",
+    "ZTNO5R_u4Bw",
+    "wkh7EctA7os",
+    "K_-Yt2NxTU4",
+    "9ptbztQBxRA",
+    "5gd2WKJqyu8",
+    "hKZTX8ccOyc",
+    "HI8oS-NQp0A",
+    "6w-f16kVz6k",
+    "vppbWFvHi1o",
+    "6mDzYUE_zqo",
+    "PzmTEz2hlak"
+   ]
+  }
+ ],
+ "videos": {
+  "--4eMFc4MQ0": {
+   "id": "--4eMFc4MQ0",
+   "title": "A painful Lesson how not to play the Vienna Attack | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 687,
+   "views": 1100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "-MrEYqiMU4w": {
+   "id": "-MrEYqiMU4w",
+   "title": "The interesting Korchnoi Variation in the Caro-Kann Defense | Lichess Livestream | IM Alex Astaneh",
+   "duration": 547,
+   "views": 4600,
+   "coach": "IM Alex Astaneh"
+  },
+  "-OoPm17P8xA": {
+   "id": "-OoPm17P8xA",
+   "title": "How to calculate the best Moves in Chess | Calculation Techniques | IM Alex Astaneh",
+   "duration": 1432,
+   "views": 87000,
+   "coach": "IM Alex Astaneh"
+  },
+  "-XZKHdT--IY": {
+   "id": "-XZKHdT--IY",
+   "title": "Fishing Pole Trap | Opening Trap in the Ruy Lopez | Chess Opening Tricks and Traps to Win Fast",
+   "duration": 508,
+   "views": 11000,
+   "coach": null
+  },
+  "-fBt-is6tAU": {
+   "id": "-fBt-is6tAU",
+   "title": "Don't let your Opponent develop his Pieces | Chess Basics | Beginner Level | IM Alex Astaneh",
+   "duration": 1309,
+   "views": 6400,
+   "coach": "IM Alex Astaneh"
+  },
+  "-h-E5XbNcGI": {
+   "id": "-h-E5XbNcGI",
+   "title": "King’s Gambit | Basic Ideas, Plans & Strategies | Chess Openings | Andrey Ostrovskiy",
+   "duration": 690,
+   "views": 7200,
+   "coach": null
+  },
+  "-wgynqCpOmY": {
+   "id": "-wgynqCpOmY",
+   "title": "The London System | Mainline with 9.e4 | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1742,
+   "views": 12000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "0-ouahZH8X4": {
+   "id": "0-ouahZH8X4",
+   "title": "Win more Games! How to convert a Material Advantage | Improver Level | IM Kostya Kavutskiy",
+   "duration": 1089,
+   "views": 6100,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "06oe9mIWBaE": {
+   "id": "06oe9mIWBaE",
+   "title": "Think like a Grandmaster | Uhlmann vs Portisch | Intermediate Level | IM Alex Astaneh",
+   "duration": 2187,
+   "views": 6400,
+   "coach": "IM Alex Astaneh"
+  },
+  "07B27D_iL2U": {
+   "id": "07B27D_iL2U",
+   "title": "Exploiting Weaknesses | Chess Middlegame | Capablanca - Yates | Intermediate Level | IM Alex Astaneh",
+   "duration": 944,
+   "views": 4000,
+   "coach": "IM Alex Astaneh"
+  },
+  "0EfmCB3d8hE": {
+   "id": "0EfmCB3d8hE",
+   "title": "Incredible Game against the reversed Grunfeld | Lichess Livestream | IM Alex Astaneh",
+   "duration": 841,
+   "views": 2000,
+   "coach": "IM Alex Astaneh"
+  },
+  "0FVrbaMszUc": {
+   "id": "0FVrbaMszUc",
+   "title": "Be alert when you have this Pawn Structure on the Board | Carlsbad Structure | GM Alex Lenderman",
+   "duration": 1156,
+   "views": 19000,
+   "coach": "GM Alex Lenderman"
+  },
+  "0I0VSoQZmLk": {
+   "id": "0I0VSoQZmLk",
+   "title": "The Urusov Gambit | Attacking Gambit in the Bishop's Opening | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 734,
+   "views": 17000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "0VO0ax3BO6I": {
+   "id": "0VO0ax3BO6I",
+   "title": "Different Types of Carlsbad Structures | Pawn Structure | GM Alex Lenderman",
+   "duration": 1066,
+   "views": 4800,
+   "coach": "GM Alex Lenderman"
+  },
+  "0VaUzQ7CZv0": {
+   "id": "0VaUzQ7CZv0",
+   "title": "Take Advantage when your Opponent has a bad Pawn Structure | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1551,
+   "views": 893,
+   "coach": "IM Alex Astaneh"
+  },
+  "0Z5DlcxYuUE": {
+   "id": "0Z5DlcxYuUE",
+   "title": "How to Improve your Chess Visualization? | Part 6 in 2D | Chess Vision and Calculation Training",
+   "duration": 718,
+   "views": 3300,
+   "coach": null
+  },
+  "0Zg4YSaeyt8": {
+   "id": "0Zg4YSaeyt8",
+   "title": "Winning Maneuvers to promote Rook or Knight Pawns | Queen & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1261,
+   "views": 1100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "0uLqej7UkrY": {
+   "id": "0uLqej7UkrY",
+   "title": "It's all about Winning Material in Chess | Basic Attack and Defense in Chess | IM Andrey Ostrovskiy",
+   "duration": 894,
+   "views": 2800,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "1-R2d1DmUew": {
+   "id": "1-R2d1DmUew",
+   "title": "How to Defend against Threats | Chess Fundamentals | FM Elliott Liu",
+   "duration": 1038,
+   "views": 4900,
+   "coach": "FM Elliott Liu"
+  },
+  "18e4AgaSrU8": {
+   "id": "18e4AgaSrU8",
+   "title": "What is the X-Ray Tactic in Chess | Chess Beginner Tactics",
+   "duration": 1164,
+   "views": 9200,
+   "coach": null
+  },
+  "18zIbkefSVs": {
+   "id": "18zIbkefSVs",
+   "title": "How to play with the Good Bishop against the Bad Knight | Positional Chess | IM Alex Astaneh",
+   "duration": 1216,
+   "views": 2200,
+   "coach": "IM Alex Astaneh"
+  },
+  "1FI1ngBEPII": {
+   "id": "1FI1ngBEPII",
+   "title": "Winning with a Pawn Breakthrough after a serious Mistake | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 1486,
+   "views": 581,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "1GZrLqDhtk0": {
+   "id": "1GZrLqDhtk0",
+   "title": "How to exploit Pawn Weaknesses in the Endgame | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1357,
+   "views": 1700,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "1VhH8mZJWbI": {
+   "id": "1VhH8mZJWbI",
+   "title": "How to Improve your Chess Visualization? | Part 3 | Chess Vision and Calculation Training",
+   "duration": 793,
+   "views": 16000,
+   "coach": null
+  },
+  "1VrQem7XnQk": {
+   "id": "1VrQem7XnQk",
+   "title": "The Influence of centralized Pieces in the Middlegame | Chess Strategy | Improver Level",
+   "duration": 947,
+   "views": 2200,
+   "coach": null
+  },
+  "1ai_OykU0R0": {
+   "id": "1ai_OykU0R0",
+   "title": "Winning Material with the Zwischenzug Tactic | Chess Tactics | Improver Level | IM Kostya Kavutskiy",
+   "duration": 500,
+   "views": 3100,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "1hIfpEXXMyw": {
+   "id": "1hIfpEXXMyw",
+   "title": "Winning Ideas and Strategies for Black in the Carlsbad Structure - Part 2 | GM Alex Lenderman",
+   "duration": 932,
+   "views": 3600,
+   "coach": "GM Alex Lenderman"
+  },
+  "1ibnRXoeGyk": {
+   "id": "1ibnRXoeGyk",
+   "title": "Traps in the Exchange Variation | Ruy Lopez | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 455,
+   "views": 15000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "1obxBdqo4CU": {
+   "id": "1obxBdqo4CU",
+   "title": "Tennison Gambit | Nasty Opening Trap for White | Chess Opening Tricks and Traps to Win Fast",
+   "duration": 484,
+   "views": 15000,
+   "coach": null
+  },
+  "1znot5jv1Lw": {
+   "id": "1znot5jv1Lw",
+   "title": "When to sacrifice a Pawn? | Positional Sacrifice | Advanced Level | GM Arkadij Naiditsch",
+   "duration": 1144,
+   "views": 4800,
+   "coach": "GM Arkadij Naiditsch"
+  },
+  "22eBUGQppQE": {
+   "id": "22eBUGQppQE",
+   "title": "What is Check and Checkmate | Chess Fundamentals | FM Elliott Liu",
+   "duration": 1457,
+   "views": 3400,
+   "coach": "FM Elliott Liu"
+  },
+  "26V4St2HRP4": {
+   "id": "26V4St2HRP4",
+   "title": "How to count Material in a Chess Position | Beginner Level | IM Alex Astaneh | 2D",
+   "duration": 465,
+   "views": 37000,
+   "coach": "IM Alex Astaneh"
+  },
+  "2LX0crMn4wU": {
+   "id": "2LX0crMn4wU",
+   "title": "When the Knight dominates the Bishop | Positional Play | GM Sam Shankland",
+   "duration": 928,
+   "views": 1900,
+   "coach": "GM Sam Shankland"
+  },
+  "2wVVrS5DXKY": {
+   "id": "2wVVrS5DXKY",
+   "title": "Improve your Chess with Prophylaxis | Prophylactic Thinking | IM Andrey Ostrovskiy",
+   "duration": 1090,
+   "views": 10000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "37NH3TyFjUg": {
+   "id": "37NH3TyFjUg",
+   "title": "Interesting Sacrifice against the Advanced Central Pawns | Lichess Livestream | IM Alex Astaneh",
+   "duration": 522,
+   "views": 839,
+   "coach": "IM Alex Astaneh"
+  },
+  "3WNAV8ettuQ": {
+   "id": "3WNAV8ettuQ",
+   "title": "The Role of the active King in the Endgame | Endgame Strategy | Advanced Level | GM Sipke Ernst",
+   "duration": 708,
+   "views": 2000,
+   "coach": "GM Sipke Ernst"
+  },
+  "3w9-KWUL7k4": {
+   "id": "3w9-KWUL7k4",
+   "title": "Italian Game | Introduction | Mainlines, Basic Plans & Strategies | Chess Openings | Alex Astaneh",
+   "duration": 981,
+   "views": 151000,
+   "coach": null
+  },
+  "3xromOXPiiE": {
+   "id": "3xromOXPiiE",
+   "title": "Typical Plans and Ideas against the Caro-Kann | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 840,
+   "views": 861,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "48i1112zy3w": {
+   "id": "48i1112zy3w",
+   "title": "Top 3 Smothered Checkmates every Chess Player must know | Basic Checkmates | Alex Astaneh",
+   "duration": 442,
+   "views": 8600,
+   "coach": null
+  },
+  "4RAOwpjpWmk": {
+   "id": "4RAOwpjpWmk",
+   "title": "How to attack the King in the Center | Attacking Strategy | Intermediate Level | GM Dejan Bojkov",
+   "duration": 1053,
+   "views": 4500,
+   "coach": "GM Dejan Bojkov"
+  },
+  "4Wlx1_i1W-c": {
+   "id": "4Wlx1_i1W-c",
+   "title": "Removing the Defender | Chess Beginner Tactics",
+   "duration": 822,
+   "views": 5100,
+   "coach": null
+  },
+  "4dvEZvipOC4": {
+   "id": "4dvEZvipOC4",
+   "title": "How to make use of Semi-Open Files with your Rooks | Improver Level | IM Kostya Kavutskiy",
+   "duration": 1224,
+   "views": 2600,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "4imZpfMEMlQ": {
+   "id": "4imZpfMEMlQ",
+   "title": "Improve your practical Play in the Middlegame | Analyzing User Games | IM Andrey Ostrovskiy",
+   "duration": 1495,
+   "views": 1600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "4p6-SJIpaSw": {
+   "id": "4p6-SJIpaSw",
+   "title": "My Opponent outplayed me in the Middlegame | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1349,
+   "views": 584,
+   "coach": "IM Alex Astaneh"
+  },
+  "4tCcgI51lXE": {
+   "id": "4tCcgI51lXE",
+   "title": "Know your Rook Endgame Technique | Basic Rook Endings | Beginner Level | GM Alex Ipatov",
+   "duration": 487,
+   "views": 4800,
+   "coach": "GM Alex Ipatov"
+  },
+  "4uIGd0KaRXY": {
+   "id": "4uIGd0KaRXY",
+   "title": "Strategic and Tactical Opportunities in the Caro-Kann Defense | Lichess Livestream | IM Alex Astaneh",
+   "duration": 720,
+   "views": 10000,
+   "coach": "IM Alex Astaneh"
+  },
+  "59gJIV0R9kY": {
+   "id": "59gJIV0R9kY",
+   "title": "The Importance of Space - Part III",
+   "duration": 932,
+   "views": 336,
+   "coach": null
+  },
+  "5QtdrkAt4hI": {
+   "id": "5QtdrkAt4hI",
+   "title": "How to take control over an Open File | Chess Strategy | Improver Level | IM Kostya Kavutskiy",
+   "duration": 1144,
+   "views": 4800,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "5clSsdl8dB4": {
+   "id": "5clSsdl8dB4",
+   "title": "Material Imbalances in the Gruenfeld Defense | GM Ivan Sokolov",
+   "duration": 1352,
+   "views": 1400,
+   "coach": "GM Ivan Sokolov"
+  },
+  "5gd2WKJqyu8": {
+   "id": "5gd2WKJqyu8",
+   "title": "When to play Active or Passive? | Decision Making in Chess | IM Alex Astaneh",
+   "duration": 1199,
+   "views": 11000,
+   "coach": "IM Alex Astaneh"
+  },
+  "5tiZWfT91eE": {
+   "id": "5tiZWfT91eE",
+   "title": "Winning with Hanging Pawns | Pawn Structures | Improver Level | IM Alex Astaneh",
+   "duration": 1166,
+   "views": 2700,
+   "coach": "IM Alex Astaneh"
+  },
+  "5w3WtMFwApQ": {
+   "id": "5w3WtMFwApQ",
+   "title": "How to optimize your Pieces | Knights, Rooks & Queen | Part 1 | Chess for Beginners",
+   "duration": 1650,
+   "views": 3300,
+   "coach": null
+  },
+  "6IezWbx4FUs": {
+   "id": "6IezWbx4FUs",
+   "title": "Challenging Game with the Jaenisch Gambit | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 803,
+   "views": 1500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "6Kg-udR7LIk": {
+   "id": "6Kg-udR7LIk",
+   "title": "How to exploit Weaknesses with opposite colored Bishops | Positional Chess | IM Alex Astaneh",
+   "duration": 1478,
+   "views": 1300,
+   "coach": "IM Alex Astaneh"
+  },
+  "6Y1TpppMzrM": {
+   "id": "6Y1TpppMzrM",
+   "title": "Must-Know Methods of Defense in Chess | Part 1 | Defense & Counterattack | IM Andrey Ostrovskiy",
+   "duration": 1086,
+   "views": 3200,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "6_togi2fgfU": {
+   "id": "6_togi2fgfU",
+   "title": "Understanding Pawn Chains in the French Defense | Middlegame | Advanced Level | GM Alex Lenderman",
+   "duration": 1026,
+   "views": 6300,
+   "coach": "GM Alex Lenderman"
+  },
+  "6cu8svOU0Jw": {
+   "id": "6cu8svOU0Jw",
+   "title": "The most important Exchange Guidelines - Part 2 | Intermediate Level | GM Markus Ragger",
+   "duration": 1008,
+   "views": 1800,
+   "coach": "GM Markus Ragger"
+  },
+  "6dJneEj4ox4": {
+   "id": "6dJneEj4ox4",
+   "title": "Finding the most efficient Attacking Possibilities | Prophylactic Thinking | IM Andrey Ostrovskiy",
+   "duration": 970,
+   "views": 1900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "6e62CjY4B6A": {
+   "id": "6e62CjY4B6A",
+   "title": "Don't memorize Moves - Getting good Pieces out of the Opening - Part 1 | Beginner | IM Alex Astaneh",
+   "duration": 1647,
+   "views": 8000,
+   "coach": "IM Alex Astaneh"
+  },
+  "6mDzYUE_zqo": {
+   "id": "6mDzYUE_zqo",
+   "title": "Must-Know Opening Principles - Piece Development | Chess Basics | Beginner Level | IM Alex Astaneh",
+   "duration": 978,
+   "views": 27000,
+   "coach": "IM Alex Astaneh"
+  },
+  "6w-f16kVz6k": {
+   "id": "6w-f16kVz6k",
+   "title": "The Top 3 Methods to improve your Visualization | Beginner Level | IM Kostya Kavutskiy",
+   "duration": 931,
+   "views": 39000,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "7-LUSW1HX-w": {
+   "id": "7-LUSW1HX-w",
+   "title": "Learn the Lucena Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov",
+   "duration": 277,
+   "views": 18000,
+   "coach": "GM Alex Ipatov"
+  },
+  "742bH3GKHy4": {
+   "id": "742bH3GKHy4",
+   "title": "The Fastest Checkmates in Chess | Chess Fundamentals | FM Elliott Liu",
+   "duration": 930,
+   "views": 4300,
+   "coach": "FM Elliott Liu"
+  },
+  "78LcnqlzGHk": {
+   "id": "78LcnqlzGHk",
+   "title": "The Golden Rules for the Middlegame | Chess Principles | Improver Level | IM Andrey Ostrovskiy",
+   "duration": 1638,
+   "views": 39000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "7AYAirF0D8w": {
+   "id": "7AYAirF0D8w",
+   "title": "Winning Patterns against the outside Passed Pawn | Queen & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 458,
+   "views": 1100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "7FzIFL-AKyg": {
+   "id": "7FzIFL-AKyg",
+   "title": "Positional Threats in the Ruy Lopez | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 1090,
+   "views": 1000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "7Xjp5qSYKA0": {
+   "id": "7Xjp5qSYKA0",
+   "title": "Traxler Counterattack | Part I | The chaotic 5.Nxf7 Variation in the Italian Game | IM Alex Astaneh",
+   "duration": 1410,
+   "views": 14000,
+   "coach": "IM Alex Astaneh"
+  },
+  "7f5IkAppG3M": {
+   "id": "7f5IkAppG3M",
+   "title": "The Open Catalan Opening | Basic Plans, Ideas & Strategies | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 2028,
+   "views": 34000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "7pkRdOdFL18": {
+   "id": "7pkRdOdFL18",
+   "title": "How Magnus Carlsen used Doubled Pawns for his Advantage | Intermediate Level | GM Ivan Sokolov",
+   "duration": 1051,
+   "views": 1200,
+   "coach": "GM Ivan Sokolov"
+  },
+  "7ychSSEowbo": {
+   "id": "7ychSSEowbo",
+   "title": "How to find out which is the superior Minor Piece | Positional Play | GM Sam Shankland",
+   "duration": 939,
+   "views": 1800,
+   "coach": "GM Sam Shankland"
+  },
+  "86onnhhKHMg": {
+   "id": "86onnhhKHMg",
+   "title": "Caro-Kann Defense: Classical Variation | Ideas, Plans & Strategies ⎸Chess Openings | Astaneh Chess",
+   "duration": 1691,
+   "views": 75000,
+   "coach": null
+  },
+  "8BjDrovds3g": {
+   "id": "8BjDrovds3g",
+   "title": "Basic attacking Concepts against the castled King | Attacking Chess",
+   "duration": 1524,
+   "views": 20000,
+   "coach": null
+  },
+  "8Blu4IQ8fEA": {
+   "id": "8Blu4IQ8fEA",
+   "title": "The Power of the Passed Pawn in Chess | Endgame Lesson | Beginner Level | IM Andrey Ostrovskiy",
+   "duration": 906,
+   "views": 4200,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "8b5ubMi75w0": {
+   "id": "8b5ubMi75w0",
+   "title": "Important Cheron Positions in Rook and Pawn Endgames | Practical Rook Endgames | GM Alex Ipatov",
+   "duration": 797,
+   "views": 4500,
+   "coach": "GM Alex Ipatov"
+  },
+  "8jlnuOSiSIg": {
+   "id": "8jlnuOSiSIg",
+   "title": "How to Castle in Chess - Moving Two Pieces at the same Time | Chess Fundamentals | FM Elliott Liu",
+   "duration": 753,
+   "views": 4600,
+   "coach": "FM Elliott Liu"
+  },
+  "8uvGcTACrYA": {
+   "id": "8uvGcTACrYA",
+   "title": "Losing after a risky Castling in the Alekhine's Defense | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 561,
+   "views": 839,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "98MnVmV2pqw": {
+   "id": "98MnVmV2pqw",
+   "title": "Amateur Player vs International Master | Blitz Game Challenge | IM Andrey Ostrovskiy",
+   "duration": 1360,
+   "views": 3200,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "98QNKnUPJeQ": {
+   "id": "98QNKnUPJeQ",
+   "title": "How to Improve your Chess Visualization? | Part 2 in 2D | Chess Vision and Calculation Training",
+   "duration": 460,
+   "views": 7400,
+   "coach": null
+  },
+  "9MZLx0SU1Tc": {
+   "id": "9MZLx0SU1Tc",
+   "title": "The Sicilian Dragon | Yugoslav Attack | Motifs and Strategies | 2D Reupload",
+   "duration": 1727,
+   "views": 9600,
+   "coach": null
+  },
+  "9Q2oa73y5PU": {
+   "id": "9Q2oa73y5PU",
+   "title": "Italian Game | The Giuoco Pianissimo | IM Alex Astaneh",
+   "duration": 1730,
+   "views": 76000,
+   "coach": "IM Alex Astaneh"
+  },
+  "9SevQ4c1Zyc": {
+   "id": "9SevQ4c1Zyc",
+   "title": "How Bobby Fischer wins the Good Bishop vs Bad Knight Battle | Positional Chess | IM Alex Astaneh",
+   "duration": 1677,
+   "views": 1600,
+   "coach": "IM Alex Astaneh"
+  },
+  "9TKtJNUMztI": {
+   "id": "9TKtJNUMztI",
+   "title": "The ineffective Bishop Pair | Positional Play | GM Sam Shankland",
+   "duration": 850,
+   "views": 2100,
+   "coach": "GM Sam Shankland"
+  },
+  "9ZZ82siUKUU": {
+   "id": "9ZZ82siUKUU",
+   "title": "When to exchange Pawns? | Strategic Exchanges | Intermediate Level | GM Markus Ragger",
+   "duration": 937,
+   "views": 5500,
+   "coach": "GM Markus Ragger"
+  },
+  "9ptbztQBxRA": {
+   "id": "9ptbztQBxRA",
+   "title": "The Golden Opening and Endgame Rules | Chess Principles | Improver Level | IM Andrey Ostrovskiy",
+   "duration": 1524,
+   "views": 10000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "9wmo_IkGrZQ": {
+   "id": "9wmo_IkGrZQ",
+   "title": "The Max Lange Attack in the Scotch Gambit | An Opening full of Traps | IM Alex Astaneh",
+   "duration": 1491,
+   "views": 31000,
+   "coach": "IM Alex Astaneh"
+  },
+  "AHxYF6Fsc9M": {
+   "id": "AHxYF6Fsc9M",
+   "title": "How to optimize your Pieces | Pawns & Bishops | Chess for Beginners",
+   "duration": 1622,
+   "views": 4500,
+   "coach": null
+  },
+  "ARVXLz8jyTk": {
+   "id": "ARVXLz8jyTk",
+   "title": "Italian Game | Evans Gambit Accepted | Chess Openings | Alex Astaneh",
+   "duration": 1426,
+   "views": 44000,
+   "coach": null
+  },
+  "ASQVboC3DF4": {
+   "id": "ASQVboC3DF4",
+   "title": "Attacking the Kingside under Time Pressure | Lichess Livestream | IM Alex Astaneh",
+   "duration": 676,
+   "views": 669,
+   "coach": "IM Alex Astaneh"
+  },
+  "ASsVjtTFdHA": {
+   "id": "ASsVjtTFdHA",
+   "title": "Attacks on the Long Diagonal | Chess Strategy for Middlegame | Improver Level | IM Andrey Ostrovskiy",
+   "duration": 916,
+   "views": 3300,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "AYy2A6HIcU0": {
+   "id": "AYy2A6HIcU0",
+   "title": "Useful Tips to avoid Blunders | How to Blunder Less | Beginner Level | IM Kostya Kavutskiy",
+   "duration": 1111,
+   "views": 52000,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "AefKB19ieFM": {
+   "id": "AefKB19ieFM",
+   "title": "The Pin",
+   "duration": 1400,
+   "views": 2400,
+   "coach": null
+  },
+  "AhzVq9YzYdY": {
+   "id": "AhzVq9YzYdY",
+   "title": "Focus on Piece Development when you are under Pressure | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1742,
+   "views": 888,
+   "coach": "IM Alex Astaneh"
+  },
+  "Aq7IdhIMicY": {
+   "id": "Aq7IdhIMicY",
+   "title": "Queen's Gambit Accepted | Mainlines without 3.Nf3, Plans & Strategies | 2D Reupload",
+   "duration": 2183,
+   "views": 5000,
+   "coach": null
+  },
+  "B-e1sjjCkos": {
+   "id": "B-e1sjjCkos",
+   "title": "Maneuvering - Part III",
+   "duration": 882,
+   "views": 434,
+   "coach": null
+  },
+  "B0gGL9MgHpM": {
+   "id": "B0gGL9MgHpM",
+   "title": "Challenging the Opponent with the Gruenfeld Opening  | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1197,
+   "views": 1100,
+   "coach": "IM Alex Astaneh"
+  },
+  "B4R3gF6pylc": {
+   "id": "B4R3gF6pylc",
+   "title": "How to achieve checkmate with King and Queen | King & Queen vs King | Fundamental Checkmates",
+   "duration": 509,
+   "views": 3000,
+   "coach": null
+  },
+  "B82D4-ZFBoQ": {
+   "id": "B82D4-ZFBoQ",
+   "title": "Following the Opening Theory of the Caro-Kann Defense | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1300,
+   "views": 19000,
+   "coach": "IM Alex Astaneh"
+  },
+  "B8XnjFUc8b0": {
+   "id": "B8XnjFUc8b0",
+   "title": "The Double Attack",
+   "duration": 726,
+   "views": 1800,
+   "coach": null
+  },
+  "BERdCPvMqQI": {
+   "id": "BERdCPvMqQI",
+   "title": "How to Win Material in Chess | Chess Fundamentals | FM Elliott Liu",
+   "duration": 905,
+   "views": 5800,
+   "coach": "FM Elliott Liu"
+  },
+  "BHRXFb4MyJ0": {
+   "id": "BHRXFb4MyJ0",
+   "title": "Icelandic Gambit | White's Fight in the Scandinavian Defense | Gambits | IM Andrey Ostrovskiy",
+   "duration": 638,
+   "views": 9100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "BHmkVqM_zJQ": {
+   "id": "BHmkVqM_zJQ",
+   "title": "The Sicilian Najdorf | Main Plans and Strategies | Chess Openings",
+   "duration": 2062,
+   "views": 40000,
+   "coach": null
+  },
+  "BLDSqzILdBg": {
+   "id": "BLDSqzILdBg",
+   "title": "Siberian Trap | Secret Opening Trap for Black | Chess Opening Tricks and Traps to Win Fast",
+   "duration": 318,
+   "views": 11000,
+   "coach": null
+  },
+  "BZkf_TxnRQ0": {
+   "id": "BZkf_TxnRQ0",
+   "title": "Mortimer Trap | Berlin Defense in the Ruy Lopez | Opening Tricks and Traps to Win Fast",
+   "duration": 440,
+   "views": 13000,
+   "coach": null
+  },
+  "BZq7th4wPMg": {
+   "id": "BZq7th4wPMg",
+   "title": "How to create Threats in Chess | Chess for Beginners",
+   "duration": 562,
+   "views": 6200,
+   "coach": null
+  },
+  "BdKjn5TjmUM": {
+   "id": "BdKjn5TjmUM",
+   "title": "Playing provocatively with the Scotch Game | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1006,
+   "views": 2200,
+   "coach": "IM Alex Astaneh"
+  },
+  "BvBKMc_cbaM": {
+   "id": "BvBKMc_cbaM",
+   "title": "Key Characteristics - Part III",
+   "duration": 1435,
+   "views": 3300,
+   "coach": null
+  },
+  "BzTXK3dEILc": {
+   "id": "BzTXK3dEILc",
+   "title": "Pawn Storms in the Kings Indian Defense | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 940,
+   "views": 4100,
+   "coach": "GM Alex Lenderman"
+  },
+  "C5WDfEcKaMw": {
+   "id": "C5WDfEcKaMw",
+   "title": "Chess Strategy for Beginners - Piece Activity & Coordination | Beginner Level | IM Andrey Ostrovskiy",
+   "duration": 1078,
+   "views": 7900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "CH35UUydilY": {
+   "id": "CH35UUydilY",
+   "title": "Weak Squares - Part II",
+   "duration": 588,
+   "views": 4100,
+   "coach": null
+  },
+  "CNDhCqId5ik": {
+   "id": "CNDhCqId5ik",
+   "title": "The most important Exchange Guidelines - Part 1 | Intermediate Level | GM Markus Ragger",
+   "duration": 894,
+   "views": 2800,
+   "coach": "GM Markus Ragger"
+  },
+  "CzM46Wlvbcg": {
+   "id": "CzM46Wlvbcg",
+   "title": "Get better at Chess with Visualization Training | Chess Visualization Training",
+   "duration": 844,
+   "views": 2400,
+   "coach": null
+  },
+  "DLt_l9BsDu4": {
+   "id": "DLt_l9BsDu4",
+   "title": "How to play the Kings Indian Defense | KID Structure 2 - Black | Advanced Level | GM Mauricio Flores",
+   "duration": 1277,
+   "views": 1700,
+   "coach": "GM Mauricio Flores"
+  },
+  "DZK0ptceLqw": {
+   "id": "DZK0ptceLqw",
+   "title": "Masterpiece on how to use Weak Squares | Capablanca - Mieses | Intermediate Level | IM Alex Astaneh",
+   "duration": 813,
+   "views": 4500,
+   "coach": "IM Alex Astaneh"
+  },
+  "Djsduvpk2Sw": {
+   "id": "Djsduvpk2Sw",
+   "title": "As a Beginner, watch out for the Backrank Mate | Chess Tactics | Beginner Level | IM Alex Astaneh",
+   "duration": 752,
+   "views": 1200,
+   "coach": "IM Alex Astaneh"
+  },
+  "DlGnYqoV5ZM": {
+   "id": "DlGnYqoV5ZM",
+   "title": "Losing the Queen with a Fork - Typical Beginner Mistake | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 720,
+   "views": 571,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "DqtVyF8fGW0": {
+   "id": "DqtVyF8fGW0",
+   "title": "How to play against Hanging Pawns | Pawn Structures | Improver Level | IM Alex Astaneh",
+   "duration": 1753,
+   "views": 5300,
+   "coach": "IM Alex Astaneh"
+  },
+  "Dya-5vqurR4": {
+   "id": "Dya-5vqurR4",
+   "title": "Tactical Patterns with Rooks on the 7th and 8th Ranks | Chess Tactics",
+   "duration": 517,
+   "views": 2100,
+   "coach": null
+  },
+  "EFMAR4FVuvw": {
+   "id": "EFMAR4FVuvw",
+   "title": "A tough Game with a surprising Tactic at the End | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1331,
+   "views": 647,
+   "coach": "IM Alex Astaneh"
+  },
+  "EV-R-u0277Y": {
+   "id": "EV-R-u0277Y",
+   "title": "The Mobility and Flexibility of Centralized Pieces | Basic Chess Strategy",
+   "duration": 919,
+   "views": 2200,
+   "coach": null
+  },
+  "EofHh4cNFRE": {
+   "id": "EofHh4cNFRE",
+   "title": "Power of the Bishop Pair - Restricting the Opponents Mobility | Intermediate Level | IM Alex Astaneh",
+   "duration": 1263,
+   "views": 1600,
+   "coach": "IM Alex Astaneh"
+  },
+  "EshtOF41oX0": {
+   "id": "EshtOF41oX0",
+   "title": "Most common Methods of Defense | Defense & Counterattack | Intermediate Level | IM Andrey Ostrovskiy",
+   "duration": 1121,
+   "views": 3900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "F-diOL7KUW0": {
+   "id": "F-diOL7KUW0",
+   "title": "When a Sacrifice leads nowhere | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1190,
+   "views": 897,
+   "coach": "IM Alex Astaneh"
+  },
+  "F9KtuwB4xIc": {
+   "id": "F9KtuwB4xIc",
+   "title": "The Sicilian Dragon | Yugoslav Attack | Motifs and Strategies | Chess Openings",
+   "duration": 1728,
+   "views": 21000,
+   "coach": null
+  },
+  "FCqmAcU5nNQ": {
+   "id": "FCqmAcU5nNQ",
+   "title": "Blackburne-Shilling Gambit | Italian Game | Chess Openings | IM Alex Astaneh",
+   "duration": 872,
+   "views": 22000,
+   "coach": "IM Alex Astaneh"
+  },
+  "FNx7zRoYnGA": {
+   "id": "FNx7zRoYnGA",
+   "title": "How to achieve checkmate with King and 2 Bishops | King & 2 Bishops vs King | Fundamental Checkmates",
+   "duration": 433,
+   "views": 5900,
+   "coach": null
+  },
+  "FXxgPK5AceU": {
+   "id": "FXxgPK5AceU",
+   "title": "Learn the Philidor Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov",
+   "duration": 509,
+   "views": 26000,
+   "coach": "GM Alex Ipatov"
+  },
+  "FbaW0F1UITI": {
+   "id": "FbaW0F1UITI",
+   "title": "How to play with equal Minor Pieces | Positional Play | GM Sam Shankland",
+   "duration": 915,
+   "views": 2200,
+   "coach": "GM Sam Shankland"
+  },
+  "Fbmb5ZBG4DM": {
+   "id": "Fbmb5ZBG4DM",
+   "title": "Fried Liver Attack | Attacking Gambit in the Italian | Chess Opening Tricks and Traps to Win Fast",
+   "duration": 616,
+   "views": 13000,
+   "coach": null
+  },
+  "Fx3_D72LATg": {
+   "id": "Fx3_D72LATg",
+   "title": "How to play against Weak Squares | Karpov - Polgar | Intermediate Level | IM Alex Astaneh",
+   "duration": 361,
+   "views": 2400,
+   "coach": "IM Alex Astaneh"
+  },
+  "FyvJMCDeeT4": {
+   "id": "FyvJMCDeeT4",
+   "title": "King Safety in Chess - No.1 Priority for every Beginner | Chess Basics | IM Alex Astaneh",
+   "duration": 2108,
+   "views": 6500,
+   "coach": "IM Alex Astaneh"
+  },
+  "G9JJuq2xH8c": {
+   "id": "G9JJuq2xH8c",
+   "title": "How to play with the Good Knight against the Bad Bishop | Minor Piece Play | IM Alex Astaneh",
+   "duration": 1766,
+   "views": 6100,
+   "coach": "IM Alex Astaneh"
+  },
+  "G9LOXXrTzhw": {
+   "id": "G9LOXXrTzhw",
+   "title": "Chess Visualization Training from Black's Perspective | Chess Visualization Training",
+   "duration": 696,
+   "views": 2000,
+   "coach": null
+  },
+  "GAca-mJFRo0": {
+   "id": "GAca-mJFRo0",
+   "title": "Watch out for the Windmill | Part I | Chess Tactics | Beginner Level | IM Alex Astaneh",
+   "duration": 904,
+   "views": 5800,
+   "coach": "IM Alex Astaneh"
+  },
+  "GDdn5sP2WFc": {
+   "id": "GDdn5sP2WFc",
+   "title": "Italian Game | Queen Trap in the Max Lange Attack | Chess Openings | IM Alex Astaneh",
+   "duration": 526,
+   "views": 14000,
+   "coach": "IM Alex Astaneh"
+  },
+  "GuSUp1b2FNk": {
+   "id": "GuSUp1b2FNk",
+   "title": "How to checkmate in four moves? | Scholar’s Mate | Basic Checkmates",
+   "duration": 367,
+   "views": 4300,
+   "coach": null
+  },
+  "HFayM0nahLI": {
+   "id": "HFayM0nahLI",
+   "title": "Analyzing my best Rook Endgame! | Practical Rook and Pawn Endgames | GM Alex Ipatov",
+   "duration": 608,
+   "views": 3000,
+   "coach": "GM Alex Ipatov"
+  },
+  "HI8oS-NQp0A": {
+   "id": "HI8oS-NQp0A",
+   "title": "How to evaluate Chess Positions | Principles & Key Factors | Improver Level | IM Alex Astaneh",
+   "duration": 1201,
+   "views": 16000,
+   "coach": "IM Alex Astaneh"
+  },
+  "HJ6a045uslk": {
+   "id": "HJ6a045uslk",
+   "title": "The Halloween Gambit | Four Knights Game | Chess Openings | Gambits | IM Andrey Ostrovskiy",
+   "duration": 725,
+   "views": 4300,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "HNrNYys9eHU": {
+   "id": "HNrNYys9eHU",
+   "title": "The French Defense | Tarrasch Variation | Closed Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1403,
+   "views": 21000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "HQKrz1pgluM": {
+   "id": "HQKrz1pgluM",
+   "title": "The Sicilian Defense after 2…e6 | Introduction – Part 3, Strategies, Plans & Ideas | Chess Openings",
+   "duration": 968,
+   "views": 29000,
+   "coach": null
+  },
+  "H_oPb4njqCg": {
+   "id": "H_oPb4njqCg",
+   "title": "Queen Sacrifice leads to a Smothered Mate | Smothered Mate | Part 2 | Basic Checkmates",
+   "duration": 371,
+   "views": 2700,
+   "coach": null
+  },
+  "Hdj3Xvl-d-A": {
+   "id": "Hdj3Xvl-d-A",
+   "title": "Italian Game | Giuoco Piano | Greco Gambit – Traditional Line | Chess Openings | Alex Astaneh",
+   "duration": 1685,
+   "views": 101000,
+   "coach": null
+  },
+  "HfziPP7W-rM": {
+   "id": "HfziPP7W-rM",
+   "title": "Challenging your Knowledge of the English Opening | Exercise Solution | IM Andrey Ostrovskiy",
+   "duration": 364,
+   "views": 1900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "HgzcN2JnbtU": {
+   "id": "HgzcN2JnbtU",
+   "title": "Caro-Kann Defense | The Breyer Variation | IM Alex Astaneh",
+   "duration": 495,
+   "views": 31000,
+   "coach": "IM Alex Astaneh"
+  },
+  "IKDkxv6PWf8": {
+   "id": "IKDkxv6PWf8",
+   "title": "Most common Chess Tactics every Player needs to know | Attack & Defense | IM Andrey Ostrovskiy",
+   "duration": 1329,
+   "views": 4900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "ITQwXN9hXms": {
+   "id": "ITQwXN9hXms",
+   "title": "Queen’s Gambit | Basic Ideas, Plans & Strategies | Chess Openings | Andrey Ostrovskiy",
+   "duration": 1001,
+   "views": 97000,
+   "coach": null
+  },
+  "IlzJvoyms9E": {
+   "id": "IlzJvoyms9E",
+   "title": "How to play the Kings Indian Defense | KID Structure 3 - Black | Advanced Level | GM Mauricio Flores",
+   "duration": 1690,
+   "views": 1800,
+   "coach": "GM Mauricio Flores"
+  },
+  "IojBXbAFJp4": {
+   "id": "IojBXbAFJp4",
+   "title": "A serious Mistake decided the Game | Lichess Livestream | IM Alex Astaneh",
+   "duration": 614,
+   "views": 477,
+   "coach": "IM Alex Astaneh"
+  },
+  "Iu1f7axtccQ": {
+   "id": "Iu1f7axtccQ",
+   "title": "How to identify Hanging Pieces | Beginner Level | IM Alex Astaneh | 2D",
+   "duration": 824,
+   "views": 13000,
+   "coach": "IM Alex Astaneh"
+  },
+  "J5Qr_3boEqM": {
+   "id": "J5Qr_3boEqM",
+   "title": "The London System | Basic Plans, Ideas & Strategies | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 650,
+   "views": 44000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "J67FakCQ878": {
+   "id": "J67FakCQ878",
+   "title": "Stay calm when sacrificing your Rook | Rook Sacrifices | Beginner Level | IM Alex Astaneh",
+   "duration": 1348,
+   "views": 1600,
+   "coach": "IM Alex Astaneh"
+  },
+  "J7er5uKBvF8": {
+   "id": "J7er5uKBvF8",
+   "title": "Spotting tactical Patterns and tactical Opportunities | Chess Tactics | IM Alex Astaneh",
+   "duration": 1467,
+   "views": 10000,
+   "coach": "IM Alex Astaneh"
+  },
+  "JASThoSmImw": {
+   "id": "JASThoSmImw",
+   "title": "Caro-Kann Defense | Introduction & Variation Overview ⎸Chess Openings | Alex Astaneh (Astaneh Chess)",
+   "duration": 545,
+   "views": 46000,
+   "coach": null
+  },
+  "JGtvMx3RJS4": {
+   "id": "JGtvMx3RJS4",
+   "title": "Meaning of the Pawn Chain in the French Defense | Middlegame | Advanced Level | GM Alex Lenderman",
+   "duration": 1198,
+   "views": 2000,
+   "coach": "GM Alex Lenderman"
+  },
+  "JSnLAaNcsbU": {
+   "id": "JSnLAaNcsbU",
+   "title": "Unfolding the Full Potential of the Bishop Pair | Positional Play | GM Sam Shankland",
+   "duration": 1042,
+   "views": 3800,
+   "coach": "GM Sam Shankland"
+  },
+  "JUcLnAkTOPc": {
+   "id": "JUcLnAkTOPc",
+   "title": "How to play against Isolated Pawns | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 1258,
+   "views": 3200,
+   "coach": "GM Alex Lenderman"
+  },
+  "JaarusbXpJQ": {
+   "id": "JaarusbXpJQ",
+   "title": "Must-Know Smothered Mates in the Opening Stage | Chess Beginner Lecture",
+   "duration": 1125,
+   "views": 2100,
+   "coach": null
+  },
+  "Jf87lQByoa4": {
+   "id": "Jf87lQByoa4",
+   "title": "Key Characteristics of Tactics | Chess Tactics | IM Alex Astaneh",
+   "duration": 603,
+   "views": 5500,
+   "coach": "IM Alex Astaneh"
+  },
+  "JySK4_6x6Q4": {
+   "id": "JySK4_6x6Q4",
+   "title": "The Opposition | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 469,
+   "views": 3200,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "K0VwwtBOfKc": {
+   "id": "K0VwwtBOfKc",
+   "title": "How to achieve checkmate with King, Knight & Bishop vs King | W-Maneuver | Fundamental Checkmates",
+   "duration": 697,
+   "views": 4200,
+   "coach": null
+  },
+  "KUzgDLUQ2EU": {
+   "id": "KUzgDLUQ2EU",
+   "title": "Amazing Chess Game by Brilliant Young Carlsen | Carlsen vs Grischuk | Linares, 2009",
+   "duration": 1107,
+   "views": 3500,
+   "coach": null
+  },
+  "K_-Yt2NxTU4": {
+   "id": "K_-Yt2NxTU4",
+   "title": "Calculate the best Moves in Chess | Checks, Captures & Threats Method | IM Alex Astaneh",
+   "duration": 1265,
+   "views": 27000,
+   "coach": "IM Alex Astaneh"
+  },
+  "KkZOzMa9jNc": {
+   "id": "KkZOzMa9jNc",
+   "title": "The Elephant Trap | Queen Sacrifice in the Queen's Gambit | 2D Reupload",
+   "duration": 338,
+   "views": 3000,
+   "coach": null
+  },
+  "KoClhMkqXcs": {
+   "id": "KoClhMkqXcs",
+   "title": "How to optimize your Pieces | The King | Chess for Beginners",
+   "duration": 442,
+   "views": 2000,
+   "coach": null
+  },
+  "KpWjvoQ21Qo": {
+   "id": "KpWjvoQ21Qo",
+   "title": "Typical Problems in the Opening lead to a lost Game | Lichess Livestream | IM Alex Astaneh",
+   "duration": 773,
+   "views": 858,
+   "coach": "IM Alex Astaneh"
+  },
+  "L-u5leFcSis": {
+   "id": "L-u5leFcSis",
+   "title": "Italian Game | Deutz Gambit | Chess Openings | IM Alex Astaneh",
+   "duration": 1358,
+   "views": 49000,
+   "coach": "IM Alex Astaneh"
+  },
+  "L9USYS0sles": {
+   "id": "L9USYS0sles",
+   "title": "How the Bishop Pair can decide the Game | Chess Middlegame Strategy",
+   "duration": 999,
+   "views": 2100,
+   "coach": null
+  },
+  "LVw8-VxK-YM": {
+   "id": "LVw8-VxK-YM",
+   "title": "How to Train Chess Visualization? | Part 1 | Chess Visualization Training",
+   "duration": 771,
+   "views": 30000,
+   "coach": null
+  },
+  "LWUjbWze8FU": {
+   "id": "LWUjbWze8FU",
+   "title": "The Sicilian Defense after 2…d6 | Introduction - Part 1, Strategies, Plans & Ideas | Chess Openings",
+   "duration": 1126,
+   "views": 35000,
+   "coach": null
+  },
+  "LbrZnV38VMY": {
+   "id": "LbrZnV38VMY",
+   "title": "How to play the Grob Attack | Chess Opening | IM Andrey Ostrovskiy",
+   "duration": 1702,
+   "views": 20000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "LgAxCVx3JrI": {
+   "id": "LgAxCVx3JrI",
+   "title": "The Power of Central Pawns",
+   "duration": 950,
+   "views": 355,
+   "coach": null
+  },
+  "LmEZzUaMLDo": {
+   "id": "LmEZzUaMLDo",
+   "title": "How to attack on opposite Wings | Intermediate Level | GM Dejan Bojkov",
+   "duration": 1046,
+   "views": 1600,
+   "coach": "GM Dejan Bojkov"
+  },
+  "LotvVXXTNxk": {
+   "id": "LotvVXXTNxk",
+   "title": "Forcing your Opponent to a draw with the Vancura Position | Rook Endgames | GM Alex Ipatov",
+   "duration": 434,
+   "views": 6300,
+   "coach": "GM Alex Ipatov"
+  },
+  "M4EsxpF7jlw": {
+   "id": "M4EsxpF7jlw",
+   "title": "How to play with Space Advantage | Part 2 | GM Alex Lenderman",
+   "duration": 1231,
+   "views": 2100,
+   "coach": "GM Alex Lenderman"
+  },
+  "MNhVWYLXmVw": {
+   "id": "MNhVWYLXmVw",
+   "title": "How to defend in a very active Way | Active Defense for Beginner",
+   "duration": 1190,
+   "views": 2500,
+   "coach": null
+  },
+  "N3z5hSdoYCw": {
+   "id": "N3z5hSdoYCw",
+   "title": "Introduction to Hanging Pawns | Pawn Structures | Improver Level | IM Alex Astaneh",
+   "duration": 436,
+   "views": 4900,
+   "coach": "IM Alex Astaneh"
+  },
+  "N8IM8s958A8": {
+   "id": "N8IM8s958A8",
+   "title": "Best Chess Openings for Beginners | Basic Ideas & Principles | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 511,
+   "views": 424000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "NAh79wD7y-s": {
+   "id": "NAh79wD7y-s",
+   "title": "Did you calculate correctly? | Checks, Captures & Threats Method - Exercise Solution",
+   "duration": 495,
+   "views": 8300,
+   "coach": null
+  },
+  "NBJOF2rAW-A": {
+   "id": "NBJOF2rAW-A",
+   "title": "What to do with Doubled Pawns in the Center? | Chess Strategy | Intermediate Level | GM Ivan Sokolov",
+   "duration": 1098,
+   "views": 3400,
+   "coach": "GM Ivan Sokolov"
+  },
+  "NJr9cEKn8uo": {
+   "id": "NJr9cEKn8uo",
+   "title": "Lasker Trap | Chess Opening Trap for Black | Secret Chess Opening Tricks and Traps to Win Fast",
+   "duration": 441,
+   "views": 10000,
+   "coach": null
+  },
+  "NK8kmdw4MWM": {
+   "id": "NK8kmdw4MWM",
+   "title": "Understand the main Weaknesses of your own Position | Defense & Counterattack | IM Andrey Ostrovskiy",
+   "duration": 1070,
+   "views": 849,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "NNFEZfYJOZc": {
+   "id": "NNFEZfYJOZc",
+   "title": "How to Trade and Exchange Pieces in Chess | Chess Fundamentals | FM Elliott Liu",
+   "duration": 699,
+   "views": 5600,
+   "coach": "FM Elliott Liu"
+  },
+  "NSJVVRvW28Y": {
+   "id": "NSJVVRvW28Y",
+   "title": "Risk vs Reward - Become a better Decision Maker in Chess | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1529,
+   "views": 2500,
+   "coach": "IM Alex Astaneh"
+  },
+  "NTiNg6h9p3c": {
+   "id": "NTiNg6h9p3c",
+   "title": "Trapping Bad Pieces in the Middlegame | Chess Tactics",
+   "duration": 454,
+   "views": 2200,
+   "coach": null
+  },
+  "NoX9wHv7da8": {
+   "id": "NoX9wHv7da8",
+   "title": "Winning after 18 moves with the Yugoslav Attack | Tal vs Sviridov | Stuttgart (1969)",
+   "duration": 657,
+   "views": 3300,
+   "coach": null
+  },
+  "O8arEwebHSs": {
+   "id": "O8arEwebHSs",
+   "title": "How to identify and exploit Static Imbalances in Chess | Improver Level | IM Kostya Kavutskiy",
+   "duration": 1287,
+   "views": 12000,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "ODmxr77yCFs": {
+   "id": "ODmxr77yCFs",
+   "title": "Draws in Chess | Chess Fundamentals | FM Elliott Liu",
+   "duration": 955,
+   "views": 3500,
+   "coach": "FM Elliott Liu"
+  },
+  "OL42PYJS4Cg": {
+   "id": "OL42PYJS4Cg",
+   "title": "Learn Chess Notation - The Language of Chess | Chess Fundamentals | FM Elliott Liu",
+   "duration": 804,
+   "views": 7100,
+   "coach": "FM Elliott Liu"
+  },
+  "OOC1gSC2Cnw": {
+   "id": "OOC1gSC2Cnw",
+   "title": "The Lolli Attack | A dangerous Weapon for White in the Italian | Chess Openings | IM Alex Astaneh",
+   "duration": 1113,
+   "views": 34000,
+   "coach": "IM Alex Astaneh"
+  },
+  "OWUcrOUadzU": {
+   "id": "OWUcrOUadzU",
+   "title": "Be aware of Weak Squares | Part I | Chess Strategy | Chess Middlegame | IM Alex Astaneh | 2D",
+   "duration": 1261,
+   "views": 20000,
+   "coach": "IM Alex Astaneh"
+  },
+  "OXINGVBw2KM": {
+   "id": "OXINGVBw2KM",
+   "title": "The Sicilian Najdorf | Main Plans and Strategies | 2D Reupload",
+   "duration": 2062,
+   "views": 9000,
+   "coach": null
+  },
+  "P3lXLFhBTgM": {
+   "id": "P3lXLFhBTgM",
+   "title": "Winning Ideas and Strategies for Black in the Carlsbad Structure | GM Alex Lenderman",
+   "duration": 1229,
+   "views": 9100,
+   "coach": "GM Alex Lenderman"
+  },
+  "P5wncBtmFnY": {
+   "id": "P5wncBtmFnY",
+   "title": "Must-Know Methods of Defense in Chess | Part 3 | Defense & Counterattack | IM Andrey Ostrovskiy",
+   "duration": 1076,
+   "views": 1600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "P9i_cSdhTto": {
+   "id": "P9i_cSdhTto",
+   "title": "Line Blocking and Line Clearing in Chess | Chess Tactics",
+   "duration": 486,
+   "views": 2600,
+   "coach": null
+  },
+  "PFyLrYSe4jY": {
+   "id": "PFyLrYSe4jY",
+   "title": "Always look for tactical Motifs | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1256,
+   "views": 1700,
+   "coach": "IM Alex Astaneh"
+  },
+  "POQOQdj5RSE": {
+   "id": "POQOQdj5RSE",
+   "title": "Congratulation to my Opponent - A Game on a Knife Edge | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1668,
+   "views": 569,
+   "coach": "IM Alex Astaneh"
+  },
+  "PaSbzqI5Yko": {
+   "id": "PaSbzqI5Yko",
+   "title": "The Advantage of the Bishop Pair - How to exploit this effectively | Intermediate | IM Alex Astaneh",
+   "duration": 1491,
+   "views": 6000,
+   "coach": "IM Alex Astaneh"
+  },
+  "PaXNiJuzyE0": {
+   "id": "PaXNiJuzyE0",
+   "title": "Got outplayed in the Middlegame | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1601,
+   "views": 777,
+   "coach": "IM Alex Astaneh"
+  },
+  "PdmUX2qC5lY": {
+   "id": "PdmUX2qC5lY",
+   "title": "How to Identify Unprotected Points | Beginner Level | IM Alex Astaneh | 2D",
+   "duration": 929,
+   "views": 18000,
+   "coach": "IM Alex Astaneh"
+  },
+  "Pn3XpW06qIw": {
+   "id": "Pn3XpW06qIw",
+   "title": "How to find the right Plan? | Evaluation Training Lesson | Improver Level | IM Alex Astaneh",
+   "duration": 1930,
+   "views": 3800,
+   "coach": "IM Alex Astaneh"
+  },
+  "PoPyAa-gApw": {
+   "id": "PoPyAa-gApw",
+   "title": "Don't make Strategic Concessions to get more Pieces Off the Board | Livestream | IM Alex Astaneh",
+   "duration": 1021,
+   "views": 997,
+   "coach": "IM Alex Astaneh"
+  },
+  "PzmTEz2hlak": {
+   "id": "PzmTEz2hlak",
+   "title": "Important Endgame Principles and Techniques for Beginners | Beginner Level | IM Alex Astaneh",
+   "duration": 949,
+   "views": 9700,
+   "coach": "IM Alex Astaneh"
+  },
+  "Q6IcR-OfYNs": {
+   "id": "Q6IcR-OfYNs",
+   "title": "How to Defend against Checkmate | Chess Fundamentals | FM Elliott Liu",
+   "duration": 854,
+   "views": 1800,
+   "coach": "FM Elliott Liu"
+  },
+  "QA9vDCCPb14": {
+   "id": "QA9vDCCPb14",
+   "title": "When the Knight is better than the Bishop | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 833,
+   "views": 632,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "QNYyv4CZYpY": {
+   "id": "QNYyv4CZYpY",
+   "title": "How to achieve checkmate with King and Rook | King & Rook vs King | Fundamental Checkmates",
+   "duration": 424,
+   "views": 4900,
+   "coach": null
+  },
+  "QOH4arFPn-k": {
+   "id": "QOH4arFPn-k",
+   "title": "How to successfully attack the enemy King with advanced Pawns | Attacking Chess | GM Dejan Bojkov",
+   "duration": 1310,
+   "views": 2700,
+   "coach": "GM Dejan Bojkov"
+  },
+  "QPnjrAYn3-8": {
+   "id": "QPnjrAYn3-8",
+   "title": "How to play with Isolated Pawns | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 1063,
+   "views": 9400,
+   "coach": "GM Alex Lenderman"
+  },
+  "QRVbAx3Sa44": {
+   "id": "QRVbAx3Sa44",
+   "title": "Best Strategies to crush the Opponent's King | Attack & Defense | IM Andrey Ostrovskiy",
+   "duration": 1396,
+   "views": 1200,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "QUrqG-uAsFQ": {
+   "id": "QUrqG-uAsFQ",
+   "title": "Don't miss this important Rook Endgame Technique | Beginner Level | GM Alex Ipatov",
+   "duration": 424,
+   "views": 5800,
+   "coach": "GM Alex Ipatov"
+  },
+  "QosucU86QHM": {
+   "id": "QosucU86QHM",
+   "title": "Be careful! One Move can change everything - Dynamic Imbalances | Improver | IM Kostya Kavutskiy",
+   "duration": 1321,
+   "views": 6800,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "Qp1UIGS9Waw": {
+   "id": "Qp1UIGS9Waw",
+   "title": "How to handle connected Passed Pawns in Bishop Endgames? | Intermediate Level | IM Andrey Ostrovskiy",
+   "duration": 1116,
+   "views": 1200,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "QvFEuakb8xc": {
+   "id": "QvFEuakb8xc",
+   "title": "The Importance and Power of Space Advantage in the Endgame | Endgame Strategy | GM Sipke Ernst",
+   "duration": 741,
+   "views": 864,
+   "coach": "GM Sipke Ernst"
+  },
+  "R3HDOPWmHHs": {
+   "id": "R3HDOPWmHHs",
+   "title": "The English Opening | Basic Plans, Ideas & Strategies | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1714,
+   "views": 59000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "RABEMps2rUM": {
+   "id": "RABEMps2rUM",
+   "title": "Everything you need to know about Sacrifices | Beginner Strategy | Beginner Level | IM Alex Astaneh",
+   "duration": 1444,
+   "views": 3600,
+   "coach": "IM Alex Astaneh"
+  },
+  "ROHaSIps0ws": {
+   "id": "ROHaSIps0ws",
+   "title": "Remember the Cheron Position in Rook and Pawn Endgames | Practical Rook Endgames | GM Alex Ipatov",
+   "duration": 602,
+   "views": 5500,
+   "coach": "GM Alex Ipatov"
+  },
+  "RnGrkMI7bc0": {
+   "id": "RnGrkMI7bc0",
+   "title": "Unconventional Strategies in the Carlsbad Structure | Pawn Structures | GM Alex Lenderman",
+   "duration": 1388,
+   "views": 4900,
+   "coach": "GM Alex Lenderman"
+  },
+  "RpVvAwMBucw": {
+   "id": "RpVvAwMBucw",
+   "title": "Learn the SWAP Method | Passive Positions in Chess",
+   "duration": 1411,
+   "views": 6500,
+   "coach": null
+  },
+  "Rukux2I5dHY": {
+   "id": "Rukux2I5dHY",
+   "title": "The 3 Phases of a Chess Game | Chess Fundamentals | FM Elliott Liu",
+   "duration": 1343,
+   "views": 7000,
+   "coach": "FM Elliott Liu"
+  },
+  "SIYbjlVL_EI": {
+   "id": "SIYbjlVL_EI",
+   "title": "Blockade - Part II",
+   "duration": 1492,
+   "views": 218,
+   "coach": null
+  },
+  "SNlgM5k4srQ": {
+   "id": "SNlgM5k4srQ",
+   "title": "When is the right Moment to create an Open File | Chess Masterclass | IM Alex Astaneh",
+   "duration": 1617,
+   "views": 2600,
+   "coach": "IM Alex Astaneh"
+  },
+  "SYmRhYnr6UU": {
+   "id": "SYmRhYnr6UU",
+   "title": "Don't create Weaknesses if you are Underdeveloped | Lichess Livestream | IM Alex Astaneh",
+   "duration": 583,
+   "views": 1000,
+   "coach": "IM Alex Astaneh"
+  },
+  "Sb35_qa3yAM": {
+   "id": "Sb35_qa3yAM",
+   "title": "The Double Gambit Accepted | Equal Chances for White & Black in the Scotch Gambit | IM Alex Astaneh",
+   "duration": 977,
+   "views": 12000,
+   "coach": "IM Alex Astaneh"
+  },
+  "Sm8LAMf_kVI": {
+   "id": "Sm8LAMf_kVI",
+   "title": "A painful Lesson how to play the Caro-Kann Defense | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1256,
+   "views": 3700,
+   "coach": "IM Alex Astaneh"
+  },
+  "SqSzZe5D-H0": {
+   "id": "SqSzZe5D-H0",
+   "title": "Attention!! Why you should not always stick to the Point System of the Pieces | IM Kostya Kavutskiy",
+   "duration": 1243,
+   "views": 1400,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "SrkP5xvjQZA": {
+   "id": "SrkP5xvjQZA",
+   "title": "How to use Zugzwang in the Endgame | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 551,
+   "views": 1900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "StM_sQj3Z4I": {
+   "id": "StM_sQj3Z4I",
+   "title": "How to Improve your Chess Visualization? | Part 4 in 2D | Chess Vision and Calculation Training",
+   "duration": 579,
+   "views": 5000,
+   "coach": null
+  },
+  "T6IRiLjiN-A": {
+   "id": "T6IRiLjiN-A",
+   "title": "The Polerio Defense | Black's main Option in the Two Knights Defense | IM Alex Astaneh",
+   "duration": 933,
+   "views": 27000,
+   "coach": "IM Alex Astaneh"
+  },
+  "T7Lk6Dtv3Bc": {
+   "id": "T7Lk6Dtv3Bc",
+   "title": "The Sicilian Defense after 2…e6 | Introduction – Part 3, Strategies, Plans & Ideas | 2D Reupload",
+   "duration": 968,
+   "views": 8600,
+   "coach": null
+  },
+  "TSTnJNs9wdw": {
+   "id": "TSTnJNs9wdw",
+   "title": "Queen's Gambit Declined | Modern & Exchange Variation | Plans & Strategies | Chess Openings",
+   "duration": 1344,
+   "views": 19000,
+   "coach": null
+  },
+  "TUoXHQTwBfM": {
+   "id": "TUoXHQTwBfM",
+   "title": "Elephant Trap | Queen Sacrifice in the Queen's Gambit | Chess Opening Tricks and Traps to Win Fast",
+   "duration": 338,
+   "views": 8600,
+   "coach": null
+  },
+  "TcxssORt9M8": {
+   "id": "TcxssORt9M8",
+   "title": "The French Defense | Exchange Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1122,
+   "views": 32000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "TmB6Pg-7KI0": {
+   "id": "TmB6Pg-7KI0",
+   "title": "How to attack Weak Squares in a castled Position | Intermediate Level | GM Dejan Bojkov",
+   "duration": 1075,
+   "views": 2500,
+   "coach": "GM Dejan Bojkov"
+  },
+  "U37aZeUnjYA": {
+   "id": "U37aZeUnjYA",
+   "title": "Same Colored Bishops Endgame | Part 1 | Endgame Strategy  | IM Andrey Ostrovskiy",
+   "duration": 983,
+   "views": 3700,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "U9sN1q8MrTM": {
+   "id": "U9sN1q8MrTM",
+   "title": "The Ruy Lopez | Open Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1435,
+   "views": 23000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "UAaBFgwoOzk": {
+   "id": "UAaBFgwoOzk",
+   "title": "Evaluation to Find the Best Chess Moves in any Position | Chess Strategy",
+   "duration": 1164,
+   "views": 5800,
+   "coach": null
+  },
+  "UEeSu6FVYJ4": {
+   "id": "UEeSu6FVYJ4",
+   "title": "General Opening Guidelines for Beginners",
+   "duration": 1205,
+   "views": 8700,
+   "coach": null
+  },
+  "UEk4UTmcgrg": {
+   "id": "UEk4UTmcgrg",
+   "title": "How to use Lead in Development for your Advantage | Chess Strategy | GM Sam Shankland",
+   "duration": 936,
+   "views": 8500,
+   "coach": "GM Sam Shankland"
+  },
+  "UFDyNgkIFuw": {
+   "id": "UFDyNgkIFuw",
+   "title": "The powerful Rook Lift | Chess Attacking Strategy | GM Dejan Bojkov",
+   "duration": 1179,
+   "views": 3100,
+   "coach": "GM Dejan Bojkov"
+  },
+  "UGNR3nA6tNc": {
+   "id": "UGNR3nA6tNc",
+   "title": "The famous Alekhine's Gun that every Chess Player Must Know | Improver Level | IM Kostya Kavutskiy",
+   "duration": 1135,
+   "views": 2300,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "ULKs5mrtHUk": {
+   "id": "ULKs5mrtHUk",
+   "title": "Best Ways to attack Pawn Chains | Key Strategies & Ideas | Chess Strategy",
+   "duration": 1243,
+   "views": 8300,
+   "coach": null
+  },
+  "UWVKBx3Sl1w": {
+   "id": "UWVKBx3Sl1w",
+   "title": "When to convert into a King & Pawn Endgame | Endgame Techniques",
+   "duration": 983,
+   "views": 1900,
+   "coach": null
+  },
+  "UXuxyQdxmp0": {
+   "id": "UXuxyQdxmp0",
+   "title": "How to find the Threat that creates the biggest Problems for your Opponent | Chess for Beginners",
+   "duration": 780,
+   "views": 5300,
+   "coach": null
+  },
+  "UmdyTX5yzQc": {
+   "id": "UmdyTX5yzQc",
+   "title": "Counterattack - Attacking is the best Form of Defense | Part 1 | Defense & Counterattack",
+   "duration": 951,
+   "views": 1500,
+   "coach": null
+  },
+  "Upy5pGBZC2k": {
+   "id": "Upy5pGBZC2k",
+   "title": "Once in a Lifetime you have to sacrifice your Queen | Queen Sacrifice in Chess | IM Alex Astaneh",
+   "duration": 1440,
+   "views": 1100,
+   "coach": "IM Alex Astaneh"
+  },
+  "UvqBIkQGYqQ": {
+   "id": "UvqBIkQGYqQ",
+   "title": "How to play with Hanging Pawns | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 998,
+   "views": 4800,
+   "coach": "GM Alex Lenderman"
+  },
+  "Uw3ZL2rnSBs": {
+   "id": "Uw3ZL2rnSBs",
+   "title": "Queen's Gambit | Basic Ideas, Plans & Strategies | Chess Openings | 2D Reupload",
+   "duration": 1001,
+   "views": 8600,
+   "coach": null
+  },
+  "UxAtqiJ6wtY": {
+   "id": "UxAtqiJ6wtY",
+   "title": "The Power of passed Pawns in the Endgame | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1156,
+   "views": 971,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "VOiM1c2H_e8": {
+   "id": "VOiM1c2H_e8",
+   "title": "Minority Attack - Part I",
+   "duration": 1000,
+   "views": 282,
+   "coach": null
+  },
+  "VQBSotLDRnA": {
+   "id": "VQBSotLDRnA",
+   "title": "The Elephant Gambit | Queen's Pawn Countergambit | Chess Openings | Gambits | Andrey Ostrovskiy",
+   "duration": 836,
+   "views": 10000,
+   "coach": null
+  },
+  "VWeD6vUq7w8": {
+   "id": "VWeD6vUq7w8",
+   "title": "Trap in the Center Attack - Italian Game | Chess Opening Tricks and Traps to Win Fast",
+   "duration": 340,
+   "views": 43000,
+   "coach": null
+  },
+  "VjwSudAqLn8": {
+   "id": "VjwSudAqLn8",
+   "title": "The 4 most important Pins in Chess | Chess Tactics | IM Alex Astaneh",
+   "duration": 1430,
+   "views": 8600,
+   "coach": "IM Alex Astaneh"
+  },
+  "VvR0dqawwyU": {
+   "id": "VvR0dqawwyU",
+   "title": "Study tactical Puzzles from your own Games | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1713,
+   "views": 1000,
+   "coach": "IM Alex Astaneh"
+  },
+  "W7RD4QZ8VPI": {
+   "id": "W7RD4QZ8VPI",
+   "title": "The Ruy Lopez | Modern Steinitz Defense | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1450,
+   "views": 21000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "WChrD2tXiWQ": {
+   "id": "WChrD2tXiWQ",
+   "title": "How to Improve your Chess Visualization? | Chess Vision and Calculation Training | Alex Astaneh",
+   "duration": 723,
+   "views": 303000,
+   "coach": null
+  },
+  "WG0aFQ0UA7c": {
+   "id": "WG0aFQ0UA7c",
+   "title": "Queen's Gambit Accepted | Mainlines with 3.Nf3, Plans & Strategies | 2D Reupload",
+   "duration": 1748,
+   "views": 3600,
+   "coach": null
+  },
+  "WLUDzDL4HZo": {
+   "id": "WLUDzDL4HZo",
+   "title": "13-Year old Bobby Fischer plays the “Game of the Century” | Bobby Fischer vs Donald Byrne (1956)",
+   "duration": 1102,
+   "views": 3400,
+   "coach": null
+  },
+  "WOK5fSPSHZc": {
+   "id": "WOK5fSPSHZc",
+   "title": "Fight for a Draw | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1273,
+   "views": 1000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "WSHBceKlJiY": {
+   "id": "WSHBceKlJiY",
+   "title": "How to Improve your Chess Visualization? | Part 1 in 2D | Chess Vision and Calculation Training",
+   "duration": 761,
+   "views": 24000,
+   "coach": null
+  },
+  "WUfNLax4WrA": {
+   "id": "WUfNLax4WrA",
+   "title": "How to Improve your Chess Visualization? | Part 5 in 2D | Chess Vision and Calculation Training",
+   "duration": 825,
+   "views": 3900,
+   "coach": null
+  },
+  "X1tFgq8el-E": {
+   "id": "X1tFgq8el-E",
+   "title": "The Ruy Lopez | Morphy Defense | Anderssen Variation | Chess openings | IM Andrey Ostrovskiy",
+   "duration": 1439,
+   "views": 18000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "X5Eej8GHj5A": {
+   "id": "X5Eej8GHj5A",
+   "title": "Punishing Beginner Mistakes | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 451,
+   "views": 1400,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "XLOzK5gnjwI": {
+   "id": "XLOzK5gnjwI",
+   "title": "Understanding \"The Square of the Pawn\" Rule | Endgame Lesson | Beginner Level | IM Andrey Ostrovskiy",
+   "duration": 1056,
+   "views": 3500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "XPpwG8gGqco": {
+   "id": "XPpwG8gGqco",
+   "title": "Everything you need to know about Piece Mobilization | Beginner Level | IM Andrey Ostrovskiy",
+   "duration": 1259,
+   "views": 2500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "XQ1elENBpDI": {
+   "id": "XQ1elENBpDI",
+   "title": "How to play the Budapest Gambit | Main Ideas and Plans | Gambits | IM Andrey Ostrovskiy",
+   "duration": 1001,
+   "views": 9600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "XUoIT4WAw1E": {
+   "id": "XUoIT4WAw1E",
+   "title": "How to exploit Diagonals in the Middlegame | Chess Strategy | Improver Level | IM Andrey Ostrovskiy",
+   "duration": 1067,
+   "views": 2800,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "XWXbEIgJIcY": {
+   "id": "XWXbEIgJIcY",
+   "title": "Losing the Initiative by exchanging the wrong Piece  | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1639,
+   "views": 640,
+   "coach": "IM Alex Astaneh"
+  },
+  "XsWZX-6n6Zw": {
+   "id": "XsWZX-6n6Zw",
+   "title": "With unconventional Moves against the Sicilian Defense | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1079,
+   "views": 662,
+   "coach": "IM Alex Astaneh"
+  },
+  "XzitzJzyqbw": {
+   "id": "XzitzJzyqbw",
+   "title": "Typical Mating Patterns and Defenses against Checkmate | Attack & Defense | IM Andrey Ostrovskiy",
+   "duration": 832,
+   "views": 1800,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "YBfrzBIAHv8": {
+   "id": "YBfrzBIAHv8",
+   "title": "Maneuvering - Part I",
+   "duration": 938,
+   "views": 485,
+   "coach": null
+  },
+  "YDd3w4Tkkgs": {
+   "id": "YDd3w4Tkkgs",
+   "title": "Opposite Colored Bishops Endgames | Endgame Strategy | Intermediate Level | IM Andrey Ostrovskiy",
+   "duration": 1017,
+   "views": 2600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "YMCqdBmF-fY": {
+   "id": "YMCqdBmF-fY",
+   "title": "The Incredible Greek Gift Sacrifice in Chess | Greek Gift Sacrifice | Basic Checkmates| Alex Astaneh",
+   "duration": 730,
+   "views": 10000,
+   "coach": null
+  },
+  "ZFOIqjOV0EI": {
+   "id": "ZFOIqjOV0EI",
+   "title": "Why it makes Sense to analyze your own Rapid Games | Lichess Livestream | IM Alex Astaneh",
+   "duration": 732,
+   "views": 773,
+   "coach": "IM Alex Astaneh"
+  },
+  "ZK3LGv1_DSo": {
+   "id": "ZK3LGv1_DSo",
+   "title": "Is 10.b3 a good Option for White in the Closed Catalan? | Catalan Opening | IM Andrey Ostrovskiy",
+   "duration": 278,
+   "views": 2500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "ZTNO5R_u4Bw": {
+   "id": "ZTNO5R_u4Bw",
+   "title": "How to come up with a Plan | Basic Planning in Chess | Beginner Level | IM Alex Astaneh",
+   "duration": 1114,
+   "views": 28000,
+   "coach": "IM Alex Astaneh"
+  },
+  "ZWOaonwNGlM": {
+   "id": "ZWOaonwNGlM",
+   "title": "Caro-Kann Defense | Two Knights Variation ⎸Chess Openings | IM Alex Astaneh",
+   "duration": 1547,
+   "views": 39000,
+   "coach": "IM Alex Astaneh"
+  },
+  "ZexQ1kow1MM": {
+   "id": "ZexQ1kow1MM",
+   "title": "The absolute and relative Skewer | Chess Tactics | IM Alex Astaneh",
+   "duration": 1109,
+   "views": 2500,
+   "coach": "IM Alex Astaneh"
+  },
+  "ZqaBtEQUkXQ": {
+   "id": "ZqaBtEQUkXQ",
+   "title": "The Sicilian Defense after 2…Nc6 | Introduction – Part 2, Strategies, Plans & Ideas | Chess Openings",
+   "duration": 531,
+   "views": 13000,
+   "coach": null
+  },
+  "ZrnNZwbdxRI": {
+   "id": "ZrnNZwbdxRI",
+   "title": "Are you able to evaluate this Chess Position? | Training Lesson | Improver Level | IM Alex Astaneh",
+   "duration": 933,
+   "views": 3100,
+   "coach": "IM Alex Astaneh"
+  },
+  "_0pAwfuKCKA": {
+   "id": "_0pAwfuKCKA",
+   "title": "When capturing with the wrong Piece leads to Weaknesses | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 820,
+   "views": 827,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "_2LsiedYuuo": {
+   "id": "_2LsiedYuuo",
+   "title": "How to attack the Castled King | Attacking Strategy | Intermediate Level | GM Dejan Bojkov",
+   "duration": 1159,
+   "views": 12000,
+   "coach": "GM Dejan Bojkov"
+  },
+  "_Fr1CFXEFhA": {
+   "id": "_Fr1CFXEFhA",
+   "title": "Stop the Passed Pawn without falling into Stalemate | Queen & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1069,
+   "views": 978,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "_QdGeFXdujE": {
+   "id": "_QdGeFXdujE",
+   "title": "How to achieve checkmate with King, Knight & Bishop vs King | Delétang's Net | Fundamental Checkmate",
+   "duration": 1217,
+   "views": 10000,
+   "coach": null
+  },
+  "_VNtVAFlSwI": {
+   "id": "_VNtVAFlSwI",
+   "title": "A great Method to identify Threats in Chess | Chess Basics for Beginners",
+   "duration": 1014,
+   "views": 7500,
+   "coach": null
+  },
+  "_Wni9U2JorE": {
+   "id": "_Wni9U2JorE",
+   "title": "The Anti-Fried-Liver Defense  | A Popular Opening Choice at the Club Level | IM Alex Astaneh",
+   "duration": 447,
+   "views": 46000,
+   "coach": "IM Alex Astaneh"
+  },
+  "_dmZzWBBei8": {
+   "id": "_dmZzWBBei8",
+   "title": "How to Improve your Chess Visualization? | Part 7 | Chess Vision and Calculation Training",
+   "duration": 491,
+   "views": 5500,
+   "coach": null
+  },
+  "_iQDhRW9ibg": {
+   "id": "_iQDhRW9ibg",
+   "title": "Key Characteristics - Part II",
+   "duration": 579,
+   "views": 3400,
+   "coach": null
+  },
+  "_xRGqPpI6iE": {
+   "id": "_xRGqPpI6iE",
+   "title": "Going for the King Hunt | Chess Tactics | Improver Level | IM Kostya Kavutskiy",
+   "duration": 453,
+   "views": 1000,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "a8EczXRBS0c": {
+   "id": "a8EczXRBS0c",
+   "title": "Halosar Trap | Sneaky Opening Trap for White | Chess Opening Tricks and Traps to Win Fast",
+   "duration": 515,
+   "views": 13000,
+   "coach": null
+  },
+  "aAJ5_LsVNCs": {
+   "id": "aAJ5_LsVNCs",
+   "title": "How to improve by looking at your own Games  | Analyzing User Games | IM Andrey Ostrovskiy",
+   "duration": 1078,
+   "views": 3600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "aDyYk5h8jaY": {
+   "id": "aDyYk5h8jaY",
+   "title": "Have you made the right Decision? | Exercise Solution | Decision Making in Chess | IM Alex Astaneh",
+   "duration": 642,
+   "views": 3200,
+   "coach": "IM Alex Astaneh"
+  },
+  "aH8bxdYs_pA": {
+   "id": "aH8bxdYs_pA",
+   "title": "The Impact of Central Squares to the Attack | Chess Strategy",
+   "duration": 911,
+   "views": 1300,
+   "coach": null
+  },
+  "aPLboPLJRGs": {
+   "id": "aPLboPLJRGs",
+   "title": "How to Improve your Chess Visualization? | Part 3 in 2D | Chess Vision and Calculation Training",
+   "duration": 794,
+   "views": 7500,
+   "coach": null
+  },
+  "aQtKjqC_htI": {
+   "id": "aQtKjqC_htI",
+   "title": "The Importance of Controlling the Center | Chess Strategy | Improver Level | IM Andrey Ostrovskiy",
+   "duration": 832,
+   "views": 17000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "aWC4OawZxks": {
+   "id": "aWC4OawZxks",
+   "title": "Improve your Endgame Play with this instructive Mastergame | Beginner Level | GM Alex Ipatov",
+   "duration": 540,
+   "views": 3500,
+   "coach": "GM Alex Ipatov"
+  },
+  "a_qVyIACktM": {
+   "id": "a_qVyIACktM",
+   "title": "Italian Game | Chigorin's Trap in the Giuoco Pianissimo | Chess Opening Traps | IM Alex Astaneh",
+   "duration": 671,
+   "views": 19000,
+   "coach": "IM Alex Astaneh"
+  },
+  "agvA8NKa-Kw": {
+   "id": "agvA8NKa-Kw",
+   "title": "Important Methods to defend against checkmate | Beginner Level | IM Andrey Ostrovskiy",
+   "duration": 693,
+   "views": 2700,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "alLPVK4wCiA": {
+   "id": "alLPVK4wCiA",
+   "title": "The Accelerated Panov Variation | Tricky Lines in the Caro-Kann Defense | IM Alex Astaneh",
+   "duration": 1527,
+   "views": 57000,
+   "coach": "IM Alex Astaneh"
+  },
+  "ar8ygQjESg8": {
+   "id": "ar8ygQjESg8",
+   "title": "How to calculate the best Moves in Chess | Scanning Method - Exercise Solution  | IM Alex Astaneh",
+   "duration": 780,
+   "views": 13000,
+   "coach": "IM Alex Astaneh"
+  },
+  "avlhIPJvKv0": {
+   "id": "avlhIPJvKv0",
+   "title": "How to attack successfully with Rook and Queen Lifts | Intermediate Level | GM Dejan Bojkov",
+   "duration": 1014,
+   "views": 1400,
+   "coach": "GM Dejan Bojkov"
+  },
+  "b1Gcg0Ua_Mk": {
+   "id": "b1Gcg0Ua_Mk",
+   "title": "Crushing the Opponent with Lead in Development | Chess Strategy | GM Sam Shankland",
+   "duration": 935,
+   "views": 5700,
+   "coach": "GM Sam Shankland"
+  },
+  "bTDmVkvnYro": {
+   "id": "bTDmVkvnYro",
+   "title": "Win the Zugzwang Battle to win the Endgame | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1251,
+   "views": 1100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "bWSCv8RjWaw": {
+   "id": "bWSCv8RjWaw",
+   "title": "Chess Game Analysis - Learn to get your own Answers | Lichess Livestream | IM Alex Astaneh",
+   "duration": 858,
+   "views": 1700,
+   "coach": "IM Alex Astaneh"
+  },
+  "bYzkeLKPSKY": {
+   "id": "bYzkeLKPSKY",
+   "title": "The French Defense | Paulsen Variation | 3...Nc6 Sideline | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1412,
+   "views": 10000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "b_osez_3JF4": {
+   "id": "b_osez_3JF4",
+   "title": "The Scotch Gambit | Introduction & Perreux Variation  | Chess Openings | IM Alex Astaneh",
+   "duration": 619,
+   "views": 15000,
+   "coach": "IM Alex Astaneh"
+  },
+  "bjXid12heRA": {
+   "id": "bjXid12heRA",
+   "title": "How to win the Endgame by blockading the Passed Pawn | Queen & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 448,
+   "views": 1600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "bnepKnjTSnc": {
+   "id": "bnepKnjTSnc",
+   "title": "Challenging Game against the Modern Defense Opening | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1257,
+   "views": 820,
+   "coach": "IM Alex Astaneh"
+  },
+  "boRy4bvM-F0": {
+   "id": "boRy4bvM-F0",
+   "title": "Tactical Combinations | Advanced Tactical Patterns | Chess Tactics",
+   "duration": 570,
+   "views": 12000,
+   "coach": null
+  },
+  "brtafGXzj00": {
+   "id": "brtafGXzj00",
+   "title": "The French Defense | Rubinstein Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 998,
+   "views": 15000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "c79gSdgsMBU": {
+   "id": "c79gSdgsMBU",
+   "title": "Skewers",
+   "duration": 1077,
+   "views": 1400,
+   "coach": null
+  },
+  "cFjWAgENPds": {
+   "id": "cFjWAgENPds",
+   "title": "The important short Diagonal in same colored Bishop Endgames | Endgame Strategy",
+   "duration": 954,
+   "views": 2400,
+   "coach": null
+  },
+  "cH5i0_LvCqU": {
+   "id": "cH5i0_LvCqU",
+   "title": "Must-Know Methods of Defense in Chess | Part 2 | Defense & Counterattack | IM Andrey Ostrovskiy",
+   "duration": 929,
+   "views": 1600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "cSIwTuzK7gU": {
+   "id": "cSIwTuzK7gU",
+   "title": "Playing the Opening like Magnus Carlsen | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1521,
+   "views": 667,
+   "coach": "IM Alex Astaneh"
+  },
+  "c_8_1hXe3JA": {
+   "id": "c_8_1hXe3JA",
+   "title": "How to slow down the Opponent's Piece Development | Chess Basics | Beginner Level | IM Alex Astaneh",
+   "duration": 1105,
+   "views": 5800,
+   "coach": "IM Alex Astaneh"
+  },
+  "cgwOOSx8GX8": {
+   "id": "cgwOOSx8GX8",
+   "title": "AlphaZero's Pawn Sacrifice for Domination on the Kingside | AlphaZero vs Stockfish | IM Alex Astaneh",
+   "duration": 1310,
+   "views": 1900,
+   "coach": "IM Alex Astaneh"
+  },
+  "ckk1pjyfMXQ": {
+   "id": "ckk1pjyfMXQ",
+   "title": "Queen's Gambit Declined | Mainlines, Plans & Strategies | Mainlines with 5.Bf4 | Chess Openings",
+   "duration": 1859,
+   "views": 36000,
+   "coach": null
+  },
+  "cvyZwkECjX8": {
+   "id": "cvyZwkECjX8",
+   "title": "How powerful Outposts can decide the Game | Advanced Chess Strategy | GM Alex Lenderman",
+   "duration": 1195,
+   "views": 4300,
+   "coach": "GM Alex Lenderman"
+  },
+  "dHkYfxme6Zc": {
+   "id": "dHkYfxme6Zc",
+   "title": "The Closed Catalan Opening | Basic Plans, Ideas & Strategies | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1565,
+   "views": 18000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "dQd7iTNYF4k": {
+   "id": "dQd7iTNYF4k",
+   "title": "How to defend against common mating Patterns | Chess Fundamentals | IM Andrey Ostrovskiy",
+   "duration": 730,
+   "views": 2900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "dRhK33nr5ok": {
+   "id": "dRhK33nr5ok",
+   "title": "Understanding the importance of Open- & Semi-Open Files | Chess Masterclass | IM Alex Astaneh",
+   "duration": 963,
+   "views": 3000,
+   "coach": "IM Alex Astaneh"
+  },
+  "dSzNFadG9JU": {
+   "id": "dSzNFadG9JU",
+   "title": "Good Reasons to sacrifice your Bishops | Bishop Sacrifices | Beginner Level | IM Alex Astaneh",
+   "duration": 1660,
+   "views": 2800,
+   "coach": "IM Alex Astaneh"
+  },
+  "dWBt7JPbezk": {
+   "id": "dWBt7JPbezk",
+   "title": "Pawn Storms in the French Defense | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 1454,
+   "views": 3300,
+   "coach": "GM Alex Lenderman"
+  },
+  "dcQUiEFHFsY": {
+   "id": "dcQUiEFHFsY",
+   "title": "The Pawn Wedge - A Strategic Advantage | Pawn Structures | Intermediate Level | IM Kostya Kavutskiy",
+   "duration": 1105,
+   "views": 3000,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "dlJ7Ri0fHv8": {
+   "id": "dlJ7Ri0fHv8",
+   "title": "Superior Opposite Colored Bishops - Part II",
+   "duration": 1049,
+   "views": 170,
+   "coach": null
+  },
+  "dltD8cXE54A": {
+   "id": "dltD8cXE54A",
+   "title": "Activate your King to win the Endgame | Important Rook Endgame Principles | Part 2 | GM Alex Ipatov",
+   "duration": 203,
+   "views": 2300,
+   "coach": "GM Alex Ipatov"
+  },
+  "e1t_UEltWgA": {
+   "id": "e1t_UEltWgA",
+   "title": "Queen's Gambit Declined | Mainlines, Plans & Strategies | Mainlines with 5.Bf4 | 2D Reupload",
+   "duration": 1858,
+   "views": 6100,
+   "coach": null
+  },
+  "e66MbBFukyo": {
+   "id": "e66MbBFukyo",
+   "title": "Learn how to Attack and Capture Pieces | Chess Fundamentals | FM Elliott Liu",
+   "duration": 1298,
+   "views": 5300,
+   "coach": "FM Elliott Liu"
+  },
+  "e8vRsqXR4H4": {
+   "id": "e8vRsqXR4H4",
+   "title": "Finding the best Squares for your Pieces with Maneuvering | Chess Middlegame | GM Sam Shankland",
+   "duration": 976,
+   "views": 6600,
+   "coach": "GM Sam Shankland"
+  },
+  "eFzZYlsYMhE": {
+   "id": "eFzZYlsYMhE",
+   "title": "The Ruy Lopez | Berlin Defense | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 903,
+   "views": 23000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "eX0VWt3yVAY": {
+   "id": "eX0VWt3yVAY",
+   "title": "How to play with Space Advantage | Part 1 | GM Alex Lenderman",
+   "duration": 1357,
+   "views": 5000,
+   "coach": "GM Alex Lenderman"
+  },
+  "eXOc9nkBNf8": {
+   "id": "eXOc9nkBNf8",
+   "title": "Don't miss this IQP Masterpiece | Karpov vs Kasparov | Intermediate Level | IM Alex Astaneh",
+   "duration": 2788,
+   "views": 3600,
+   "coach": "IM Alex Astaneh"
+  },
+  "eYU9W94_MAw": {
+   "id": "eYU9W94_MAw",
+   "title": "The Advantages of a Bishop against a Knight | Positional Play | Advanced Level | GM Sam Shankland",
+   "duration": 899,
+   "views": 7000,
+   "coach": "GM Sam Shankland"
+  },
+  "ebJW67yX93g": {
+   "id": "ebJW67yX93g",
+   "title": "The most common Traps in the French Defense | Opening Tricks and Traps | IM Andrey Ostrovskiy",
+   "duration": 988,
+   "views": 23000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "eoBa81PXlmA": {
+   "id": "eoBa81PXlmA",
+   "title": "Converting the imbalanced Position after a hard Fight | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1307,
+   "views": 933,
+   "coach": "IM Alex Astaneh"
+  },
+  "f5m6FPxlYFU": {
+   "id": "f5m6FPxlYFU",
+   "title": "Latvian Gambit | Aggressive Play in the King's Knight Opening | Gambits | IM Andrey Ostrovskiy",
+   "duration": 950,
+   "views": 12000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "fJ5-GAFR0bQ": {
+   "id": "fJ5-GAFR0bQ",
+   "title": "The French Defense | Advance Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 2214,
+   "views": 59000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "fKomhFOMVRA": {
+   "id": "fKomhFOMVRA",
+   "title": "How to stop the Passed Pawn | Queen vs Pawn Endgame | Intermediate Level | IM Andrey Ostrovskiy | 2D",
+   "duration": 402,
+   "views": 8100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "fLpTz1fIAlg": {
+   "id": "fLpTz1fIAlg",
+   "title": "Prophylaxis against Pawn Levers - Strategic Planning | Chess Middlegame | GM Alex Lenderman",
+   "duration": 1185,
+   "views": 1800,
+   "coach": "GM Alex Lenderman"
+  },
+  "fRKLAJ0YF-s": {
+   "id": "fRKLAJ0YF-s",
+   "title": "Trapping your Opponent with a Decoy | Chess Tactics | Improver Level | IM Kostya Kavutskiy",
+   "duration": 545,
+   "views": 7000,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "f_MC4u6rW64": {
+   "id": "f_MC4u6rW64",
+   "title": "Winning with the Caro-Kann Defense | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1223,
+   "views": 5700,
+   "coach": "IM Alex Astaneh"
+  },
+  "fatULnQRPZ4": {
+   "id": "fatULnQRPZ4",
+   "title": "The French Defense | Tarrasch Variation | Open Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 875,
+   "views": 13000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "fbK-1iHOx30": {
+   "id": "fbK-1iHOx30",
+   "title": "How to optimize your Pieces | Knights, Rooks & Queen | Part 2 | Chess for Beginners",
+   "duration": 975,
+   "views": 3300,
+   "coach": null
+  },
+  "fkFXB2V3SY8": {
+   "id": "fkFXB2V3SY8",
+   "title": "Key Squares in King and Pawn Endgames | Part 1 | Beginner Endgame Technique | IM Alex Astaneh",
+   "duration": 924,
+   "views": 11000,
+   "coach": "IM Alex Astaneh"
+  },
+  "foX9cljqIv8": {
+   "id": "foX9cljqIv8",
+   "title": "Why counting Material is important for Chess Beginners | Chess Fundamentals | IM Alex Astaneh",
+   "duration": 480,
+   "views": 5100,
+   "coach": "IM Alex Astaneh"
+  },
+  "fsB2cNjFeg4": {
+   "id": "fsB2cNjFeg4",
+   "title": "The London System | Mainline with 9.Ne5 | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1445,
+   "views": 19000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "fwm1oErWoqQ": {
+   "id": "fwm1oErWoqQ",
+   "title": "How to evaluate a Chess Position | Training Lesson | Improver Level | IM Alex Astaneh",
+   "duration": 986,
+   "views": 5900,
+   "coach": "IM Alex Astaneh"
+  },
+  "g5e0o4tbEzI": {
+   "id": "g5e0o4tbEzI",
+   "title": "The French Defense | Burn Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1348,
+   "views": 12000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "g5eAKfi7-k8": {
+   "id": "g5eAKfi7-k8",
+   "title": "Watch out for the Double Attack | Chess Tactics | IM Alex Astaneh",
+   "duration": 741,
+   "views": 3700,
+   "coach": "IM Alex Astaneh"
+  },
+  "gAxkX9Q1FPE": {
+   "id": "gAxkX9Q1FPE",
+   "title": "The best Strategies for Promotion Races | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1080,
+   "views": 1800,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "gFbY7vztHkc": {
+   "id": "gFbY7vztHkc",
+   "title": "How the active King decides the Endgame | Endgame Strategy",
+   "duration": 1304,
+   "views": 1200,
+   "coach": null
+  },
+  "gOFE9H5fKo4": {
+   "id": "gOFE9H5fKo4",
+   "title": "The 3 most important Endgame Principles in King and Pawn Endgames | Chess for Beginners",
+   "duration": 865,
+   "views": 3600,
+   "coach": null
+  },
+  "gOL4m_Ip4BI": {
+   "id": "gOL4m_Ip4BI",
+   "title": "With Space Advantage against the Budapest Gambit | Lichess Livestream | IM Alex Astaneh",
+   "duration": 908,
+   "views": 1000,
+   "coach": "IM Alex Astaneh"
+  },
+  "g_ZnkhwsF8Y": {
+   "id": "g_ZnkhwsF8Y",
+   "title": "How to get the superior opposite colored Bishop | Positional Chess | IM Alex Astaneh",
+   "duration": 1673,
+   "views": 1200,
+   "coach": "IM Alex Astaneh"
+  },
+  "gkuNIFC7XQQ": {
+   "id": "gkuNIFC7XQQ",
+   "title": "The Pawn Breakthrough | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1095,
+   "views": 2100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "gpsZAim-mYc": {
+   "id": "gpsZAim-mYc",
+   "title": "Must-Know Opening Principles - Central Control | Chess Basics | Beginner Level | IM Alex Astaneh",
+   "duration": 1291,
+   "views": 12000,
+   "coach": "IM Alex Astaneh"
+  },
+  "grMi1ELFBOo": {
+   "id": "grMi1ELFBOo",
+   "title": "The Ruy Lopez | Exchange Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1793,
+   "views": 46000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "hAbculqJpqk": {
+   "id": "hAbculqJpqk",
+   "title": "Very interesting exchange Sacrifice in the Nimzo-Indian Defense | Material Imbalances",
+   "duration": 1192,
+   "views": 1600,
+   "coach": null
+  },
+  "hKZTX8ccOyc": {
+   "id": "hKZTX8ccOyc",
+   "title": "How to visualize and exploit Poorly Protected Pieces | Beginner Level | IM Kostya Kavutskiy",
+   "duration": 1168,
+   "views": 16000,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "hR7LXDrsEII": {
+   "id": "hR7LXDrsEII",
+   "title": "The Sicilian Defense after 2…d6 | Introduction - Part 1, Strategies, Plans & Ideas | 2D Reupload",
+   "duration": 1125,
+   "views": 8200,
+   "coach": null
+  },
+  "hRP6mz7IIFY": {
+   "id": "hRP6mz7IIFY",
+   "title": "How to play the Kings Indian Defense | KID Structure 1 - White | Advanced Level | GM Mauricio Flores",
+   "duration": 1565,
+   "views": 12000,
+   "coach": "GM Mauricio Flores"
+  },
+  "h_OegLHZXBg": {
+   "id": "h_OegLHZXBg",
+   "title": "The Sicilian Defense after 2…Nc6 | Introduction – Part 2, Strategies, Plans & Ideas | 2D Reupload",
+   "duration": 531,
+   "views": 3500,
+   "coach": null
+  },
+  "hr4NwH_CQgE": {
+   "id": "hr4NwH_CQgE",
+   "title": "Watch out for the Windmill | Part II | Chess Tactics | Beginner Level | IM Alex Astaneh",
+   "duration": 872,
+   "views": 2600,
+   "coach": "IM Alex Astaneh"
+  },
+  "hvkgPUTBHBM": {
+   "id": "hvkgPUTBHBM",
+   "title": "Using the Material Advantage after a Queen Trade | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1532,
+   "views": 647,
+   "coach": "IM Alex Astaneh"
+  },
+  "hw8ZdCRJmlk": {
+   "id": "hw8ZdCRJmlk",
+   "title": "Fighting against the Caro-Kann Defense in a Rapid Game | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 702,
+   "views": 847,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "i68qa3R1jWI": {
+   "id": "i68qa3R1jWI",
+   "title": "What is a Double Attack in Chess? | Chess Fundamentals | FM Elliott Liu",
+   "duration": 1546,
+   "views": 5700,
+   "coach": "FM Elliott Liu"
+  },
+  "iELaS3EybAE": {
+   "id": "iELaS3EybAE",
+   "title": "Italian Game | Giuoco Piano | Greco Gambit – Modern Line | Chess Openings | Alex Astaneh",
+   "duration": 1165,
+   "views": 56000,
+   "coach": null
+  },
+  "iI5uwZ46ZcM": {
+   "id": "iI5uwZ46ZcM",
+   "title": "How to Improve your Chess Visualization? | Part 5 | Chess Vision and Calculation Training",
+   "duration": 823,
+   "views": 8000,
+   "coach": null
+  },
+  "iM3NOs41qgo": {
+   "id": "iM3NOs41qgo",
+   "title": "Spend Time on Critical Moments | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1212,
+   "views": 1000,
+   "coach": "IM Alex Astaneh"
+  },
+  "iRvNuhZLMNc": {
+   "id": "iRvNuhZLMNc",
+   "title": "Maneuvering - Part II",
+   "duration": 890,
+   "views": 598,
+   "coach": null
+  },
+  "iU1NoMZD36w": {
+   "id": "iU1NoMZD36w",
+   "title": "The Importance of Space - Part I",
+   "duration": 1039,
+   "views": 556,
+   "coach": null
+  },
+  "imajFZUX9hY": {
+   "id": "imajFZUX9hY",
+   "title": "A winning Strategy against a weak Isolated Pawn | Chess Middlegame",
+   "duration": 1153,
+   "views": 3900,
+   "coach": null
+  },
+  "irLpE5YZ4Hg": {
+   "id": "irLpE5YZ4Hg",
+   "title": "The Locock Gambit | Attacking Gambit in the Philidor Defense | Gambits | IM Andrey Ostrovskiy",
+   "duration": 839,
+   "views": 5500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "ix_p9sb7mRs": {
+   "id": "ix_p9sb7mRs",
+   "title": "Key Characteristics - Part I",
+   "duration": 930,
+   "views": 6100,
+   "coach": null
+  },
+  "j8t368DU_7I": {
+   "id": "j8t368DU_7I",
+   "title": "Superior Opposite Colored Bishops - Part I",
+   "duration": 1204,
+   "views": 204,
+   "coach": null
+  },
+  "jJpyixzzL2w": {
+   "id": "jJpyixzzL2w",
+   "title": "How to play the Rook Endgame with Doubled Pawns | Beginner Level | GM Alex Ipatov",
+   "duration": 500,
+   "views": 3300,
+   "coach": "GM Alex Ipatov"
+  },
+  "jNGmSgoAQZc": {
+   "id": "jNGmSgoAQZc",
+   "title": "How to play the Kings Indian Defense | KID Structure 3 - White | Advanced Level | GM Mauricio Flores",
+   "duration": 1240,
+   "views": 2000,
+   "coach": "GM Mauricio Flores"
+  },
+  "jOdER9yAsug": {
+   "id": "jOdER9yAsug",
+   "title": "A very risky Queen Sacrifice | Material Imbalances | GM Ivan Sokolov",
+   "duration": 1162,
+   "views": 1100,
+   "coach": "GM Ivan Sokolov"
+  },
+  "jOefd1mbKjQ": {
+   "id": "jOefd1mbKjQ",
+   "title": "Every Chess Player must know these Mating Patterns | Beginner Level | IM Andrey Ostrovskiy",
+   "duration": 755,
+   "views": 2500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "ja0uiAdwlQo": {
+   "id": "ja0uiAdwlQo",
+   "title": "When to exchange Pieces? | Strategic Exchanges | Intermediate Level | GM Markus Ragger",
+   "duration": 973,
+   "views": 6200,
+   "coach": "GM Markus Ragger"
+  },
+  "jmj47Gzplzc": {
+   "id": "jmj47Gzplzc",
+   "title": "King’s Gambit Declined | Classical Variation | Mainlines, Plans & Strategies | Chess Openings",
+   "duration": 1874,
+   "views": 7600,
+   "coach": null
+  },
+  "jxLQZdfUOQ4": {
+   "id": "jxLQZdfUOQ4",
+   "title": "Evaluate the Position before you start the Attack | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1846,
+   "views": 1300,
+   "coach": "IM Alex Astaneh"
+  },
+  "k7A2IE73tX8": {
+   "id": "k7A2IE73tX8",
+   "title": "How to identify Threats in Chess | Chess Basics for Beginners",
+   "duration": 979,
+   "views": 7300,
+   "coach": null
+  },
+  "k8yZE4p0arw": {
+   "id": "k8yZE4p0arw",
+   "title": "How to build a Fortress in Chess | Must-Know defensive Method for the Endgame",
+   "duration": 1032,
+   "views": 10000,
+   "coach": null
+  },
+  "k9HPb_gg4EY": {
+   "id": "k9HPb_gg4EY",
+   "title": "Calculating the best Candidate Move | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1559,
+   "views": 2400,
+   "coach": "IM Alex Astaneh"
+  },
+  "kA0AkVCjoDI": {
+   "id": "kA0AkVCjoDI",
+   "title": "The incredible Pillsbury Attack in the Carlsbad Structure | Carlsbad Structure | GM Alex Lenderman",
+   "duration": 910,
+   "views": 8300,
+   "coach": "GM Alex Lenderman"
+  },
+  "kFq2PmJAHRs": {
+   "id": "kFq2PmJAHRs",
+   "title": "How to prevent your Opponent from Castling | Chess Strategy for Beginners",
+   "duration": 1232,
+   "views": 3100,
+   "coach": null
+  },
+  "kRmwIRYnm8A": {
+   "id": "kRmwIRYnm8A",
+   "title": "Caro-Kann Defense | Advance Variation | Ideas, Plans & Strategies ⎸Chess Openings | Astaneh Chess",
+   "duration": 2101,
+   "views": 113000,
+   "coach": null
+  },
+  "kWhDT2KDzdk": {
+   "id": "kWhDT2KDzdk",
+   "title": "Traxler Counterattack | Part II | White's Best Play with the 5.Bxf7+ Variation | IM Alex Astaneh",
+   "duration": 569,
+   "views": 9600,
+   "coach": "IM Alex Astaneh"
+  },
+  "kapIGFyyN6U": {
+   "id": "kapIGFyyN6U",
+   "title": "How to play against Hanging Pawns | Part 2 | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 969,
+   "views": 2300,
+   "coach": "GM Alex Lenderman"
+  },
+  "keaS-HKe0lY": {
+   "id": "keaS-HKe0lY",
+   "title": "One of the most common Blunders decides the Game | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 668,
+   "views": 824,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "kx7-bulFFnA": {
+   "id": "kx7-bulFFnA",
+   "title": "Queen's Gambit Accepted | Mainlines without 3.Nf3, Plans & Strategies | Chess Openings",
+   "duration": 2185,
+   "views": 43000,
+   "coach": null
+  },
+  "l-IdRQ0O0jo": {
+   "id": "l-IdRQ0O0jo",
+   "title": "Do not hurry in the Endgame | Endgame Strategy | Advanced Level | GM Sipke Ernst",
+   "duration": 1118,
+   "views": 1000,
+   "coach": "GM Sipke Ernst"
+  },
+  "l1y01MBvZhI": {
+   "id": "l1y01MBvZhI",
+   "title": "The Modern Bishop's Opening | White's Response against the Two Knights Defense | IM Alex Astaneh",
+   "duration": 2020,
+   "views": 18000,
+   "coach": "IM Alex Astaneh"
+  },
+  "lVcvValRBg4": {
+   "id": "lVcvValRBg4",
+   "title": "Typical Situations that make the Bishop bad | Chess Middlegame Strategy",
+   "duration": 1108,
+   "views": 1400,
+   "coach": null
+  },
+  "leoh_pIIq34": {
+   "id": "leoh_pIIq34",
+   "title": "Best Ways to win Queen and Pawn vs Queen Endgames | Queen & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1242,
+   "views": 4900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "liXNUxdqsmk": {
+   "id": "liXNUxdqsmk",
+   "title": "How to Improve your Chess Visualization? | Part 6 | Chess Vision and Calculation Training",
+   "duration": 716,
+   "views": 5400,
+   "coach": null
+  },
+  "lsYzXZHLPk0": {
+   "id": "lsYzXZHLPk0",
+   "title": "Reduce the Pressure with Active Defense | Defense & Counterattack | IM Andrey Ostrovskiy",
+   "duration": 1013,
+   "views": 1000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "mL7d3dhO3Is": {
+   "id": "mL7d3dhO3Is",
+   "title": "How too many Mistakes can lead to a fast Checkmate | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 609,
+   "views": 748,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "mWqBmxcOBOM": {
+   "id": "mWqBmxcOBOM",
+   "title": "Starting a decisive Attack with a Pawn Sacrifice in the Opening | GM Arkadij Naiditsch",
+   "duration": 1091,
+   "views": 1100,
+   "coach": "GM Arkadij Naiditsch"
+  },
+  "ma2ghPlTT2Y": {
+   "id": "ma2ghPlTT2Y",
+   "title": "Winning with the superior Bishop | Positional Chess | IM Alex Astaneh",
+   "duration": 2252,
+   "views": 2200,
+   "coach": "IM Alex Astaneh"
+  },
+  "mbiR0tcdqBY": {
+   "id": "mbiR0tcdqBY",
+   "title": "Incredible Fork Tactics for Beginners in Chess | Chess Tactics | IM Alex Astaneh",
+   "duration": 384,
+   "views": 3800,
+   "coach": "IM Alex Astaneh"
+  },
+  "mcXv9M_ZNHc": {
+   "id": "mcXv9M_ZNHc",
+   "title": "What is the Desperado Tactic in Chess | Chess Tactics",
+   "duration": 523,
+   "views": 6700,
+   "coach": null
+  },
+  "mfSim0-kmfk": {
+   "id": "mfSim0-kmfk",
+   "title": "Basic Endgame Principle - The Rule of the Square | King and Pawn Endgames | Chess for Beginners",
+   "duration": 832,
+   "views": 3800,
+   "coach": null
+  },
+  "mgPd0OiiCTk": {
+   "id": "mgPd0OiiCTk",
+   "title": "How to Attack Pinned Pieces | Attack & Defense | Improver Level | IM Andrey Ostrovskiy | 2D",
+   "duration": 779,
+   "views": 5500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "mquqNLsnqn4": {
+   "id": "mquqNLsnqn4",
+   "title": "Fighting against the Deutz Gambit | Lichess Livestream | IM Andrey Osrovskiy",
+   "duration": 872,
+   "views": 1100,
+   "coach": "IM Andrey Osrovskiy"
+  },
+  "mwgDBoNty2U": {
+   "id": "mwgDBoNty2U",
+   "title": "An interesting Position in the Open Catalan | Exercise Solution | IM Andrey Ostrovskiy",
+   "duration": 551,
+   "views": 2500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "n1389qMsE0c": {
+   "id": "n1389qMsE0c",
+   "title": "The Advance Variation | Dynamic Play in the Scotch Gambit | IM Alex Astaneh",
+   "duration": 1102,
+   "views": 13000,
+   "coach": "IM Alex Astaneh"
+  },
+  "nBUeNeIZoss": {
+   "id": "nBUeNeIZoss",
+   "title": "How to play the Kings Indian Defense | KID Structure 2 - White | Advanced Level | GM Mauricio Flores",
+   "duration": 1322,
+   "views": 2700,
+   "coach": "GM Mauricio Flores"
+  },
+  "nMADfn1scbI": {
+   "id": "nMADfn1scbI",
+   "title": "Creating multiple Threats with the Discovered Attack | Chess Tactics | IM Alex Astaneh",
+   "duration": 1246,
+   "views": 2700,
+   "coach": "IM Alex Astaneh"
+  },
+  "nWIRbcFgh8A": {
+   "id": "nWIRbcFgh8A",
+   "title": "When to sacrifice the Knight? | Beginner Strategy | Beginner Level | IM Alex Astaneh",
+   "duration": 1413,
+   "views": 2000,
+   "coach": "IM Alex Astaneh"
+  },
+  "nYKFuKWIU98": {
+   "id": "nYKFuKWIU98",
+   "title": "How to identify and attack unprotected Pieces and Pawns | Chess Fundamentals | IM Alex Astaneh",
+   "duration": 1003,
+   "views": 5700,
+   "coach": "IM Alex Astaneh"
+  },
+  "ndt60qkWfZ4": {
+   "id": "ndt60qkWfZ4",
+   "title": "Master the Greek Gift Sacrifice | Chess Tactics | Improver Level | IM Kostya Kavutskiy",
+   "duration": 621,
+   "views": 4300,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "njQPOkDIyps": {
+   "id": "njQPOkDIyps",
+   "title": "Italian Game | Noa Gambit | Four Knights Game | Chess Openings | Alex Astaneh",
+   "duration": 433,
+   "views": 16000,
+   "coach": null
+  },
+  "npN_KIBwWmg": {
+   "id": "npN_KIBwWmg",
+   "title": "The 5 Main Defending Principles how to defend the Pieces I Chess Fundamentals | FM Elliott Liu",
+   "duration": 1409,
+   "views": 5900,
+   "coach": "FM Elliott Liu"
+  },
+  "npmH5jE95L0": {
+   "id": "npmH5jE95L0",
+   "title": "Same Colored Bishops Endgame | Part 2 | Endgame Strategy  | IM Andrey Ostrovskiy",
+   "duration": 825,
+   "views": 1400,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "o--plpj7qjY": {
+   "id": "o--plpj7qjY",
+   "title": "Improve your Chess with Prophylaxis | Part 2 | Prophylactic Thinking | IM Andrey Ostrovskiy",
+   "duration": 1118,
+   "views": 2900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "o1VL-RoDDEw": {
+   "id": "o1VL-RoDDEw",
+   "title": "How to identify and protect Weak Squares | Part II | Chess Strategy | IM Alex Astaneh",
+   "duration": 618,
+   "views": 13000,
+   "coach": "IM Alex Astaneh"
+  },
+  "o41yiARuqM0": {
+   "id": "o41yiARuqM0",
+   "title": "Chess Visualization Training for Beginners | Chess Visualization & Calculation Training",
+   "duration": 533,
+   "views": 4300,
+   "coach": null
+  },
+  "oBRZp9yOPyQ": {
+   "id": "oBRZp9yOPyQ",
+   "title": "The Hungarian Defense | A Rare Option in the Italian Game | IM Alex Astaneh",
+   "duration": 785,
+   "views": 19000,
+   "coach": "IM Alex Astaneh"
+  },
+  "oBsW9tOxwpE": {
+   "id": "oBsW9tOxwpE",
+   "title": "How to play Isolated Pawn Positions | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 1097,
+   "views": 52000,
+   "coach": "GM Alex Lenderman"
+  },
+  "oE9q1x5UfNs": {
+   "id": "oE9q1x5UfNs",
+   "title": "Exploiting Weaknesses against the Sicilian Defense | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 822,
+   "views": 1100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "oEO6LhFx0p8": {
+   "id": "oEO6LhFx0p8",
+   "title": "Understanding Pawn Levers - Strategic Planning | Chess Middlegame |Advanced Level |GM Alex Lenderman",
+   "duration": 1415,
+   "views": 7900,
+   "coach": "GM Alex Lenderman"
+  },
+  "oI0T4TchIy0": {
+   "id": "oI0T4TchIy0",
+   "title": "Attacking Ideas in the King's Indian Defense | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1159,
+   "views": 26000,
+   "coach": "IM Alex Astaneh"
+  },
+  "oLhfliEb9RA": {
+   "id": "oLhfliEb9RA",
+   "title": "Avoiding Beginner Mistakes in the Sicilian Defense | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1120,
+   "views": 19000,
+   "coach": "IM Alex Astaneh"
+  },
+  "oOCsG4ZODSo": {
+   "id": "oOCsG4ZODSo",
+   "title": "Italian Game | Evans Gambit Declined | Chess Openings | IM Alex Astaneh",
+   "duration": 1134,
+   "views": 19000,
+   "coach": "IM Alex Astaneh"
+  },
+  "obP_UDIlQv0": {
+   "id": "obP_UDIlQv0",
+   "title": "How the Skewer can decide your Rook Endgame | Beginner Level | GM Alex Ipatov",
+   "duration": 496,
+   "views": 4400,
+   "coach": "GM Alex Ipatov"
+  },
+  "odnBiW86DV0": {
+   "id": "odnBiW86DV0",
+   "title": "How to use the Space Advantage in the Endgame | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 1194,
+   "views": 1200,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "oif3zWWJm1k": {
+   "id": "oif3zWWJm1k",
+   "title": "Caro-Kann Defense | Exchange Variation ⎸Chess Openings | IM Alex Astaneh",
+   "duration": 952,
+   "views": 53000,
+   "coach": "IM Alex Astaneh"
+  },
+  "osBUmCSgWIs": {
+   "id": "osBUmCSgWIs",
+   "title": "How to Checkmate the Lone King | Chess Fundamentals | FM Elliott Liu",
+   "duration": 1412,
+   "views": 7800,
+   "coach": "FM Elliott Liu"
+  },
+  "oxUuBCBlIdI": {
+   "id": "oxUuBCBlIdI",
+   "title": "Don't memorize Moves - Getting good Pieces out of the Opening - Part 2 | Beginner | IM Alex Astaneh",
+   "duration": 1579,
+   "views": 4400,
+   "coach": "IM Alex Astaneh"
+  },
+  "p8xlK_Enz54": {
+   "id": "p8xlK_Enz54",
+   "title": "The Powerful Queen and Bishop Battery | Chess Middlegame | Improver Level | IM Andrey Ostrovskiy",
+   "duration": 1081,
+   "views": 2900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "pFHTDarB_uo": {
+   "id": "pFHTDarB_uo",
+   "title": "Tarrasch Trap | Trap in the Open Variation of the Ruy Lopez | Opening Tricks and Traps to Win Fast",
+   "duration": 430,
+   "views": 6700,
+   "coach": null
+  },
+  "pI1_uUeFQWc": {
+   "id": "pI1_uUeFQWc",
+   "title": "Tactical Threats in the Italian Game | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1163,
+   "views": 1600,
+   "coach": "IM Alex Astaneh"
+  },
+  "pJCEoB_5I2s": {
+   "id": "pJCEoB_5I2s",
+   "title": "How to play with the superior opposite colored Bishop | Positional Chess | IM Alex Astaneh",
+   "duration": 628,
+   "views": 1300,
+   "coach": "IM Alex Astaneh"
+  },
+  "pKaOFBqp1iI": {
+   "id": "pKaOFBqp1iI",
+   "title": "When you have to trade Pieces, do it to your own Advantage | Lichess Livestream | IM Alex Astaneh",
+   "duration": 644,
+   "views": 1300,
+   "coach": "IM Alex Astaneh"
+  },
+  "pScE5CH-QJ0": {
+   "id": "pScE5CH-QJ0",
+   "title": "Blockade - Part I",
+   "duration": 1114,
+   "views": 310,
+   "coach": null
+  },
+  "pTaYHp59vtA": {
+   "id": "pTaYHp59vtA",
+   "title": "Disadvantages of Pawn Levers - Strategic Planning | Chess Middlegame | GM Alex Lenderman",
+   "duration": 1028,
+   "views": 1900,
+   "coach": "GM Alex Lenderman"
+  },
+  "pfLz5LtKyVc": {
+   "id": "pfLz5LtKyVc",
+   "title": "Discovered Attack",
+   "duration": 1191,
+   "views": 1500,
+   "coach": null
+  },
+  "ppoYhW9xhyc": {
+   "id": "ppoYhW9xhyc",
+   "title": "Winning more Games with the Deflection Tactic | Chess Tactics | Improver Level | IM Kostya Kavutskiy",
+   "duration": 510,
+   "views": 3900,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "qHLgo5sSUN8": {
+   "id": "qHLgo5sSUN8",
+   "title": "The Shouldering | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 430,
+   "views": 3700,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "qIcPZlIeRDo": {
+   "id": "qIcPZlIeRDo",
+   "title": "Active Counterplay | Part 2 | Defense & Counterattack",
+   "duration": 1040,
+   "views": 2700,
+   "coach": null
+  },
+  "qM27JxB1tlY": {
+   "id": "qM27JxB1tlY",
+   "title": "The Principle of Two Weaknesses in the Endgame | Endgame Strategy | Advanced Level | GM Sipke Ernst",
+   "duration": 1060,
+   "views": 2100,
+   "coach": "GM Sipke Ernst"
+  },
+  "qOBtOecnubE": {
+   "id": "qOBtOecnubE",
+   "title": "The Power of the Rooks on the 7th Rank | Improver Level | IM Kostya Kavutskiy",
+   "duration": 1201,
+   "views": 6100,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "qeMcHEynqG4": {
+   "id": "qeMcHEynqG4",
+   "title": "Amateur Player surprises International Master | Analyzing User Games | IM Andrey Ostrovskiy",
+   "duration": 1564,
+   "views": 1600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "qsoHSfdKxMI": {
+   "id": "qsoHSfdKxMI",
+   "title": "Legal’s Trap | Winning Opening Trap for White | Chess Opening Tricks and Traps to Win Fast",
+   "duration": 414,
+   "views": 13000,
+   "coach": null
+  },
+  "r1eAn3RCJgs": {
+   "id": "r1eAn3RCJgs",
+   "title": "A typical Pattern to create Weaknesses in the Opponent's Camp | Lichess Livestream | IM Alex Astaneh",
+   "duration": 630,
+   "views": 2500,
+   "coach": "IM Alex Astaneh"
+  },
+  "rAgux17jnZU": {
+   "id": "rAgux17jnZU",
+   "title": "The Englund Gambit | Mainline and Traps | Chess Openings | Gambits | IM Andrey Ostrovskiy",
+   "duration": 602,
+   "views": 20000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "rEVVLOtEdp8": {
+   "id": "rEVVLOtEdp8",
+   "title": "When Overloading creates serious Problems in the Opening | Lichess Livestream | IM Alex Astaneh",
+   "duration": 502,
+   "views": 814,
+   "coach": "IM Alex Astaneh"
+  },
+  "rKjG6IL63S0": {
+   "id": "rKjG6IL63S0",
+   "title": "Tactical Shot after damaging the Opponent’s Pawn Structure | Lichess Livestream | IM Alex Astaneh",
+   "duration": 379,
+   "views": 1200,
+   "coach": "IM Alex Astaneh"
+  },
+  "rKkreorcoiw": {
+   "id": "rKkreorcoiw",
+   "title": "Looking for Active Counterplay in the Ruy Lopez | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 884,
+   "views": 1500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "rNeNDNYf96I": {
+   "id": "rNeNDNYf96I",
+   "title": "How to Stop Central Pawns from Promotion | Intermediate Level | IM Andrey Ostrovskiy | 2D",
+   "duration": 931,
+   "views": 6700,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "rO_orT6HlcM": {
+   "id": "rO_orT6HlcM",
+   "title": "How to play against Hanging Pawns | Part 1 | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 1085,
+   "views": 3000,
+   "coach": "GM Alex Lenderman"
+  },
+  "rWc2FukxPis": {
+   "id": "rWc2FukxPis",
+   "title": "My Opponent tried to surprise me in the Opening | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 970,
+   "views": 1000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "rn6HjCVJISg": {
+   "id": "rn6HjCVJISg",
+   "title": "The French Defense | Steinitz Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1542,
+   "views": 20000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "rq3BQf0EKZ0": {
+   "id": "rq3BQf0EKZ0",
+   "title": "3…f5?? Positional Mistake in the French Opening | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1509,
+   "views": 1100,
+   "coach": "IM Alex Astaneh"
+  },
+  "ruu4d_nG1TE": {
+   "id": "ruu4d_nG1TE",
+   "title": "The Panov-Botvinnik Attack | Aggressive Play in the Caro-Kann Defense | IM Alex Astaneh",
+   "duration": 1476,
+   "views": 50000,
+   "coach": "IM Alex Astaneh"
+  },
+  "s4gVs7NR63k": {
+   "id": "s4gVs7NR63k",
+   "title": "This Method will help you to master passive Positions in Chess",
+   "duration": 1348,
+   "views": 4900,
+   "coach": null
+  },
+  "sABw7tJehZg": {
+   "id": "sABw7tJehZg",
+   "title": "How to convert an extra Pawn in the Endgame | Chess for Beginners",
+   "duration": 916,
+   "views": 4900,
+   "coach": null
+  },
+  "sKfwNPiFIhw": {
+   "id": "sKfwNPiFIhw",
+   "title": "King’s Gambit Declined | Falkbeer Countergambit | Mainlines, Plans & Strategies | Chess Openings",
+   "duration": 1513,
+   "views": 13000,
+   "coach": null
+  },
+  "sWSsS8eU2Pw": {
+   "id": "sWSsS8eU2Pw",
+   "title": "Attack both Flanks at the same Time! | Important Rook Endgame Principles | GM Alex Ipatov",
+   "duration": 660,
+   "views": 3800,
+   "coach": "GM Alex Ipatov"
+  },
+  "sZMnd9oSpa0": {
+   "id": "sZMnd9oSpa0",
+   "title": "Queen's Gambit Declined | Modern & Exchange Variation | Plans & Strategies | 2D Reupload",
+   "duration": 1344,
+   "views": 9400,
+   "coach": null
+  },
+  "sgT-VFzd7JQ": {
+   "id": "sgT-VFzd7JQ",
+   "title": "The French Defense | Basic Plans, Ideas & Strategies | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 805,
+   "views": 34000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "spMQR31h0-0": {
+   "id": "spMQR31h0-0",
+   "title": "Incredible Back Rank Combinations | Chess Tactics | Improver Level | IM Kostya Kavutskiy",
+   "duration": 549,
+   "views": 2100,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "ssLCThsdWcw": {
+   "id": "ssLCThsdWcw",
+   "title": "Caro-Kann Defense | Fantasy Variation ⎸Chess Openings | IM Alex Astaneh",
+   "duration": 1327,
+   "views": 51000,
+   "coach": "IM Alex Astaneh"
+  },
+  "tIzEpJY4XhA": {
+   "id": "tIzEpJY4XhA",
+   "title": "The Importance of Space - Part II",
+   "duration": 881,
+   "views": 372,
+   "coach": null
+  },
+  "tVA4EAqPkYk": {
+   "id": "tVA4EAqPkYk",
+   "title": "Getting punished after ignoring the King Safety | Lichess Livestream | IM Alex Astaneh",
+   "duration": 504,
+   "views": 771,
+   "coach": "IM Alex Astaneh"
+  },
+  "u0fQF8Ula5Q": {
+   "id": "u0fQF8Ula5Q",
+   "title": "How to Improve your Chess Visualization? | Part 2 | Chess Vision and Calculation Training |",
+   "duration": 430,
+   "views": 37000,
+   "coach": null
+  },
+  "u5HXUHVJHoo": {
+   "id": "u5HXUHVJHoo",
+   "title": "The French Defense | Winawer Variation | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1679,
+   "views": 21000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "uGCdGXfvS7w": {
+   "id": "uGCdGXfvS7w",
+   "title": "The Ruy Lopez - Basic Plans, Ideas & Strategies - Chess Openings - IM Andrey Ostrovskiy",
+   "duration": 828,
+   "views": 72000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "uIVjIxjr2F4": {
+   "id": "uIVjIxjr2F4",
+   "title": "When to look for Tactics? | Part 1 | Chess Tactics | IM Alex Astaneh",
+   "duration": 896,
+   "views": 10000,
+   "coach": "IM Alex Astaneh"
+  },
+  "uQgJdOoCvVc": {
+   "id": "uQgJdOoCvVc",
+   "title": "Pawn Storms in the Sicilian Defense | Pawn Structures | Advanced Level | GM Alex Lenderman",
+   "duration": 1395,
+   "views": 3300,
+   "coach": "GM Alex Lenderman"
+  },
+  "uXUgL0Z5h7o": {
+   "id": "uXUgL0Z5h7o",
+   "title": "How to bring more Pieces into the Attack? | Chess Attacking Strategy | GM Dejan Bojkov",
+   "duration": 1264,
+   "views": 1400,
+   "coach": "GM Dejan Bojkov"
+  },
+  "uY_ZVJzo03I": {
+   "id": "uY_ZVJzo03I",
+   "title": "The 5 biggest Mistakes that Beginners do | Chess for Beginners | IM Alex Astaneh",
+   "duration": 1023,
+   "views": 14000,
+   "coach": "IM Alex Astaneh"
+  },
+  "ufB2Y2t2J8g": {
+   "id": "ufB2Y2t2J8g",
+   "title": "The Bishop is better than the Knight | Positional Play | Advanced Level | GM Sam Shankland",
+   "duration": 942,
+   "views": 2800,
+   "coach": "GM Sam Shankland"
+  },
+  "uffF7hbSmZo": {
+   "id": "uffF7hbSmZo",
+   "title": "King's Gambit Accepted | Mainlines, Plans & Strategies | Chess Openings | Andrey Ostrovskiy",
+   "duration": 1933,
+   "views": 16000,
+   "coach": null
+  },
+  "uhQhasudq9M": {
+   "id": "uhQhasudq9M",
+   "title": "The most important Mating Patterns in Chess | For Beginner Players | IM Kostya Kavutskiy",
+   "duration": 1260,
+   "views": 3500,
+   "coach": "IM Kostya Kavutskiy"
+  },
+  "uqEBlcEvwRs": {
+   "id": "uqEBlcEvwRs",
+   "title": "Key Squares in King and Pawn Endgames | Part 3 | Beginner Endgame Technique | IM Alex Astaneh",
+   "duration": 1336,
+   "views": 5500,
+   "coach": "IM Alex Astaneh"
+  },
+  "uxe2ZqF0b4E": {
+   "id": "uxe2ZqF0b4E",
+   "title": "Fighting for Central Squares in a Hybrid Opening | Lichess Livestream | IM Andrey Ostrovskiy",
+   "duration": 827,
+   "views": 703,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "v-Q6LK8CwfQ": {
+   "id": "v-Q6LK8CwfQ",
+   "title": "Exploiting pinned Pieces to get a Material Advantage | Attack & Defense | IM Andrey Ostrovskiy",
+   "duration": 817,
+   "views": 1100,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "v37blYfgwG4": {
+   "id": "v37blYfgwG4",
+   "title": "Italian Game | Trap in the Greco Gambit | Chess Openings | IM Alex Astaneh",
+   "duration": 606,
+   "views": 16000,
+   "coach": "IM Alex Astaneh"
+  },
+  "vQ2Z9n43Ue8": {
+   "id": "vQ2Z9n43Ue8",
+   "title": "How to use the Pawn | Chess Fundamentals | FM Elliott Liu",
+   "duration": 813,
+   "views": 4600,
+   "coach": "FM Elliott Liu"
+  },
+  "vWjh4SxZEeg": {
+   "id": "vWjh4SxZEeg",
+   "title": "How to take Advantage of overloaded Pieces| Chess Beginner Tactics",
+   "duration": 827,
+   "views": 6000,
+   "coach": null
+  },
+  "velN2LHtBVY": {
+   "id": "velN2LHtBVY",
+   "title": "Minority Attack - Part II",
+   "duration": 1006,
+   "views": 211,
+   "coach": null
+  },
+  "vgOmnJUMbOs": {
+   "id": "vgOmnJUMbOs",
+   "title": "Think one Move further when your Opponent has little Time | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1284,
+   "views": 762,
+   "coach": "IM Alex Astaneh"
+  },
+  "vmZ75q-40VY": {
+   "id": "vmZ75q-40VY",
+   "title": "The Colorado Gambit - A surprising Weapon for Blitz and Rapid Games | Gambits | IM Andrey Ostrovskiy",
+   "duration": 1362,
+   "views": 7600,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "vppbWFvHi1o": {
+   "id": "vppbWFvHi1o",
+   "title": "Planning in Chess - Passive Play | Decision Making in Chess | IM Alex Astaneh",
+   "duration": 1285,
+   "views": 5400,
+   "coach": "IM Alex Astaneh"
+  },
+  "vqmP0Ry68AY": {
+   "id": "vqmP0Ry68AY",
+   "title": "Bring your Rook behind the passed Pawn | Important Rook Endgame Principles | Part 3 | GM Alex Ipatov",
+   "duration": 459,
+   "views": 4400,
+   "coach": "GM Alex Ipatov"
+  },
+  "w-3dsGcJeaQ": {
+   "id": "w-3dsGcJeaQ",
+   "title": "The Rousseau Gambit | Risky Opening Choice for Black in the Italian Game | IM Alex Astaneh",
+   "duration": 588,
+   "views": 51000,
+   "coach": "IM Alex Astaneh"
+  },
+  "w4h8NyziiyE": {
+   "id": "w4h8NyziiyE",
+   "title": "The most important Endgame Principles for Beginners | IM Andrey Ostrovskiy",
+   "duration": 1027,
+   "views": 3400,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "wRUtoUUtX-8": {
+   "id": "wRUtoUUtX-8",
+   "title": "How to take Control over an Open File | Chess Masterclass | Mamedyarov vs Svidler",
+   "duration": 1317,
+   "views": 1200,
+   "coach": null
+  },
+  "wV5hI0rZi2E": {
+   "id": "wV5hI0rZi2E",
+   "title": "How would you play? | Exercise Solution | Decision Making in Chess | IM Alex Astaneh",
+   "duration": 922,
+   "views": 3100,
+   "coach": "IM Alex Astaneh"
+  },
+  "w_dsCVgg-fY": {
+   "id": "w_dsCVgg-fY",
+   "title": "The Advantage of knowing the Opening Theory | Italian Game | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1195,
+   "views": 2900,
+   "coach": "IM Alex Astaneh"
+  },
+  "wkh7EctA7os": {
+   "id": "wkh7EctA7os",
+   "title": "Must-Know Tactical Patterns in Chess | Improver Level | IM Andrey Ostrovskiy | 2D",
+   "duration": 1250,
+   "views": 21000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "wod7uXzkrTc": {
+   "id": "wod7uXzkrTc",
+   "title": "How to identify Hanging Pieces | Chess Fundamentals | IM Alex Astaneh",
+   "duration": 883,
+   "views": 10000,
+   "coach": "IM Alex Astaneh"
+  },
+  "wwCJ0YvqsYQ": {
+   "id": "wwCJ0YvqsYQ",
+   "title": "Weak Squares | Part I | Chess Strategy | Chess Middlegame | IM Alex Astaneh",
+   "duration": 1320,
+   "views": 25000,
+   "coach": "IM Alex Astaneh"
+  },
+  "wwFuimTfsNk": {
+   "id": "wwFuimTfsNk",
+   "title": "How to play the Kings Indian Defense | KID Structure 1 - Black | Advanced Level | GM Mauricio Flores",
+   "duration": 1370,
+   "views": 4900,
+   "coach": "GM Mauricio Flores"
+  },
+  "x3LSucfWeYw": {
+   "id": "x3LSucfWeYw",
+   "title": "The Wing Gambit | Dynamic Play against the Sicilian Defense | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 1007,
+   "views": 18000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "x7Dk7qSPSQ8": {
+   "id": "x7Dk7qSPSQ8",
+   "title": "Masterpiece on how to play with a good vs bad Minor Piece | Karpov vs Polgar | IM Alex Astaneh",
+   "duration": 1564,
+   "views": 1200,
+   "coach": "IM Alex Astaneh"
+  },
+  "xB_fuTcVVv0": {
+   "id": "xB_fuTcVVv0",
+   "title": "The Long Side/Short Side Principle in Rook Endgames | Beginner Level | GM Alex Ipatov",
+   "duration": 753,
+   "views": 12000,
+   "coach": "GM Alex Ipatov"
+  },
+  "xBdlgd0utis": {
+   "id": "xBdlgd0utis",
+   "title": "Key Squares in King and Pawn Endgames | Part 2 | Beginner Endgame Technique | IM Alex Astaneh",
+   "duration": 783,
+   "views": 5300,
+   "coach": "IM Alex Astaneh"
+  },
+  "xCTnlxo-zRQ": {
+   "id": "xCTnlxo-zRQ",
+   "title": "Queen's Gambit Accepted | Mainlines with 3.Nf3, Plans & Strategies | Chess Openings",
+   "duration": 1749,
+   "views": 26000,
+   "coach": null
+  },
+  "xLuZJhsS9cI": {
+   "id": "xLuZJhsS9cI",
+   "title": "How to Improve your Chess Visualization? | Part 4 | Chess Vision and Calculation Training",
+   "duration": 577,
+   "views": 9800,
+   "coach": null
+  },
+  "xMyWyR9tGkY": {
+   "id": "xMyWyR9tGkY",
+   "title": "Winning Techniques to Stop the Outside Passed Pawns | Intermediate Level | IM Andrey Ostrovskiy | 2D",
+   "duration": 424,
+   "views": 2000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "xN3J132d2Ak": {
+   "id": "xN3J132d2Ak",
+   "title": "Improve your Chess with Prophylaxis | Part 3 | Prophylactic Thinking | IM Andrey Ostrovskiy",
+   "duration": 935,
+   "views": 1900,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "xVjeDc7h8OE": {
+   "id": "xVjeDc7h8OE",
+   "title": "Italian Game | Ulvestad Variation | Two Knights Defense | IM Alex Astaneh",
+   "duration": 913,
+   "views": 21000,
+   "coach": "IM Alex Astaneh"
+  },
+  "xYOTwOHbVD8": {
+   "id": "xYOTwOHbVD8",
+   "title": "The Fork",
+   "duration": 374,
+   "views": 2200,
+   "coach": null
+  },
+  "xmHCbXqc8NM": {
+   "id": "xmHCbXqc8NM",
+   "title": "Don't underestimate the Passed Pawn | Lichess Livestream | IM Alex Astaneh",
+   "duration": 1217,
+   "views": 777,
+   "coach": "IM Alex Astaneh"
+  },
+  "xn9JqSNzmxI": {
+   "id": "xn9JqSNzmxI",
+   "title": "Winning more Endgames with the Triangulation | King & Pawn Endgames | IM Andrey Ostrovskiy",
+   "duration": 610,
+   "views": 2000,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "xnwdcHSvMC8": {
+   "id": "xnwdcHSvMC8",
+   "title": "Double Check",
+   "duration": 1271,
+   "views": 1700,
+   "coach": null
+  },
+  "y2bAv7tFaTo": {
+   "id": "y2bAv7tFaTo",
+   "title": "How to Improve your Chess Visualization? | Part 7 in 2D | Chess Vision and Calculation Training",
+   "duration": 491,
+   "views": 2900,
+   "coach": null
+  },
+  "y7HBxf8tn6I": {
+   "id": "y7HBxf8tn6I",
+   "title": "Get better at Chess with this useful Advice | Analyzing User Games | IM Andrey Ostrovskiy",
+   "duration": 2357,
+   "views": 1500,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "yBSEB2SeFXE": {
+   "id": "yBSEB2SeFXE",
+   "title": "Muzio Gambit | Mainlines, Plans & Strategies | King’s Gambit Accepted | Chess Openings",
+   "duration": 1558,
+   "views": 9300,
+   "coach": null
+  },
+  "yaYdP9av-qU": {
+   "id": "yaYdP9av-qU",
+   "title": "Forcing the King to run with the Double Check | Chess Tactics | IM Alex Astaneh",
+   "duration": 1296,
+   "views": 2100,
+   "coach": "IM Alex Astaneh"
+  },
+  "ydMe19P7dR8": {
+   "id": "ydMe19P7dR8",
+   "title": "The Ruy Lopez | Noah's Ark Trap | Chess Openings | IM Andrey Ostrovskiy",
+   "duration": 344,
+   "views": 8400,
+   "coach": "IM Andrey Ostrovskiy"
+  },
+  "yu-r7zQBl7Q": {
+   "id": "yu-r7zQBl7Q",
+   "title": "Learn how the Pieces move and how much each Piece is Worth | Chess Fundamentals | FM Elliott Liu",
+   "duration": 785,
+   "views": 7300,
+   "coach": "FM Elliott Liu"
+  },
+  "zEghRZWlhUI": {
+   "id": "zEghRZWlhUI",
+   "title": "How to train Chess Visualization in Middlegame Positions? | Chess Visualization Training",
+   "duration": 634,
+   "views": 4600,
+   "coach": null
+  },
+  "zL_QjbRN-7w": {
+   "id": "zL_QjbRN-7w",
+   "title": "Principle of the Weakest Piece",
+   "duration": 1075,
+   "views": 271,
+   "coach": null
+  },
+  "zY6lTSyHhgA": {
+   "id": "zY6lTSyHhgA",
+   "title": "How to use Lead in Development for your Advantage | Part 2 | Chess Strategy | GM Sam Shankland",
+   "duration": 852,
+   "views": 2800,
+   "coach": "GM Sam Shankland"
+  },
+  "zc9IDdRvMlY": {
+   "id": "zc9IDdRvMlY",
+   "title": "Basic attacking Concepts against the uncastled King | King in the Center | Attacking Chess",
+   "duration": 1382,
+   "views": 3800,
+   "coach": null
+  }
+ },
+ "unlisted_in_playlists": [
+  "-8C34SWk3Fo",
+  "73OgNTbs0IU",
+  "7yNZ90IN8WQ",
+  "BXTSLHqV-bs",
+  "NzoJmOINMKU",
+  "RBijGBkZvMA",
+  "TWi8KzpfHkE",
+  "VVhwP5gZSQ0",
+  "_XRVDEWwOoA",
+  "aAtlzBmZ6CM",
+  "loQyVQ-CK4c",
+  "p02j-mUY4sE",
+  "qkgVL7x0Go4",
+  "x6LM8QXCLLg"
+ ]
+}
