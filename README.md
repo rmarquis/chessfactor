@@ -32,7 +32,18 @@ Requires [uv](https://docs.astral.sh/uv/).
 ```sh
 uv run scripts/fetch.py   # refresh raw/ from YouTube (optional; a snapshot is committed)
 uv run scripts/build.py   # regenerate site/data/paths.json and reports/build_report.md
+uv run --no-project python -m http.server 8000 -d site   # view the site at http://localhost:8000
 ```
+
+## The site
+
+`site/` is a static page (no build step, no dependencies) that can be hosted as-is, e.g. on GitHub Pages.
+It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTube embeds do not play from `file://`.
+
+- One tab per level, with units as collapsible cards, badged *Official unit*, *Reconstructed* or *Extra*
+- Embedded player with "Mark watched & next"; watched lessons are saved in the browser (`localStorage`)
+- Per-unit and per-level progress, plus a *Continue* button that opens the next unwatched lesson
+- Topic tracks (openings, endgames, visualization…) and search across all lessons
 
 ## Notes on the reconstruction
 

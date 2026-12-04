@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chess Learning Paths</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Chess Learning Paths</h1>
+      <p class="sub">The ChessFactor video curriculum, rebuilt from its free YouTube lessons.</p>
+      <nav id="tabs" class="tabs" aria-label="Levels"></nav>
+      <input id="search" type="search" placeholder="Search all lessons…" aria-label="Search all lessons">
+    </div>
+  </header>
+
+  <main id="view" class="wrap"></main>
+
+  <footer class="wrap foot">
+    <p>Independent, non-commercial project, not affiliated with ChessFactor. All lessons are hosted on
+      <a href="https://www.youtube.com/@Chessfactor" target="_blank" rel="noopener">YouTube</a> and belong to their creators.
+      Progress is stored only in this browser.</p>
+    <p><span class="badge confirmed">Official unit</span> taken from a ChessFactor unit playlist ·
+      <span class="badge inferred">Reconstructed</span> grouped by us from the level playlist and lesson titles ·
+      <span class="badge unplaced">Extra</span> level lessons that fit no unit.</p>
+  </footer>
+
+  <dialog id="player">
+    <div class="player-head">
+      <h2 id="player-title"></h2>
+      <button class="icon" id="player-close" aria-label="Close">✕</button>
+    </div>
+    <div class="frame"><iframe id="player-frame" title="Lesson video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <div class="player-actions">
+      <a id="player-yt" target="_blank" rel="noopener">Open on YouTube</a>
+      <span class="spacer"></span>
+      <button id="player-done">Mark watched &amp; next</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
