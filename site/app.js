@@ -77,7 +77,18 @@ function renderLevel(level) {
       ${nextId ? `<button data-play="${esc(nextId)}" data-continue>${done ? "Continue" : "Start"}</button>` : "<strong>Level complete 🎉</strong>"}
     </div>
     <div class="bar level-bar"><span style="width:${pct(done, all.length)}%"></span></div>
+    ${officialNote(level, n)}
     ${units}`;
+}
+
+function officialNote(level, n) {
+  const off = level.official;
+  if (!off) return "";
+  const share = Math.round((100 * level.path_hours) / off.hours);
+  const complete = share >= 95 && n >= off.units;
+  return `<p class="official">The original path had <strong>${off.units} units</strong> and <strong>${off.hours} h</strong> of video
+    (plus ${off.exercises} interactive exercises, now lost).
+    ${complete ? "All of it is available on YouTube." : `About <strong>${share}%</strong> of that video is available on YouTube; the rest was never published there.`}</p>`;
 }
 
 function renderTopics() {

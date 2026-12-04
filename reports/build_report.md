@@ -1,14 +1,42 @@
 # Build report
 
-| Level | Units (confirmed / inferred / extra) | Videos in path | Level playlist covered | Added beyond level playlist |
-|---|---|---|---|---|
-| Beginner | 10 / 1 / 1 | 72 | 55/55 | 17 |
-| Improver | 5 / 7 / 1 | 48 | 46/46 | 2 |
-| Intermediate | 2 / 9 / 0 | 51 | 37/37 | 14 |
-| Advanced | 2 / 7 / 1 | 48 | 34/34 | 14 |
+| Level | Units (confirmed / inferred / extra) | Official units | Path hours (official) | Videos in path | Level playlist covered | Added beyond level playlist |
+|---|---|---|---|---|---|---|
+| Elementary | 0 / 2 / 0 | 2 | 4.7 h (4.75 h = 99%) | 16 | 16/16 | 0 |
+| Beginner | 10 / 0 / 2 | 10 | 18.2 h (18.5 h = 99%) | 72 | 55/55 | 17 |
+| Improver | 5 / 7 / 1 | 15 | 13.1 h (28.4 h = 46%) | 48 | 46/46 | 2 |
+| Intermediate | 2 / 9 / 0 | 15 | 15.4 h (34 h = 45%) | 51 | 37/37 | 14 |
+| Advanced | 2 / 7 / 1 | 15 | 13.9 h (27.5 h = 51%) | 48 | 34/34 | 14 |
 
-Topic tracks: 39 playlists, categories: Openings (15), Strategy & Thinking (12), Tactics & Checkmates (4), Visualization & Calculation (4), Endgames (3), Livestreams (1)
+Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024).
+
+Topic tracks: 38 playlists, categories: Openings (15), Strategy & Thinking (11), Tactics & Checkmates (4), Visualization & Calculation (4), Endgames (3), Livestreams (1)
 Catalog: 532 videos; 14 are in no path and no playlist.
+
+## Elementary (up to 1000)
+
+### Unit 1 (guessed number): The Rules of Chess — *inferred*
+> The Elementary path = the 'Chess Essentials | Getting Started' playlist (4.72 h on YouTube vs 4.75 h officially). The split into 2 units is our guess: rules first, then first playing skills.
+
+1. [Learn how the Pieces move and how much each Piece is Worth | Chess Fundamentals | FM Elliott Liu](https://youtu.be/yu-r7zQBl7Q)
+2. [Learn Chess Notation - The Language of Chess | Chess Fundamentals | FM Elliott Liu](https://youtu.be/OL42PYJS4Cg)
+3. [Learn how to Attack and Capture Pieces | Chess Fundamentals | FM Elliott Liu](https://youtu.be/e66MbBFukyo)
+4. [How to use the Pawn | Chess Fundamentals | FM Elliott Liu](https://youtu.be/vQ2Z9n43Ue8)
+5. [The 5 Main Defending Principles how to defend the Pieces I Chess Fundamentals | FM Elliott Liu](https://youtu.be/npN_KIBwWmg)
+6. [What is Check and Checkmate | Chess Fundamentals | FM Elliott Liu](https://youtu.be/22eBUGQppQE)
+7. [How to Castle in Chess - Moving Two Pieces at the same Time | Chess Fundamentals | FM Elliott Liu](https://youtu.be/8jlnuOSiSIg)
+8. [Draws in Chess | Chess Fundamentals | FM Elliott Liu](https://youtu.be/ODmxr77yCFs)
+
+### Unit 2 (guessed number): First Steps in Playing — *inferred*
+
+1. [How to Trade and Exchange Pieces in Chess | Chess Fundamentals | FM Elliott Liu](https://youtu.be/NNFEZfYJOZc)
+2. [The 3 Phases of a Chess Game | Chess Fundamentals | FM Elliott Liu](https://youtu.be/Rukux2I5dHY)
+3. [What is a Double Attack in Chess? | Chess Fundamentals | FM Elliott Liu](https://youtu.be/i68qa3R1jWI)
+4. [How to Checkmate the Lone King | Chess Fundamentals | FM Elliott Liu](https://youtu.be/osBUmCSgWIs)
+5. [How to Defend against Threats | Chess Fundamentals | FM Elliott Liu](https://youtu.be/1-R2d1DmUew)
+6. [How to Win Material in Chess | Chess Fundamentals | FM Elliott Liu](https://youtu.be/BERdCPvMqQI)
+7. [How to Defend against Checkmate | Chess Fundamentals | FM Elliott Liu](https://youtu.be/Q6IcR-OfYNs)
+8. [The Fastest Checkmates in Chess | Chess Fundamentals | FM Elliott Liu](https://youtu.be/742bH3GKHy4)
 
 ## Beginner (1000+)
 
@@ -103,8 +131,8 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [Stay calm when sacrificing your Rook | Rook Sacrifices | Beginner Level | IM Alex Astaneh](https://youtu.be/J67FakCQ878)
 5. [Once in a Lifetime you have to sacrifice your Queen | Queen Sacrifice in Chess | IM Alex Astaneh](https://youtu.be/Upy5pGBZC2k)
 
-### Unit 11 (guessed number): Fundamental Rook Endgames — *inferred*
-> First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', all tagged Beginner Level; 8 of them are in the Beginner level playlist.
+### Extra: Fundamental Rook Endgames — *unplaced*
+> Tagged Beginner Level and mostly in the Beginner level playlist, but not part of the original path: its 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them. First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov'.
 
 1. [Learn the Philidor Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/FXxgPK5AceU)
 2. [Learn the Lucena Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/7-LUSW1HX-w)

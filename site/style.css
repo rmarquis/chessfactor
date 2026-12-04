@@ -103,3 +103,5 @@ dialog#player::backdrop { background: rgba(0,0,0,.7); }
   ol.videos li { grid-template-columns: 28px 1fr auto; }
   .idx { display: none; }
 }
+.official { margin: -8px 0 18px; color: var(--muted); font-size: .9rem; }
+.official strong { color: var(--ink); font-weight: 600; }

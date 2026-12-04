@@ -70,8 +70,11 @@ def main():
             problems.append(f"{lvl['name']}: a unit has no number or guessed_number")
         elif nums != sorted(set(nums)):
             problems.append(f"{lvl['name']}: unit numbers are duplicated or out of order: {nums}")
+        path_ids = [v for u in units_out if u["status"] != "unplaced" for v in u["videos"]]
         levels_out.append({"key": lvl["key"], "name": lvl["name"], "rating": lvl["rating"],
-                           "source_playlist": lvl["playlist"], "units": units_out})
+                           "source_playlist": lvl["playlist"], "official": lvl.get("official"),
+                           "path_hours": round(sum(videos[v]["duration"] or 0 for v in path_ids) / 3600, 2),
+                           "units": units_out})
 
     # Every video of a level playlist should be placed somewhere in that level.
     coverage = []
@@ -88,10 +91,11 @@ def main():
         if n > 1:
             problems.append(f"video used in {n} units: {vid} {videos[vid]['title']}")
 
-    # Topic tracks: every other playlist, as-is.
+    # Topic tracks: every other playlist, as-is (playlists that are a level's source are not repeated).
+    level_sources = {lvl["playlist"] for lvl in cur["level"]}
     topics = []
     for p in sorted(playlists.values(), key=lambda p: p["title"]):
-        if LEVEL_PL.match(p["title"]) or UNIT_PL.match(p["title"]):
+        if LEVEL_PL.match(p["title"]) or UNIT_PL.match(p["title"]) or p["id"] in level_sources:
             continue
         cat = next((c for c, rx in TOPIC_CATEGORIES if re.search(rx, p["title"], re.I)), "Other")
         if p["title"] == "Livestreams":
@@ -111,12 +115,16 @@ def main():
 
     # Report
     L = ["# Build report", ""]
-    L += ["| Level | Units (confirmed / inferred / extra) | Videos in path | Level playlist covered | Added beyond level playlist |",
-          "|---|---|---|---|---|"]
+    L += ["| Level | Units (confirmed / inferred / extra) | Official units | Path hours (official) | Videos in path | Level playlist covered | Added beyond level playlist |",
+          "|---|---|---|---|---|---|---|"]
     for lo, (name, n, cov, extra, _) in zip(levels_out, coverage):
         st = Counter(u["status"] for u in lo["units"])
         nv = sum(len(u["videos"]) for u in lo["units"])
-        L.append(f"| {name} | {st['confirmed']} / {st['inferred']} / {st['unplaced']} | {nv} | {cov}/{n} | {extra} |")
+        off = lo["official"] or {}
+        share = f" = {100 * lo['path_hours'] / off['hours']:.0f}%" if off.get("hours") else ""
+        L.append(f"| {name} | {st['confirmed']} / {st['inferred']} / {st['unplaced']} | {off.get('units', '?')} "
+                 f"| {lo['path_hours']:.1f} h ({off.get('hours', '?')} h{share}) | {nv} | {cov}/{n} | {extra} |")
+    L += ["", "Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024)."]
     L += ["", f"Topic tracks: {len(topics)} playlists, categories: " + ", ".join(f"{c} ({n})" for c, n in Counter(t['category'] for t in topics).most_common()),
           f"Catalog: {len(videos)} videos; {len(out['unlisted_in_playlists'])} are in no path and no playlist.", ""]
     for lo in levels_out:

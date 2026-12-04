@@ -11,13 +11,55 @@
 # are in release order, round-robin across units, so they do not reveal the original unit order).
 # Display order = order in this file, which should follow the numbers.
 #
+# `official` = the path's size as published on chessfactor.com/explore/ (identical in all 16 Wayback
+# Machine snapshots, 2019-2024; see raw/wayback/parsed.json).
+#
 # Video IDs are YouTube IDs. Titles in comments are for humans only; the build reads titles from raw/.
+
+[[level]]
+key = "elementary"
+name = "Elementary"
+rating = "up to 1000"
+playlist = "PL9RQPxG_e-LktyUmac6OLRe_2P2PqDkW9"   # "Chess Essentials | Getting Started"
+official = { units = 2, hours = 4.75, exercises = 200 }
+
+  [[level.unit]]
+  guessed_number = 1
+  title = "The Rules of Chess"
+  status = "inferred"
+  note = "The Elementary path = the 'Chess Essentials | Getting Started' playlist (4.72 h on YouTube vs 4.75 h officially). The split into 2 units is our guess: rules first, then first playing skills."
+  videos = [
+    "yu-r7zQBl7Q", # Learn how the Pieces move and how much each Piece is Worth
+    "OL42PYJS4Cg", # Learn Chess Notation
+    "e66MbBFukyo", # Learn how to Attack and Capture Pieces
+    "vQ2Z9n43Ue8", # How to use the Pawn
+    "npN_KIBwWmg", # The 5 Main Defending Principles
+    "22eBUGQppQE", # What is Check and Checkmate
+    "8jlnuOSiSIg", # How to Castle in Chess
+    "ODmxr77yCFs", # Draws in Chess
+  ]
+
+  [[level.unit]]
+  guessed_number = 2
+  title = "First Steps in Playing"
+  status = "inferred"
+  videos = [
+    "NNFEZfYJOZc", # How to Trade and Exchange Pieces
+    "Rukux2I5dHY", # The 3 Phases of a Chess Game
+    "i68qa3R1jWI", # What is a Double Attack
+    "osBUmCSgWIs", # How to Checkmate the Lone King
+    "1-R2d1DmUew", # How to Defend against Threats
+    "BERdCPvMqQI", # How to Win Material
+    "Q6IcR-OfYNs", # How to Defend against Checkmate
+    "742bH3GKHy4", # The Fastest Checkmates in Chess
+  ]
 
 [[level]]
 key = "beginner"
 name = "Beginner"
 rating = "1000+"
 playlist = "PL9RQPxG_e-LkKfDgKp5AVNcW5cppg-7ZW"
+official = { units = 10, hours = 18.5, exercises = 600 }
 
   [[level.unit]]
   number = 1
@@ -80,10 +122,9 @@ playlist = "PL9RQPxG_e-LkKfDgKp5AVNcW5cppg-7ZW"
   playlist = "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA"
 
   [[level.unit]]
-  guessed_number = 11
   title = "Fundamental Rook Endgames"
-  status = "inferred"
-  note = "First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', all tagged Beginner Level; 8 of them are in the Beginner level playlist."
+  status = "unplaced"
+  note = "Tagged Beginner Level and mostly in the Beginner level playlist, but not part of the original path: its 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them. First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov'."
   videos = [
     "FXxgPK5AceU", # Learn the Philidor Position
     "7-LUSW1HX-w", # Learn the Lucena Position
@@ -110,6 +151,7 @@ key = "improver"
 name = "Improver"
 rating = "1200+"
 playlist = "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D"
+official = { units = 15, hours = 28.4, exercises = 830 }
 
   [[level.unit]]
   guessed_number = 1
@@ -224,6 +266,7 @@ key = "intermediate"
 name = "Intermediate"
 rating = "1400+"
 playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
+official = { units = 15, hours = 34, exercises = 670 }
 
   [[level.unit]]
   guessed_number = 1
@@ -346,6 +389,7 @@ key = "advanced"
 name = "Advanced"
 rating = "1600+"
 playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
+official = { units = 15, hours = 27.5, exercises = 590 }
 
   [[level.unit]]
   guessed_number = 1

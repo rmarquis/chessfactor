@@ -1,0 +1,3234 @@
+{
+ "explore": [
+  {
+   "timestamp": "20191121092339",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    168,
+    169,
+    170,
+    171,
+    174,
+    175,
+    176,
+    180,
+    200,
+    221
+   ]
+  },
+  {
+   "timestamp": "20191214050654",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    168,
+    169,
+    170,
+    171,
+    174,
+    175,
+    176,
+    180,
+    243,
+    246
+   ]
+  },
+  {
+   "timestamp": "20200718081354",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    174,
+    175,
+    176,
+    243,
+    246,
+    260,
+    262,
+    295
+   ]
+  },
+  {
+   "timestamp": "20210216092101",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20220118222744",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20220512081929",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20220516084304",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20221021042842",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20231112234541",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20231129152347",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20240222074449",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20240225091507",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20240417024846",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20240620200053",
+   "url": "https://www.chessfactor.com/explore/",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    132,
+    167,
+    170,
+    171,
+    243,
+    246,
+    247,
+    260,
+    262,
+    295,
+    296,
+    304
+   ]
+  },
+  {
+   "timestamp": "20240620200210",
+   "url": "https://www.chessfactor.com/explore/?category=1",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    194,
+    196,
+    201,
+    205,
+    211,
+    229,
+    234,
+    302
+   ]
+  },
+  {
+   "timestamp": "20240620200352",
+   "url": "https://www.chessfactor.com/explore/?category=3",
+   "paths": [
+    {
+     "name": "Elementary",
+     "units": 2,
+     "hours": 4.75,
+     "exercises": 200,
+     "composition": {
+      "Strategy": 33,
+      "Tactics": 52,
+      "Opening": 10,
+      "Positional Play": 0,
+      "Endgame": 5
+     },
+     "description": "This path breaks down the game step by step. You will learn the rules of chess, starting with how the pieces move to basic strategy, where to move the pieces based on instructive video material and by solving interactive exercises. By working through this path, you will not only be able to play a game from start to finish, you will also be able to continue learning and playing chess on your own. Recommended for people new to chess up to a FIDE rating of ELO 1000."
+    },
+    {
+     "name": "Beginner",
+     "units": 10,
+     "hours": 18.5,
+     "exercises": 600,
+     "composition": {
+      "Strategy": 32,
+      "Tactics": 51,
+      "Opening": 6,
+      "Positional Play": 8,
+      "Endgame": 3
+     },
+     "description": "In this path, you will learn the most important tactical and mating patterns that each chess player has to know. By mastering those patterns, you will improve your pattern recognition skills, improve the ability to think ahead and you will learn how to come up with attacking and defending plans against your opponent. Additional units that cover important opening and endgame principles complete this path. Recommended for players with a FIDE rating of ELO 1000-1200."
+    },
+    {
+     "name": "Improver",
+     "units": 15,
+     "hours": 28.4,
+     "exercises": 830,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 38,
+      "Opening": 0,
+      "Positional Play": 24,
+      "Endgame": 11
+     },
+     "description": "This path is primarily dedicated to the topics of tactics and strategy. Improving your pattern recognition skills is an important element towards chess mastery and therefore, you will learn more advanced tactical and mating patterns. In particular, you will learn how to detect and defend them. We will also handle the topic of evaluation where you will learn how to develop plans and strategies by evaluating chess positions. This path also covers the topic of positional chess where we will discuss several important principles for the opening, middlegame and endgame stage. Recommended for players with a FIDE rating of ELO 1200 – 1400."
+    },
+    {
+     "name": "Intermediate",
+     "units": 15,
+     "hours": 34,
+     "exercises": 670,
+     "composition": {
+      "Strategy": 27,
+      "Tactics": 26,
+      "Opening": 0,
+      "Positional Play": 35,
+      "Endgame": 12
+     },
+     "description": "This learning path focuses mainly on strategical and positional concepts and teaches various attacking and defending techniques for the middlegame and endgame phase. Several endgame topics that involve queen and pawn endgames as well as endgames with minor pieces will be covered in detail. Additional units which focus on positional play and prophylaxis complete this path. Recommended for intermediate players with a FIDE rating of ELO 1400 – 1600."
+    },
+    {
+     "name": "Advanced",
+     "units": 15,
+     "hours": 27.5,
+     "exercises": 590,
+     "composition": {
+      "Strategy": 22,
+      "Tactics": 20,
+      "Opening": 5,
+      "Positional Play": 29,
+      "Endgame": 24
+     },
+     "description": "This path will teach you everything you need to know about pawn structures. In particular you will learn different aspects of common pawn formations like isolated, hanging and backward pawns. You will learn how to play with or against them and in addition you will learn advanced positional and strategic concepts. Further advanced topics that involve for example material imbalances and rook endgames are also covered in a comprehensive manner. Recommended for advanced players with a FIDE rating of ELO 1600 – 1800 or higher."
+    }
+   ],
+   "featured_courses": [
+    126,
+    128,
+    192,
+    193,
+    195,
+    197,
+    198,
+    199,
+    202,
+    203,
+    204,
+    242
+   ]
+  }
+ ],
+ "courses": {
+  "132": {
+   "timestamp": "20240520065301",
+   "title": "The Sicilian Sveshnikov",
+   "level": "Improver",
+   "lessons_total": "3",
+   "hours": null,
+   "exercises": "9",
+   "pgn": "Level",
+   "instructor": "GM Zoltan Medvegy",
+   "about": "The Sicilian Sveshnikov variation is an increasingly popular opening in the Sicilian Defense. The variation is named after the Russian Grand Master Evgeny Sveshnikov who made the opening popular in the 1970's. The Sveshnikov variation is a rather aggressive opening with the following move order: 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5 6.Ndb5 d6 7.Bg5 a6 8.Na3 b5.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Sidelines after 5...e5",
+     "duration": "19:36",
+     "parts": [
+      {
+       "title": "Sidelines after 5...e5",
+       "duration": "19:36"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Mainline 9.Bxf6",
+     "duration": "21:59",
+     "parts": [
+      {
+       "title": "Sveshnikov Mainline 9.Bxf6",
+       "duration": "21:59"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "2nd Mainline 9.Nd5",
+     "duration": "21:39",
+     "parts": [
+      {
+       "title": "Sveshnikov 2nd Mainline 9.Nd5",
+       "duration": "21:39"
+      }
+     ]
+    }
+   ]
+  },
+  "167": {
+   "timestamp": "20240625130735",
+   "title": "Scotch Game",
+   "level": "Beginner",
+   "lessons_total": "3",
+   "hours": "0.95",
+   "exercises": "9",
+   "pgn": "Level",
+   "instructor": "GM Zoltan Medvegy",
+   "about": "The Scotch is very similar to the Center Game where d4 opens up lines for development and also gives white early center control. In the Scotch Game, black will be able to develop easy and white should look to take advantage of its special and center control. The basic move order of the Scotch Game is 1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "4...Nf6 Mainline",
+     "duration": "18:14",
+     "parts": [
+      {
+       "title": "4...Nf6 Mainline",
+       "duration": "18:14"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "4...Bc5 Variation",
+     "duration": "20:23",
+     "parts": [
+      {
+       "title": "Classical and Steinitz Variation",
+       "duration": "20:23"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "The Scotch Gambit: 4.Bc4",
+     "duration": "18:56",
+     "parts": [
+      {
+       "title": "The Scotch Gambit: 4.Bc4",
+       "duration": "18:56"
+      }
+     ]
+    }
+   ]
+  },
+  "168": {
+   "timestamp": "20211005134523",
+   "title": "Ruy Lopez",
+   "level": "Improver",
+   "lessons_total": "8",
+   "hours": "2.5",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "GM Mackenzie Molner",
+   "about": "The Ruy Lopez opening which is also called the Spanish opening is a common used opening in chess and characterized by the following move order 1.e4 e5 2.Nf3 Nc6 3.Bb5. The Ruy Lopez opening which also belongs to the double king’s pawn openings (1.e4 e5), is one of the most played openings and contains a vast number of variations. In this couse we will cover the most common lines and discuss typical ideas, strategies and plans. This opening is used from beginners to world champions and every chess player should have this opening in his repertoire.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Exchange Variation: 4.Bxc6",
+     "duration": "21:21",
+     "parts": [
+      {
+       "title": "Exchange Variation: 4.Bxc6",
+       "duration": "21:21"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Sidelines and Early d3 Variation",
+     "duration": "16:49",
+     "parts": [
+      {
+       "title": "Sidelines and Early d3 Variation",
+       "duration": "16:49"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Delayed Exchange and Early d4 Variation",
+     "duration": "19:00",
+     "parts": [
+      {
+       "title": "Delayed Exchange and Early d4 Variation",
+       "duration": "19:00"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "9.d4 Variation",
+     "duration": "17:20",
+     "parts": [
+      {
+       "title": "9.d4 Variation",
+       "duration": "17:20"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Closed Mainlines",
+     "duration": "21:58",
+     "parts": [
+      {
+       "title": "Closed Mainlines",
+       "duration": "21:58"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Non-Closed Mainlines",
+     "duration": "27:26",
+     "parts": [
+      {
+       "title": "Non-Closed Mainlines",
+       "duration": "27:26"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "Berlin Defense - Sidelines after 3...Nf6",
+     "duration": "17:45",
+     "parts": [
+      {
+       "title": "Berlin Defense - Sidelines after 3...Nf6",
+       "duration": "17:45"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Berlin Defense - The Berlin Wall",
+     "duration": "15:20",
+     "parts": [
+      {
+       "title": "Berlin Defense - The Berlin Wall",
+       "duration": "15:20"
+      }
+     ]
+    }
+   ]
+  },
+  "169": {
+   "timestamp": "20200803091820",
+   "title": "Italian Game",
+   "level": "Beginner",
+   "lessons_total": "3",
+   "hours": null,
+   "exercises": "9",
+   "pgn": "Level",
+   "instructor": "GM Zoltan Medvegy",
+   "about": "The Italian Game is one of the oldest chess openings and it is characterized by the following opening moves: 1.e4 e5 2.Nf3 Nc6 3.Bc4. Both sides are developing their pieces quickly and white's last move 3.Bc3 is aiming to attack black's vulnerable f7-square. After 3.Bc4, black has several options to respond and depending on the continuation, the game can have different styles. In this course we will analyze the most common variations after 3.Bc4.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Main Variation 3...Bc5",
+     "duration": "21:48",
+     "parts": [
+      {
+       "title": "Main Variation 3...Bc5",
+       "duration": "21:48"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Main Variation 3...Nf6",
+     "duration": "20:08",
+     "parts": [
+      {
+       "title": "Main Variation 3...Nf6",
+       "duration": "20:08"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Black's Alternatives after 3.Bc4",
+     "duration": "17:41",
+     "parts": [
+      {
+       "title": "Black's Alternatives after 3.Bc4",
+       "duration": "17:41"
+      }
+     ]
+    }
+   ]
+  },
+  "170": {
+   "timestamp": "20220628191735",
+   "title": "The Philidor Defense",
+   "level": "Improver",
+   "lessons_total": "3",
+   "hours": "0.9",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "GM Zoltan Medvegy",
+   "about": "The Philidor Defense which is named after the former chess player François Andre Danican Philidor, is a good defensive strategy against the the king's knight opening. The modern form of the Philidor Defence is characterized by the following move order: 1.e4 d6 2.d4 Nf6 3.Nc3 e5. In this course you will get familiar with the basic plans and ideas of this opening so that you can apply it in your own games.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Mainlines in the Philidor Defense",
+     "duration": "20:16",
+     "parts": [
+      {
+       "title": "Mainline - Hanham Variation",
+       "duration": "20:16"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Exchange Variation",
+     "duration": "15:53",
+     "parts": [
+      {
+       "title": "Exchange Variation",
+       "duration": "15:53"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Original Variations 3...Nd7 and 3...exd4",
+     "duration": "18:25",
+     "parts": [
+      {
+       "title": "Original Variations",
+       "duration": "18:25"
+      }
+     ]
+    }
+   ]
+  },
+  "171": {
+   "timestamp": "20221206142642",
+   "title": "French Defense",
+   "level": "Beginner",
+   "lessons_total": "5",
+   "hours": "1.75",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "GM Zoltan Medvegy",
+   "about": "The French Defense is a good and very common defensive strategy against white’s first move 1.e4. This opening is characterized by the following move sequence: 1.e4 e6 2.d4 d5 where white claims the center, while black challenges the e4-pawn. In this course, we will have a look on the most common lines and discuss different plans and strategies around them in order to give you a deep understanding of this opening. As the French Defense gained big popularity and as 1.e4 is frequently played, this opening belongs in everyone's repertoire.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Advance Variation: 3.e5",
+     "duration": "19:34",
+     "parts": [
+      {
+       "title": "Advance Variation: 3.e5",
+       "duration": "19:34"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Winawer Variation: 3...Bb4",
+     "duration": "22:14",
+     "parts": [
+      {
+       "title": "The Winawer Variation: 3...Bb4",
+       "duration": "22:14"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "The Classical Variation: 3...Nf6",
+     "duration": "21:02",
+     "parts": [
+      {
+       "title": "The Classical Variation",
+       "duration": "21:02"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "The Tarrasch Variation: 3.Nd2",
+     "duration": "20:34",
+     "parts": [
+      {
+       "title": "The Tarrasch Variation: 3.Nd2",
+       "duration": "20:34"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Sidelines in the French Defense",
+     "duration": "22:06",
+     "parts": [
+      {
+       "title": "Sidelines in the French Defense",
+       "duration": "22:06"
+      }
+     ]
+    }
+   ]
+  },
+  "174": {
+   "timestamp": "20200718085309",
+   "title": "Queen's Gambit",
+   "level": "Beginner",
+   "lessons_total": "5",
+   "hours": "1.75",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "GM Zoltan Medvegy",
+   "about": "The Queen's Gambit is one of the oldest chess openings and characterized by the following first moves: 1.d4 d5 2.c4. With the first moves, white is aiming to take control of the center whereas black can accept or decline the gambit depending if the plays the move 4....dxc4 or not. In this course we will focus on the accepted as well as on the declined variations of this opening. The Queen's Gambit is in these days a common used opening and it remains an important part of many grandmasters opening repertoires.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Queen's Gambit Accepted: Mainlines without 3.Nf3",
+     "duration": "20:49",
+     "parts": [
+      {
+       "title": "Mainlines without 3.Nf3",
+       "duration": "20:49"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Queen's Gambit Accepted: Mainline with 3.Nf3",
+     "duration": "22:12",
+     "parts": [
+      {
+       "title": "Mainline with 3.Nf3",
+       "duration": "22:12"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Queen's Gambit Declined: Sidelines after 3.Nc3",
+     "duration": "23:19",
+     "parts": [
+      {
+       "title": "Sidelines after 3.Nc3",
+       "duration": "23:19"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Queen's Gambit Declined: Mainlines",
+     "duration": "21:24",
+     "parts": [
+      {
+       "title": "Mainlines",
+       "duration": "21:24"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Minor Lines for Black",
+     "duration": "21:12",
+     "parts": [
+      {
+       "title": "Minor Lines for Black",
+       "duration": "21:12"
+      }
+     ]
+    }
+   ]
+  },
+  "175": {
+   "timestamp": "20200718102846",
+   "title": "Caro-Kann Defense",
+   "level": "Beginner",
+   "lessons_total": "6",
+   "hours": "2",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "GM Zoltan Medvegy",
+   "about": "The Caro-Kann Defense is a very popular opening in regard to openings where white plays 1.e4. There are many variations in the Caro-Kann, however the mainline arises from the moves 1.e4 c6 2.d4 d5. After the move 2...d5, black is attacking white's central e-pawn. This position gains black interesting development prospects in combination with a superiour pawn structure. In this course we will analyze the most common variations in the Caro-Kann Defense and discuss typical plans and ideas which every chess player should know. As the Caro-Kann Defense can many times transpose into a French Defense it is another reason to look at this opening.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Classical Variation",
+     "duration": "21:57",
+     "parts": [
+      {
+       "title": "Classical Variation",
+       "duration": "21:57"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Mainlines in the Panov Attack",
+     "duration": "20:59",
+     "parts": [
+      {
+       "title": "Mainlines in the Panov Attack",
+       "duration": "20:59"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Mainline of the Advance Variation",
+     "duration": "23:07",
+     "parts": [
+      {
+       "title": "Mainline of the Advance Variation",
+       "duration": "23:07"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Sidelines of the Advance Variation",
+     "duration": "19:42",
+     "parts": [
+      {
+       "title": "Sidelines of the Advance Variation",
+       "duration": "19:42"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Modern and 4...Nf6 Variations",
+     "duration": "17:46",
+     "parts": [
+      {
+       "title": "Modern and 4...Nf6 Variations",
+       "duration": "17:46"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Minor Lines for White",
+     "duration": "22:36",
+     "parts": [
+      {
+       "title": "Minor Lines for White",
+       "duration": "22:36"
+      }
+     ]
+    }
+   ]
+  },
+  "176": {
+   "timestamp": "20200718100009",
+   "title": "Queen's Indian Defense",
+   "level": "Beginner",
+   "lessons_total": "5",
+   "hours": "1.75",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "GM Zoltan Medvegy",
+   "about": "The Queen's Indian Defense (QID) is a solid defense against the Queen's Pawn game where White naturally starts with 1.d4. This opening guarantees good prospects for black, where black temporarily gives up the central control but achieves the control of the key squares by activating the long diagonals for an attack against white. The basic move order of the QID is 1.d4 Nf6 2.c4 e6 3.Nf3 b6 and from there several interesting variations arise which will be discussed in this unit. As the QID is a good answer against 1.d4 it should be part of everyone's repertoire.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Variations with 4.a3",
+     "duration": "21:54",
+     "parts": [
+      {
+       "title": "Variations with 4.a3",
+       "duration": "21:54"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Variations with 4.g3 Bb7",
+     "duration": "21:33",
+     "parts": [
+      {
+       "title": "Variations with 4.g3 Bb7",
+       "duration": "21:33"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Main Plans with 4...Ba6",
+     "duration": "18:10",
+     "parts": [
+      {
+       "title": "Main Plans with 4...Ba6",
+       "duration": "18:10"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Main Plans with 4...Ba6 5.b3",
+     "duration": "22:05",
+     "parts": [
+      {
+       "title": "Main Plans with 4...Ba6 5.b3",
+       "duration": "22:05"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Minor Lines for White",
+     "duration": "21:18",
+     "parts": [
+      {
+       "title": "Minor Lines for White",
+       "duration": "21:18"
+      }
+     ]
+    }
+   ]
+  },
+  "180": {
+   "timestamp": "20191121092240",
+   "title": "Sicilian Defense - Najdorf",
+   "level": "Beginner",
+   "lessons_total": "9",
+   "hours": "3.7",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "GM Mackenzie Molner",
+   "about": "The Sicilian Najdorf is one of the most complex and at the same time one of the most popular openings in chess. The Najdorf is characterized by the following move order: 1.e4 c5 2.Nf3 d6 4.d4 cxd4 5.Nxd4 Nf6 6.Nc3 a6 and is rather an aggressive opening. In this course, GM Mac Molner will bring to you the theory and general plans for the most important variations of the Sicilian Najdorf. As this opening is trusted by many chess players, it is a must to have the Najdorf in your opening repertoire.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "6.Bg5 Mainline",
+     "duration": "30:36",
+     "parts": [
+      {
+       "title": "6.Bg5 Mainline",
+       "duration": "30:36"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "The English Attack: 6.Be3 Variation",
+     "duration": "28:27",
+     "parts": [
+      {
+       "title": "The English Attack",
+       "duration": "28:27"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "6.Be2 Variation",
+     "duration": "33:11",
+     "parts": [
+      {
+       "title": "6.Be2 Variation",
+       "duration": "33:11"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "6.Bc4 Variation",
+     "duration": "26:13",
+     "parts": [
+      {
+       "title": "6.Bc4 Variation",
+       "duration": "26:13"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Variations with 6.g3 and 6.h3",
+     "duration": "25:02",
+     "parts": [
+      {
+       "title": "6.g3 and 6.h3 Variations",
+       "duration": "25:02"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Sidelines involving 6.f4 and 6.a4",
+     "duration": "20:26",
+     "parts": [
+      {
+       "title": "6.f4 and 6.a4 Sidelines",
+       "duration": "20:26"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "6th move alternatives for White",
+     "duration": "18:34",
+     "parts": [
+      {
+       "title": "6th move alternatives for White",
+       "duration": "18:34"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Instructive Master Games - Part I",
+     "duration": "23:10",
+     "parts": [
+      {
+       "title": "Master Game - Bok vs Molner",
+       "duration": "23:10"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Instructive Master Games - Part II",
+     "duration": "17:42",
+     "parts": [
+      {
+       "title": "Master Game - Molner vs Corrales",
+       "duration": "17:42"
+      }
+     ]
+    }
+   ]
+  },
+  "200": {
+   "timestamp": "20191121092310",
+   "title": "Opening Principles",
+   "level": "Beginner",
+   "lessons_total": "5",
+   "hours": "1.9",
+   "exercises": "15",
+   "pgn": "Level",
+   "instructor": "IM Alex Astaneh",
+   "about": "Playing the opening very well is essential to success at the chessboard and this course aims to help you not only to play the opening better yourself by following the principles that we will outline in this course but also by knowing these principles we can recognize when our opponent plays the opening weakly and we can punish this. The course is going to be split up in certain core topics when it comes to opening principles and we going to start after a brief introduction to discuss the importance of controlling the center, afterwards we will focus for the next few lessons on the importance of development and the major goals that you wish when completing your development. Finally, we will close off the topic with a discussion on king safety, because at the end of the day without king safety all the other achievements that you make on the chessboard do not count for much. We really hope that you will join this course if you feel that your opening play is perhaps not so strong, but you also don’t want to get bulk down in opening theory. Many chess players think that they need to study a lot of opening theory in order to play the opening well. But in reality, the most important thing at the club level is that you know the opening principles that can help you across all the different types of opening positions because these are universal guiding principles. If you like the sound of this then we hope to see you in this course. This course is intended for players with a FIDE rating of 1000-1200 ELO, but also improvers and intermediate players can benefit from this course. A complete set of PGNs of everything covered in this course can be downloaded and will help you to analyze it at your own pace and convenience.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Central Control",
+     "duration": "21:52",
+     "parts": [
+      {
+       "title": "Introduction to Opening Principles",
+       "duration": "3:19"
+      },
+      {
+       "title": "Central Control",
+       "duration": "18:33"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Development - Part I",
+     "duration": "16:28",
+     "parts": [
+      {
+       "title": "Development - Part I",
+       "duration": "16:28"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Development - Part II",
+     "duration": "18:35",
+     "parts": [
+      {
+       "title": "Development - Part II",
+       "duration": "18:35"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Development - Part III",
+     "duration": "21:59",
+     "parts": [
+      {
+       "title": "Development - Part III",
+       "duration": "21:59"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "King Safety",
+     "duration": "35:17",
+     "parts": [
+      {
+       "title": "King Safety",
+       "duration": "35:17"
+      }
+     ]
+    }
+   ]
+  },
+  "221": {
+   "timestamp": "20191121092449",
+   "title": "Piece Development",
+   "level": "Beginner",
+   "lessons_total": "3",
+   "hours": "1.2",
+   "exercises": "11",
+   "pgn": "Level",
+   "instructor": "IM Alex Astaneh",
+   "about": "One of the most important things in chess is to make sure that we get our pieces to as good squares as possible in the opening stages. If we fail to do this then our opponent will have an advantage from the very beginning of the game and very often, we will not be able to recover. Knowing how to place our pieces correctly and where to place our pieces is not a very easy task because depending on the opening different features of the position will require different adjustments. For example, in certain pawn structures we may want to put our bishop on the d3-square while in other pawn structures we want to put our bishop on the e2-square and sometimes these differences can be very subtle. In this course we will look at more of the fundamental guiding principles to ensure that in the majority of positions you know approximately what to do in order to get good squares for your pieces and to not give your opponent ahead start so to speak. Speaking of the opponent we should also watch out not just for what we are doing in the opening or what we should do in the opening but also watch out for how our opponent is developing his pieces and whenever we can we want to both try and frustrate him from completing a good development of his pieces and also make sure that he does not do the same to us because a crafty opponent will be seeking to find ways to make our development less harmonious. Therefore, if sometimes you find yourself getting awkward positions out of the opening or not quite sure where you should place your pieces and want some general tips and pointers on how to improve this then this is the course for you. This course is intended for players with a FIDE rating of 1000-1200 ELO, but also improvers and intermediate players can benefit from this course. A complete set of PGNs of everything covered in this course can be downloaded and will help you to analyze it at your own pace and convenience.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Getting good Pieces out of the Opening - Part I",
+     "duration": "27:36",
+     "parts": [
+      {
+       "title": "Getting good Pieces in the Opening - Part I",
+       "duration": "27:36"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Getting good Pieces out of the Opening - Part II",
+     "duration": "26:27",
+     "parts": [
+      {
+       "title": "Getting good Pieces in the Opening - Part II",
+       "duration": "26:27"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "General Openings Explained",
+     "duration": "20:13",
+     "parts": [
+      {
+       "title": "General Openings Explained",
+       "duration": "20:13"
+      }
+     ]
+    }
+   ]
+  },
+  "243": {
+   "timestamp": "20240520051258",
+   "title": "The Italian Game",
+   "level": "Beginner",
+   "lessons_total": "22",
+   "hours": "7.2",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "IM Alex Astaneh",
+   "about": "The Italian game nowadays is one of the absolute most popular opening choices played from beginner level right up to the best players in the world. Therefore, it is a very good opening to familiarize yourself with. In this course we’re going to be looking at it not as a repertoire for white nor as a repertoire from the black perspective. Instead we’re simply going to examine the main possibilities that can arise from the Italian game with the idea that we are simply students of the game and we want to be able to understand the resulting positions. After this the student is free to play the positions that arise with the black pieces, with the white pieces or even with both colors. The major topics that we’re going to look at is of course the classical Italian which is when black meets white’s move bishop to c4 with the mirror move bishop to c5, also known as the main variation with 3…Bc5. But then after this we are also going to examine the equally popular move which is 3…Nf6, the two knights defense. Sometimes in the Italian game we can actually transpose into a Scotch gambit via the particular move orders that we will be looking at in this course and so for completeness we are also going to be looking at a lot of Scotch gambit positions. The course overall is going to include many types of positions and many styles of play will arise where we’re going to include from gambit to very solid maneuvering positions. However, from start to finish we will always try to stay objective and show lines that are correct for both colors. We are not going to be too speculative, but we are certainly going to recommend lines that are going to be a very good practical idea against your opponents. Some of these lines will be things such as the Max-Lange attack or the Deutz gambit which from a white perspective are very dangerous weapons. If you like the sound of it and you want to explore the Italian game further, please join and let’s get ready to begin. This course is intended for all players, from beginners to advanced players with a FIDE rating of 1000-2000+ ELO. A complete set of PGNs of everything covered in this course can be downloaded and will help you to analyze it at your own pace and convenience.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Introduction to the Italian Game",
+     "duration": "11:52",
+     "parts": [
+      {
+       "title": "Introduction to the Italian Game",
+       "duration": "11:52"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Greco Gambit - Traditional Line",
+     "duration": "27:54",
+     "parts": [
+      {
+       "title": "Greco Gambit - Traditional Line",
+       "duration": "27:54"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Greco Gambit - Modern Line",
+     "duration": "19:14",
+     "parts": [
+      {
+       "title": "Greco Gambit - Modern Line",
+       "duration": "19:14"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Evans Gambit Accepted",
+     "duration": "23:35",
+     "parts": [
+      {
+       "title": "Evans Gambit Accepted",
+       "duration": "23:35"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Evans Gambit Declined",
+     "duration": "18:43",
+     "parts": [
+      {
+       "title": "Evans Gambit Declined",
+       "duration": "18:43"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "The Deutz Gambit",
+     "duration": "22:22",
+     "parts": [
+      {
+       "title": "The Deutz Gambit",
+       "duration": "22:22"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "The Giuoco Pianissimo",
+     "duration": "28:39",
+     "parts": [
+      {
+       "title": "The Giuoco Pianissimo",
+       "duration": "28:39"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Four Knights Game - Noa Gambit",
+     "duration": "7:02",
+     "parts": [
+      {
+       "title": "Noa Gambit",
+       "duration": "7:02"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "The Lolli Attack",
+     "duration": "18:22",
+     "parts": [
+      {
+       "title": "The Lolli Attack",
+       "duration": "18:22"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "Two Knights Defense - Ulvestad Variation",
+     "duration": "15:03",
+     "parts": [
+      {
+       "title": "Ulvestad Variation",
+       "duration": "15:03"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "Two Knights Defense - Polerio Defense",
+     "duration": "15:22",
+     "parts": [
+      {
+       "title": "Polerio Defense",
+       "duration": "15:22"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title": "Traxler Counterattack",
+     "duration": "32:37",
+     "parts": [
+      {
+       "title": "Traxler Counterattack - Part I",
+       "duration": "23:19"
+      },
+      {
+       "title": "Traxler Counterattack - Part II",
+       "duration": "9:18"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title": "Modern Bishop's Opening",
+     "duration": "33:29",
+     "parts": [
+      {
+       "title": "Modern Bishop's Opening",
+       "duration": "33:29"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title": "Hungarian Defense",
+     "duration": "9:18",
+     "parts": [
+      {
+       "title": "Hungarian Defense",
+       "duration": "9:18"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title": "Rousseau Gambit",
+     "duration": "9:37",
+     "parts": [
+      {
+       "title": "Rousseau Gambit",
+       "duration": "9:37"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "title": "Blackburne-Shilling Gambit",
+     "duration": "14:20",
+     "parts": [
+      {
+       "title": "Blackburne-Shilling Gambit",
+       "duration": "14:20"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title": "Anti-Fried Liver Attack",
+     "duration": "7:16",
+     "parts": [
+      {
+       "title": "Anti-Fried Liver Attack",
+       "duration": "7:16"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "title": "Scotch Gambit",
+     "duration": "10:08",
+     "parts": [
+      {
+       "title": "Scotch Gambit",
+       "duration": "10:08"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title": "Scotch Gambit - Double Gambit",
+     "duration": "16:07",
+     "parts": [
+      {
+       "title": "Scotch Gambit - Double Gambit",
+       "duration": "16:07"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title": "Scotch Gambit - Max Lange Attack",
+     "duration": "25:19",
+     "parts": [
+      {
+       "title": "Scotch Gambit - Max Lange Attack",
+       "duration": "25:19"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "title": "Scotch Gambit - Advance Variation",
+     "duration": "18:11",
+     "parts": [
+      {
+       "title": "Scotch Gambit - Advance Variation",
+       "duration": "18:11"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title": "Opening Traps in the Italian Game",
+     "duration": "51:48",
+     "parts": [
+      {
+       "title": "Trap in the Greco Gambit",
+       "duration": "9:56"
+      },
+      {
+       "title": "Trap in the Center Attack",
+       "duration": "5:30"
+      },
+      {
+       "title": "Chigorin's Trap",
+       "duration": "10:56"
+      },
+      {
+       "title": "Queen Trap in the Max-Lange-Attack",
+       "duration": "8:36"
+      },
+      {
+       "title": "Legal's Trap",
+       "duration": "6:44"
+      },
+      {
+       "title": "Fried-Liver Attack",
+       "duration": "10:06"
+      }
+     ]
+    }
+   ]
+  },
+  "246": {
+   "timestamp": "20240520060256",
+   "title": "The Caro-Kann Defense",
+   "level": "Beginner",
+   "lessons_total": "9",
+   "hours": "3.2",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "IM Alex Astaneh",
+   "about": "The Caro-Kann Defense has in recent years established itself as a very popular and trendy opening being employed by some of the best players in the world with great success. It’s a very principled opening, fighting for the center from the very beginning and it also leads to very different and rich positions across a lot of structures. This opening is a great choice for a player who is the “hybrid player”, a player who likes both positional chess as much as they like tactical and more dynamic chess because depending on the variation, we can get all types of positions, different structures, some more chaotic positions, some more solid positions. Therefore, the Caro-Kann is a very complete opening and a great choice for players of all levels, from Beginner to Master. In this course, you will not learn all of the lines that can be played in the Caro-Kann Defense, but you will learn the most important continuations and variations for black across the different options and variations that White can play. The variations that we going to be covering are the classical variation, the advanced variation, the exchange variation, the fantasy variation, the two Knights variation, the Breyer Variation and also the Panov Variations, both the accelerated Panov and the Panov-Botvinnik. Therefore, this course will cover you more or less against all the major weapons that White can throw you in the away. This course is intended for players of all levels, from the beginner up to the advanced player who is interested in learning the Caro-Kann opening from Black’s perspective.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Introduction to the Caro-Kann Defense",
+     "duration": "8:54",
+     "parts": [
+      {
+       "title": "Introduction to the Caro-Kann Defense",
+       "duration": "8:54"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "The Classical Variation",
+     "duration": "28:01",
+     "parts": [
+      {
+       "title": "The Classical Variation",
+       "duration": "28:01"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "The Breyer Variation",
+     "duration": "8:05",
+     "parts": [
+      {
+       "title": "The Breyer Variation",
+       "duration": "8:05"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "The Advance Variation",
+     "duration": "34:51",
+     "parts": [
+      {
+       "title": "The Advance Variation",
+       "duration": "34:51"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "The Exchange Variation",
+     "duration": "15:41",
+     "parts": [
+      {
+       "title": "The Exchange Variation",
+       "duration": "15:41"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "The Fantasy Variation",
+     "duration": "21:58",
+     "parts": [
+      {
+       "title": "The Fantasy Variation",
+       "duration": "21:58"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "The Two Knights Variation",
+     "duration": "25:42",
+     "parts": [
+      {
+       "title": "The Two Knights Variation",
+       "duration": "25:42"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "The Accelerated Panov",
+     "duration": "25:16",
+     "parts": [
+      {
+       "title": "The Accelerated Panov",
+       "duration": "25:16"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "The Panov-Botvinnik Attack",
+     "duration": "24:28",
+     "parts": [
+      {
+       "title": "The Panov-Botvinnik Attack",
+       "duration": "24:28"
+      }
+     ]
+    }
+   ]
+  },
+  "247": {
+   "timestamp": "20230926183438",
+   "title": "The Sicilian Defense",
+   "level": "Beginner",
+   "lessons_total": "3",
+   "hours": "1.9",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "IM Alex Astaneh",
+   "about": "The Sicilian Defense is recognized as the most aggressive and best-scoring response of black to white’s first move 1.e4. It is a very complex and sharp opening with many distinct variations, each of which leads to different types of positions. It is definitely one worth to know a little bit about it from both, the white and the black side. In this course on the Sicilian Defense, we will cover the major Sicilian’s because the Sicilian Defense isn’t just one opening, it is more like a group of openings. Knowing the basics of each of the different variations will help you to understand which of them is the right choice for you.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Introduction - Plans and Ideas",
+     "duration": "43:14",
+     "parts": [
+      {
+       "title": "Plans and Ideas with 2...d6",
+       "duration": "18:36"
+      },
+      {
+       "title": "Plans and Ideas 2...Nc6",
+       "duration": "8:41"
+      },
+      {
+       "title": "Plans and Ideas with 2...e6",
+       "duration": "15:57"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "The Najdorf Variation",
+     "duration": "34:12",
+     "parts": [
+      {
+       "title": "The Najdorf Defense",
+       "duration": "34:12"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "The Yugoslav Attack",
+     "duration": "28:37",
+     "parts": [
+      {
+       "title": "The Yugoslav Attack",
+       "duration": "28:37"
+      }
+     ]
+    }
+   ]
+  },
+  "260": {
+   "timestamp": "20220628184038",
+   "title": "The Ruy Lopez",
+   "level": "Beginner",
+   "lessons_total": "11",
+   "hours": "2.75",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "IM Andrey Ostrovskiy",
+   "about": "The Ruy Lopez is an incredibly popular opening at all levels of chess, from the amateur player up to top level grandmasters. It is considered as one of the best openings for white after the moves 1.e4 e5. Therefore, it is a very good opening to familiarize yourself with. The major topics that we’re going to look at, are of course the Exchange Variation that arises after 4.Bxc6 and popular 4…Nxe4 Variations of the Berlin Defense, which is also called the Berlin Wall. We will also cover the Modern Steinitz Defense as well as the Anderssen Variation of the Morphy Defense. In addition to that, common opening traps that can arise in the different systems of the Ruy Lopez will be covered. If you like the sound of it and you want to explore the Ruy Lopez further, please join and let’s get ready to begin. This course is intended for all players, from beginners to advanced players with a FIDE rating of 1000-2000+ ELO. A complete set of PGNs of everything covered in this course can be downloaded and will help you to analyze it at your own pace and convenience.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Introduction to the Ruy Lopez",
+     "duration": "13:38",
+     "parts": [
+      {
+       "title": "Introduction to the Ruy Lopez",
+       "duration": "13:38"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Exchange Variation",
+     "duration": "29:43",
+     "parts": [
+      {
+       "title": "Exchange Variation",
+       "duration": "29:43"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Traps in the Exchange Variation",
+     "duration": "7:25",
+     "parts": [
+      {
+       "title": "Traps in the Exchange Variation",
+       "duration": "7:25"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Berlin Defense",
+     "duration": "14:52",
+     "parts": [
+      {
+       "title": "Berlin Defense",
+       "duration": "14:52"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Fishing Pole Trap",
+     "duration": "8:19",
+     "parts": [
+      {
+       "title": "Fishing Pole Trap",
+       "duration": "8:19"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Mortimer Trap",
+     "duration": "7:10",
+     "parts": [
+      {
+       "title": "Mortimer Trap",
+       "duration": "7:10"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "Modern Steinitz Defense",
+     "duration": "24:00",
+     "parts": [
+      {
+       "title": "Modern Steinitz Defense",
+       "duration": "24:00"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Noah's Ark Trap",
+     "duration": "5:33",
+     "parts": [
+      {
+       "title": "Noah's Ark Trap",
+       "duration": "5:33"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Morphy Defense - Anderssen Variation",
+     "duration": "23:49",
+     "parts": [
+      {
+       "title": "Anderssen Variation",
+       "duration": "23:49"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "Open Variation",
+     "duration": "23:45",
+     "parts": [
+      {
+       "title": "Open Variation",
+       "duration": "23:45"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "Tarrasch Trap",
+     "duration": "6:59",
+     "parts": [
+      {
+       "title": "Tarrasch Trap",
+       "duration": "6:59"
+      }
+     ]
+    }
+   ]
+  },
+  "262": {
+   "timestamp": "20240625105216",
+   "title": "The King's Gambit",
+   "level": "Improver",
+   "lessons_total": "5",
+   "hours": "2",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "IM Andrey Ostrovskiy",
+   "about": "In this course, IM Andrey Ostrovskiy brings to you one of the most romantic openings in the chess history, the King’s Gambit. The King's Gambit is a very sharp and aggressive opening. White weakens his own king's position with the ideas of gaining a lead in development, to take control over the center with a pawn majority and to take control of the f-file. The King’s Gambit is characterized by the moves: 1.e4 e5 2.f4 and based from this position, IM Andrey Ostrovskiy will discus the main plans, strategies and ideas for both the King's Gambit Accepted and the King's Gambit Declined. After completing this course, you will have a solid understanding of what this opening is all about. You will gain a solid understanding of the most popular lines and typical structures in the King’s Gambit. You will also see how to go solid against the King`s Gambit, how to develop the initiative and how to defuse the pressure. This course is intended for all players, from beginners to advanced players with a FIDE rating of 1000-2000+ ELO. A complete set of PGNs of everything covered in this course can be downloaded and will help you to analyze it at your own pace and convenience.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "King's Gambit - Introduction",
+     "duration": "11:19",
+     "parts": [
+      {
+       "title": "King's Gambit - Introduction",
+       "duration": "11:19"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "King's Gambit Accepted - Popular Lines for White & Black",
+     "duration": "32:02",
+     "parts": [
+      {
+       "title": "King's Gambit Accepted - Popular Lines for White & Black",
+       "duration": "32:02"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "King's Gambit Accepted - Muzio Gambit",
+     "duration": "25:48",
+     "parts": [
+      {
+       "title": "King's Gambit Accepted - Muzio Gambit",
+       "duration": "25:48"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "King's Gambit Declined - Classical Variation",
+     "duration": "31:04",
+     "parts": [
+      {
+       "title": "King's Gambit Declined - Classical Variation",
+       "duration": "31:04"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "King's Gambit Declined - Falkbeer Countergambit",
+     "duration": "25:03",
+     "parts": [
+      {
+       "title": "King's Gambit Declined - Falkbeer Countergambit",
+       "duration": "25:03"
+      }
+     ]
+    }
+   ]
+  },
+  "295": {
+   "timestamp": "20240417030102",
+   "title": "The French Defense",
+   "level": "Improver",
+   "lessons_total": "11",
+   "hours": "4",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "IM Andrey Ostrovskiy",
+   "about": "The French Defense is one of the fundamental openings and a common defensive strategy against white's first move 1.e4. This opening is characterized by the following opening moves: 1.e4 e6 2.d4 d5, white claims the center, while black challenges the e4-pawn. Based from this position, several continuations will be analyzed for both sides to deepen your knowledge. The major topics that we’re going to look at is of course the Advance Variation which is when white advances his pawn by playing 3.e5. We will also discuss white's option to capture black's d5 pawn, which is the so-called Exchange Variation. Other popular lines like the Steinitz Variation, the Burn Variation , the Winawer Variation, the Rubinstein Variation and the Tarrasch Variation will also be analyzed in detail. Discussing typical opening traps that can arise in the French Defense completes the course of the French Defense. If you like the sound of it and you want to add the French Defense to your repertoire, please join and let’s get ready to begin. This course is intended for all players, from beginners to advanced players with a FIDE rating of 1000-2000+ ELO. A complete set of PGNs of everything covered in this course can be downloaded and will help you to analyze it at your own pace and convenience.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Introduction",
+     "duration": "13:15",
+     "parts": [
+      {
+       "title": "Introduction",
+       "duration": "13:15"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "The Advance Variation",
+     "duration": "36:44",
+     "parts": [
+      {
+       "title": "The Advance Variation",
+       "duration": "36:44"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "The Exchange Variation",
+     "duration": "18:32",
+     "parts": [
+      {
+       "title": "The Exchange Variation",
+       "duration": "18:32"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Steinitz Variation",
+     "duration": "25:31",
+     "parts": [
+      {
+       "title": "Steinitz Variation",
+       "duration": "25:31"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "The Burn Variation",
+     "duration": "22:18",
+     "parts": [
+      {
+       "title": "The Burn Variation",
+       "duration": "22:18"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "The Winawer Variation",
+     "duration": "27:48",
+     "parts": [
+      {
+       "title": "The Winawer Variation",
+       "duration": "27:48"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "The Paulsen Variation",
+     "duration": "23:21",
+     "parts": [
+      {
+       "title": "The Paulsen Variation",
+       "duration": "23:21"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "The Tarrasch Variation - Closed Variation",
+     "duration": "23:13",
+     "parts": [
+      {
+       "title": "The Tarrasch Variation - Closed Variation",
+       "duration": "23:13"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "The Tarrasch Variation - Open Variation",
+     "duration": "14:24",
+     "parts": [
+      {
+       "title": "The Tarrasch Variation - Open Variation",
+       "duration": "14:24"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "The Rubinstein Variation",
+     "duration": "16:27",
+     "parts": [
+      {
+       "title": "The Rubinstein Variation",
+       "duration": "16:27"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "Common Traps in the French Defense",
+     "duration": "16:17",
+     "parts": [
+      {
+       "title": "Common Traps in the French Defense",
+       "duration": "16:17"
+      }
+     ]
+    }
+   ]
+  },
+  "296": {
+   "timestamp": "20230926185305",
+   "title": "Popular Gambits",
+   "level": "Improver",
+   "lessons_total": "11",
+   "hours": "1.6",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "IM Andrey Ostrovskiy",
+   "about": "A gambit is a chess opening in which a player sacrifices material with the hope of achieving a resulting advantageous position. In this course, we will cover popular gambits from different openings, where white and black are offering the sacrifice. Knowing those gambits will help you to be prepared for the different gambits and finally to find the right moves. This course is intended for all players, from beginners to advanced players with a FIDE rating of 1000-2000+ ELO. A complete set of PGNs of everything covered in this course can be downloaded and will help you to analyze it at your own pace and convenience.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "The Urusov Gambit",
+     "duration": "12:04",
+     "parts": [
+      {
+       "title": "The Urusov Gambit",
+       "duration": "12:04"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "The Wing Gambit",
+     "duration": "9:36",
+     "parts": [
+      {
+       "title": "The Wing Gambit",
+       "duration": "9:36"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "The Elephant Gambit",
+     "duration": "13:45",
+     "parts": [
+      {
+       "title": "The Elephant Gambit",
+       "duration": "13:45"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "The Halloween Gambit",
+     "duration": "11:55",
+     "parts": [
+      {
+       "title": "The Halloween Gambit",
+       "duration": "11:55"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "The Englund Gambit",
+     "duration": "9:49",
+     "parts": [
+      {
+       "title": "The Englund Gambit",
+       "duration": "9:49"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "The Locock Gambit",
+     "duration": "13:49",
+     "parts": [
+      {
+       "title": "The Locock Gambit",
+       "duration": "13:49"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "The Icelandic Gambit",
+     "duration": "10:27",
+     "parts": [
+      {
+       "title": "The Icelandic Gambit",
+       "duration": "10:27"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "The Latvian Gambit",
+     "duration": "15:39",
+     "parts": [
+      {
+       "title": "The Latvian Gambit",
+       "duration": "15:39"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "The Budapest Gambit",
+     "duration": "16:31",
+     "parts": [
+      {
+       "title": "The Budapest Gambit",
+       "duration": "16:31"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "The Colorado Gambit",
+     "duration": "22:32",
+     "parts": [
+      {
+       "title": "The Colorado Gambit",
+       "duration": "22:32"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "The Grob Attack",
+     "duration": "28:11",
+     "parts": [
+      {
+       "title": "The Grob Attack",
+       "duration": "28:11"
+      }
+     ]
+    }
+   ]
+  },
+  "304": {
+   "timestamp": "20230926190651",
+   "title": "Basics of the Queen's Gambit",
+   "level": "Beginner",
+   "lessons_total": "6",
+   "hours": "2.3",
+   "exercises": "0",
+   "pgn": "Level",
+   "instructor": "IM Andrey Ostrovskiy",
+   "about": "The Queen's Gambit is one of the oldest and most popular openings in chess and is played by many of the top chess players in the world. White is fighting in a very ambitious way for central squares, in particular for the e4-square. Therefore, he is trying to get rid of black’s d5-pawn in order to have better control over the e4-square. In this course, we will have a look on different lines of the Queen's Gambit Accepted and the Queen's Gambit Declined. By learning and playing the Queen’s Gambit Accepted and Queen’s Gambit Declined you will actually not only learn the opening but also one of the most important strategic patterns in the middlegame. Therefore, if you learn how to play these positions, you will be perfectly prepared for playing these isolated and hanging pawn patterns that may arise from any other opening. That’s why it is so beneficial to learn the Queen’s Gambit.",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Introduction to the Queen's Gambit",
+     "duration": "16:30",
+     "parts": [
+      {
+       "title": "Introduction to the Queen's Gambit",
+       "duration": "16:30"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Queens's Gambit Accepted - Mainlined without 3.Nf3",
+     "duration": "36:14",
+     "parts": [
+      {
+       "title": "Queens's Gambit Accepted - Mainlined without 3.Nf3",
+       "duration": "36:14"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Queens's Gambit Accepted - Mainlined with 3.Nf3",
+     "duration": "28:58",
+     "parts": [
+      {
+       "title": "Queens's Gambit Accepted - Mainlined with 3.Nf3",
+       "duration": "28:58"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Queens's Gambit Declined - Mainlines with 5.Bf4",
+     "duration": "30:48",
+     "parts": [
+      {
+       "title": "Queens's Gambit Declined - Mainlines with 5.Bf4",
+       "duration": "30:48"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Queens's Gambit Declined - Modern & Exchange Variation",
+     "duration": "22:13",
+     "parts": [
+      {
+       "title": "Queens's Gambit Declined - Modern & Exchange Variation",
+       "duration": "22:13"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "The Elephant Trap",
+     "duration": "5:27",
+     "parts": [
+      {
+       "title": "The Elephant Trap",
+       "duration": "5:27"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

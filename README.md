@@ -3,14 +3,18 @@
 Reconstructing the ChessFactor chess learning paths from the lessons that are still freely
 available on YouTube ([@Chessfactor](https://www.youtube.com/@Chessfactor)).
 
-ChessFactor organised its video lessons into four learning paths, each split into numbered units:
+ChessFactor organised its video lessons into five learning paths, each split into numbered units.
+The official sizes below come from the archived chessfactor.com/explore/ page (unchanged 2019-2024):
 
-| Level        | Rating |
-|--------------|--------|
-| Beginner     | 1000+  |
-| Improver     | 1200+  |
-| Intermediate | 1400+  |
-| Advanced     | 1600+  |
+| Path         | Rating     | Official units | Official video | On YouTube (our reconstruction) |
+|--------------|------------|----------------|----------------|---------------------------------|
+| Elementary   | up to 1000 | 2              | 4.75 h         | 4.7 h — complete                |
+| Beginner     | 1000+      | 10             | 18.5 h         | 18.2 h — complete               |
+| Improver     | 1200+      | 15             | 28.4 h         | 13.1 h (46%)                    |
+| Intermediate | 1400+      | 15             | 34 h           | 15.4 h (45%)                    |
+| Advanced     | 1600+      | 15             | 27.5 h         | 13.9 h (51%)                    |
+
+The paths also had 200-830 interactive exercises each; those were not archived and are lost.
 
 The paths themselves are no longer online, but the videos and many playlists still are.
 This project rebuilds the paths from the channel's playlists and video titles.
@@ -18,6 +22,8 @@ This project rebuilds the paths from the channel's playlists and video titles.
 ## How it works
 
 1. **Fetch** — `scripts/fetch.py` downloads the channel's playlists and video list (via `yt-dlp`, no API key) into `raw/`.
+   `scripts/wayback.py` downloads the archived chessfactor.com pages into `raw/wayback/`, and
+   `scripts/parse_wayback.py` extracts the official path figures and course outlines into `raw/wayback/parsed.json`.
 2. **Curate** — `curation/paths.toml` defines every unit of every level. Each unit is either
    - `confirmed`: taken as-is from an official `<Level> - N.Unit: …` playlist, or
    - `inferred`: reconstructed from the level playlist plus title and series analysis, or
@@ -49,9 +55,14 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
 
 - The level playlists are in release order, not curriculum order, and they are incomplete
   (e.g. some "Part 2" videos are missing). The numbered unit playlists are treated as authoritative.
+- The Elementary path is the "Chess Essentials | Getting Started" playlist (its length matches the
+  official figure); its split into 2 units is our guess.
+- The Beginner path is complete: its 10 official unit playlists add up to the official length. Other
+  lessons tagged Beginner (e.g. the fundamental rook endgames) are shown as *Extra*.
 - Only 19 unit playlists exist (all of Beginner 1–10; Improver 5, 7, 8, 12, 13; Intermediate 7, 8;
   Advanced 6, 9). All other units are inferred: they get a `guessed_number` that fills the gaps
-  between official numbers in a best-guess order (Improver Unit 11 has no candidate and is left out).
+  between official numbers in a best-guess order. Improver, Intermediate and Advanced had 15 units each,
+  so several unit numbers have no candidate on YouTube.
 
 ## Disclaimer
 

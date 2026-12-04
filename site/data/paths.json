@@ -2,10 +2,66 @@
  "source": "https://www.youtube.com/@Chessfactor",
  "levels": [
   {
+   "key": "elementary",
+   "name": "Elementary",
+   "rating": "up to 1000",
+   "source_playlist": "PL9RQPxG_e-LktyUmac6OLRe_2P2PqDkW9",
+   "official": {
+    "units": 2,
+    "hours": 4.75,
+    "exercises": 200
+   },
+   "path_hours": 4.72,
+   "units": [
+    {
+     "number": null,
+     "guessed_number": 1,
+     "title": "The Rules of Chess",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": "The Elementary path = the 'Chess Essentials | Getting Started' playlist (4.72 h on YouTube vs 4.75 h officially). The split into 2 units is our guess: rules first, then first playing skills.",
+     "videos": [
+      "yu-r7zQBl7Q",
+      "OL42PYJS4Cg",
+      "e66MbBFukyo",
+      "vQ2Z9n43Ue8",
+      "npN_KIBwWmg",
+      "22eBUGQppQE",
+      "8jlnuOSiSIg",
+      "ODmxr77yCFs"
+     ]
+    },
+    {
+     "number": null,
+     "guessed_number": 2,
+     "title": "First Steps in Playing",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "NNFEZfYJOZc",
+      "Rukux2I5dHY",
+      "i68qa3R1jWI",
+      "osBUmCSgWIs",
+      "1-R2d1DmUew",
+      "BERdCPvMqQI",
+      "Q6IcR-OfYNs",
+      "742bH3GKHy4"
+     ]
+    }
+   ]
+  },
+  {
    "key": "beginner",
    "name": "Beginner",
    "rating": "1000+",
    "source_playlist": "PL9RQPxG_e-LkKfDgKp5AVNcW5cppg-7ZW",
+   "official": {
+    "units": 10,
+    "hours": 18.5,
+    "exercises": 600
+   },
+   "path_hours": 18.23,
    "units": [
     {
      "number": 1,
@@ -170,11 +226,11 @@
     },
     {
      "number": null,
-     "guessed_number": 11,
+     "guessed_number": null,
      "title": "Fundamental Rook Endgames",
-     "status": "inferred",
+     "status": "unplaced",
      "source_playlist": null,
-     "note": "First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', all tagged Beginner Level; 8 of them are in the Beginner level playlist.",
+     "note": "Tagged Beginner Level and mostly in the Beginner level playlist, but not part of the original path: its 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them. First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov'.",
      "videos": [
       "FXxgPK5AceU",
       "7-LUSW1HX-w",
@@ -206,6 +262,12 @@
    "name": "Improver",
    "rating": "1200+",
    "source_playlist": "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D",
+   "official": {
+    "units": 15,
+    "hours": 28.4,
+    "exercises": 830
+   },
+   "path_hours": 13.13,
    "units": [
     {
      "number": null,
@@ -392,6 +454,12 @@
    "name": "Intermediate",
    "rating": "1400+",
    "source_playlist": "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN",
+   "official": {
+    "units": 15,
+    "hours": 34,
+    "exercises": 670
+   },
+   "path_hours": 15.44,
    "units": [
     {
      "number": null,
@@ -561,6 +629,12 @@
    "name": "Advanced",
    "rating": "1600+",
    "source_playlist": "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3",
+   "official": {
+    "units": 15,
+    "hours": 27.5,
+    "exercises": 590
+   },
+   "path_hours": 13.91,
    "units": [
     {
      "number": null,
@@ -788,29 +862,6 @@
     "ZWOaonwNGlM",
     "alLPVK4wCiA",
     "ruu4d_nG1TE"
-   ]
-  },
-  {
-   "id": "PL9RQPxG_e-LktyUmac6OLRe_2P2PqDkW9",
-   "title": "Chess Essentials | Getting Started",
-   "category": "Strategy & Thinking",
-   "videos": [
-    "yu-r7zQBl7Q",
-    "OL42PYJS4Cg",
-    "e66MbBFukyo",
-    "vQ2Z9n43Ue8",
-    "npN_KIBwWmg",
-    "22eBUGQppQE",
-    "8jlnuOSiSIg",
-    "ODmxr77yCFs",
-    "NNFEZfYJOZc",
-    "Rukux2I5dHY",
-    "i68qa3R1jWI",
-    "osBUmCSgWIs",
-    "1-R2d1DmUew",
-    "BERdCPvMqQI",
-    "Q6IcR-OfYNs",
-    "742bH3GKHy4"
    ]
   },
   {
