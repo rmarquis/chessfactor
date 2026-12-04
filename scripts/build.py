@@ -60,10 +60,16 @@ def main():
                     problems.append(f"{lvl['name']} / {u['title']}: unknown video id {vid}")
                 used[vid] += 1
             units_out.append({
-                "number": u.get("number"), "title": u["title"], "status": u["status"],
+                "number": u.get("number"), "guessed_number": u.get("guessed_number"),
+                "title": u["title"], "status": u["status"],
                 "source_playlist": u.get("playlist"), "note": u.get("note"),
                 "videos": [vid for vid in ids if vid in videos],
             })
+        nums = [u.get("number") or u.get("guessed_number") for u in lvl["unit"] if u["status"] != "unplaced"]
+        if None in nums:
+            problems.append(f"{lvl['name']}: a unit has no number or guessed_number")
+        elif nums != sorted(set(nums)):
+            problems.append(f"{lvl['name']}: unit numbers are duplicated or out of order: {nums}")
         levels_out.append({"key": lvl["key"], "name": lvl["name"], "rating": lvl["rating"],
                            "source_playlist": lvl["playlist"], "units": units_out})
 
@@ -116,7 +122,8 @@ def main():
     for lo in levels_out:
         L += [f"## {lo['name']} ({lo['rating']})", ""]
         for u in lo["units"]:
-            num = f"Unit {u['number']}" if u["number"] else "Unit ?"
+            n = u["number"] or u["guessed_number"]
+            num = "Extra" if u["status"] == "unplaced" else f"Unit {n}" + ("" if u["number"] else " (guessed number)")
             L.append(f"### {num}: {u['title']} — *{u['status']}*")
             if u["note"]:
                 L.append(f"> {u['note']}")

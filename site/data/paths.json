@@ -9,6 +9,7 @@
    "units": [
     {
      "number": 1,
+     "guessed_number": null,
      "title": "Board Vision and Visualization",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LnpifIOcQKEgoVCuwBTmlIU",
@@ -26,6 +27,7 @@
     },
     {
      "number": 2,
+     "guessed_number": null,
      "title": "Basic Tactics - Part I",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-Lmllo_8Za-d6RpjBFJmrdCV",
@@ -44,6 +46,7 @@
     },
     {
      "number": 3,
+     "guessed_number": null,
      "title": "Opening Principles",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LlcpwD2uKdmypPhayspKGJf",
@@ -58,6 +61,7 @@
     },
     {
      "number": 4,
+     "guessed_number": null,
      "title": "Basic Planning",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-Ll8xvI8LkyedJ3ozT5eYqxF",
@@ -76,6 +80,7 @@
     },
     {
      "number": 5,
+     "guessed_number": null,
      "title": "Piece Improvement",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LlqmhPXmeD0L0bNtpmoT706",
@@ -92,6 +97,7 @@
     },
     {
      "number": 6,
+     "guessed_number": null,
      "title": "Basic Strategy",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LkPg_Y3jd5D5Nv5_NC4ziTn",
@@ -106,6 +112,7 @@
     },
     {
      "number": 7,
+     "guessed_number": null,
      "title": "Basic Attack and Defense",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LmZg8Z88FcKUrU_4OK5-B0o",
@@ -118,6 +125,7 @@
     },
     {
      "number": 8,
+     "guessed_number": null,
      "title": "Basic Tactics - Part II",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LlxJBUh3iCGazt485gXzefK",
@@ -134,6 +142,7 @@
     },
     {
      "number": 9,
+     "guessed_number": null,
      "title": "Pawn Endgame Principles",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LnTJZ1g3gkUVCQsM9-cAh4w",
@@ -146,6 +155,7 @@
     },
     {
      "number": 10,
+     "guessed_number": null,
      "title": "Introduction to Sacrifices",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA",
@@ -160,6 +170,7 @@
     },
     {
      "number": null,
+     "guessed_number": 11,
      "title": "Fundamental Rook Endgames",
      "status": "inferred",
      "source_playlist": null,
@@ -178,6 +189,7 @@
     },
     {
      "number": null,
+     "guessed_number": null,
      "title": "Extra lessons",
      "status": "unplaced",
      "source_playlist": null,
@@ -197,6 +209,7 @@
    "units": [
     {
      "number": null,
+     "guessed_number": 1,
      "title": "Attack & Defense: Tactical Patterns",
      "status": "inferred",
      "source_playlist": null,
@@ -207,7 +220,47 @@
      ]
     },
     {
+     "number": null,
+     "guessed_number": 2,
+     "title": "Imbalances and Material",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "O8arEwebHSs",
+      "QosucU86QHM",
+      "SqSzZe5D-H0",
+      "0-ouahZH8X4"
+     ]
+    },
+    {
+     "number": null,
+     "guessed_number": 3,
+     "title": "Attacking the King",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "8BjDrovds3g",
+      "zc9IDdRvMlY"
+     ]
+    },
+    {
+     "number": null,
+     "guessed_number": 4,
+     "title": "King & Pawn Endgame Technique",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson.",
+     "videos": [
+      "xBdlgd0utis",
+      "uqEBlcEvwRs",
+      "UWVKBx3Sl1w"
+     ]
+    },
+    {
      "number": 5,
+     "guessed_number": null,
      "title": "Tactical Patterns",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LmUT9DTUTh_oHPaQx_YfyBZ",
@@ -227,7 +280,21 @@
      ]
     },
     {
+     "number": null,
+     "guessed_number": 6,
+     "title": "Diagonals and Batteries",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
+      "ASsVjtTFdHA",
+      "XUoIT4WAw1E",
+      "p8xlK_Enz54"
+     ]
+    },
+    {
      "number": 7,
+     "guessed_number": null,
      "title": "Rooks on Open Files",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LlZyd3ACjLtt48mMFZOz9hS",
@@ -241,6 +308,7 @@
     },
     {
      "number": 8,
+     "guessed_number": null,
      "title": "Logical Play - Move by Move",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LmXBPqMoD5CqEvFQxu2jJtq",
@@ -252,39 +320,25 @@
     },
     {
      "number": null,
-     "title": "Diagonals and Batteries",
-     "status": "inferred",
-     "source_playlist": null,
-     "note": null,
-     "videos": [
-      "ASsVjtTFdHA",
-      "XUoIT4WAw1E",
-      "p8xlK_Enz54"
-     ]
-    },
-    {
-     "number": null,
-     "title": "Imbalances and Material",
-     "status": "inferred",
-     "source_playlist": null,
-     "note": null,
-     "videos": [
-      "O8arEwebHSs",
-      "QosucU86QHM",
-      "SqSzZe5D-H0",
-      "0-ouahZH8X4"
-     ]
-    },
-    {
-     "number": null,
-     "title": "Pawn Structures",
+     "guessed_number": 9,
+     "title": "Hanging Pawns",
      "status": "inferred",
      "source_playlist": null,
      "note": "DqtVyF8fGW0 is tagged Improver Level but missing from the level playlist.",
      "videos": [
       "N3z5hSdoYCw",
       "DqtVyF8fGW0",
-      "5tiZWfT91eE",
+      "5tiZWfT91eE"
+     ]
+    },
+    {
+     "number": null,
+     "guessed_number": 10,
+     "title": "Isolated Pawns, Pawn Chains and Bad Bishops",
+     "status": "inferred",
+     "source_playlist": null,
+     "note": null,
+     "videos": [
       "imajFZUX9hY",
       "ULKs5mrtHUk",
       "lVcvValRBg4"
@@ -292,6 +346,7 @@
     },
     {
      "number": 12,
+     "guessed_number": null,
      "title": "Controlling the Center",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LlYBc9JmpQhM628GyJ7_dZE",
@@ -306,6 +361,7 @@
     },
     {
      "number": 13,
+     "guessed_number": null,
      "title": "Evaluation of the Position",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LkRNT2o2zZVIGVZO8sgxu01",
@@ -320,29 +376,7 @@
     },
     {
      "number": null,
-     "title": "Attacking the King",
-     "status": "inferred",
-     "source_playlist": null,
-     "note": null,
-     "videos": [
-      "8BjDrovds3g",
-      "zc9IDdRvMlY"
-     ]
-    },
-    {
-     "number": null,
-     "title": "King & Pawn Endgame Technique",
-     "status": "inferred",
-     "source_playlist": null,
-     "note": "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson.",
-     "videos": [
-      "xBdlgd0utis",
-      "uqEBlcEvwRs",
-      "UWVKBx3Sl1w"
-     ]
-    },
-    {
-     "number": null,
+     "guessed_number": null,
      "title": "Extra lessons",
      "status": "unplaced",
      "source_playlist": null,
@@ -361,6 +395,7 @@
    "units": [
     {
      "number": null,
+     "guessed_number": 1,
      "title": "Passed Pawns: Queen vs Pawn and Fortresses",
      "status": "inferred",
      "source_playlist": null,
@@ -374,6 +409,7 @@
     },
     {
      "number": null,
+     "guessed_number": 2,
      "title": "Defense & Counterattack",
      "status": "inferred",
      "source_playlist": null,
@@ -391,6 +427,7 @@
     },
     {
      "number": null,
+     "guessed_number": 3,
      "title": "Learning from Master Games",
      "status": "inferred",
      "source_playlist": null,
@@ -406,6 +443,7 @@
     },
     {
      "number": null,
+     "guessed_number": 4,
      "title": "Pawn Structures: Wedges and Doubled Pawns",
      "status": "inferred",
      "source_playlist": null,
@@ -418,6 +456,7 @@
     },
     {
      "number": null,
+     "guessed_number": 5,
      "title": "The Bishop Pair",
      "status": "inferred",
      "source_playlist": null,
@@ -431,6 +470,7 @@
     },
     {
      "number": null,
+     "guessed_number": 6,
      "title": "Bishop Endgames",
      "status": "inferred",
      "source_playlist": null,
@@ -445,6 +485,7 @@
     },
     {
      "number": 7,
+     "guessed_number": null,
      "title": "Attacking Strategies",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LlSbIl3oLJaUGFOOk8MvPuZ",
@@ -462,6 +503,7 @@
     },
     {
      "number": 8,
+     "guessed_number": null,
      "title": "Strategic Exchanges",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LkcVnVrPI7FvtzraPWrgrzj",
@@ -475,6 +517,7 @@
     },
     {
      "number": null,
+     "guessed_number": 9,
      "title": "Maneuvering and Development",
      "status": "inferred",
      "source_playlist": null,
@@ -488,6 +531,7 @@
     },
     {
      "number": null,
+     "guessed_number": 10,
      "title": "Open Files",
      "status": "inferred",
      "source_playlist": null,
@@ -500,6 +544,7 @@
     },
     {
      "number": null,
+     "guessed_number": 11,
      "title": "Space Advantage",
      "status": "inferred",
      "source_playlist": null,
@@ -519,6 +564,7 @@
    "units": [
     {
      "number": null,
+     "guessed_number": 1,
      "title": "Isolated and Hanging Pawns",
      "status": "inferred",
      "source_playlist": null,
@@ -534,6 +580,7 @@
     },
     {
      "number": null,
+     "guessed_number": 2,
      "title": "Bishop vs Knight",
      "status": "inferred",
      "source_playlist": null,
@@ -548,6 +595,7 @@
     },
     {
      "number": null,
+     "guessed_number": 3,
      "title": "Pawn Chains and Pawn Storms",
      "status": "inferred",
      "source_playlist": null,
@@ -562,6 +610,7 @@
     },
     {
      "number": null,
+     "guessed_number": 4,
      "title": "Pawn Levers",
      "status": "inferred",
      "source_playlist": null,
@@ -574,6 +623,7 @@
     },
     {
      "number": null,
+     "guessed_number": 5,
      "title": "Sacrifices and Material Imbalances",
      "status": "inferred",
      "source_playlist": null,
@@ -588,6 +638,7 @@
     },
     {
      "number": 6,
+     "guessed_number": null,
      "title": "Carlsbad Structure",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54",
@@ -603,6 +654,7 @@
     },
     {
      "number": null,
+     "guessed_number": 7,
      "title": "Endgame Strategy",
      "status": "inferred",
      "source_playlist": null,
@@ -617,6 +669,7 @@
     },
     {
      "number": null,
+     "guessed_number": 8,
      "title": "Practical Rook Endgames",
      "status": "inferred",
      "source_playlist": null,
@@ -632,6 +685,7 @@
     },
     {
      "number": 9,
+     "guessed_number": null,
      "title": "Chess Structures - The KID",
      "status": "confirmed",
      "source_playlist": "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR",
@@ -647,6 +701,7 @@
     },
     {
      "number": null,
+     "guessed_number": null,
      "title": "Extra lessons",
      "status": "unplaced",
      "source_playlist": null,

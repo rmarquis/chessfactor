@@ -65,7 +65,7 @@ function renderLevel(level) {
   const done = countWatched(all);
   let n = 0;
   const units = level.units.map((u, i) => {
-    const num = u.status === "unplaced" ? "Extra" : u.number ? `Unit ${u.number}` : "Unit ?";
+    const num = u.status === "unplaced" ? "Extra" : `Unit ${u.number ?? u.guessed_number ?? "?"}`;
     if (u.status !== "unplaced") n++;
     const badge = `<span class="badge ${u.status}">${BADGE[u.status]}</span>`;
     return unitBlock(`${level.key}:${i}`, { num, title: u.title }, badge, u.note, u.videos, nextId);

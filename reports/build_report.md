@@ -3,7 +3,7 @@
 | Level | Units (confirmed / inferred / extra) | Videos in path | Level playlist covered | Added beyond level playlist |
 |---|---|---|---|---|
 | Beginner | 10 / 1 / 1 | 72 | 55/55 | 17 |
-| Improver | 5 / 6 / 1 | 48 | 46/46 | 2 |
+| Improver | 5 / 7 / 1 | 48 | 46/46 | 2 |
 | Intermediate | 2 / 9 / 0 | 51 | 37/37 | 14 |
 | Advanced | 2 / 7 / 1 | 48 | 34/34 | 14 |
 
@@ -103,7 +103,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [Stay calm when sacrificing your Rook | Rook Sacrifices | Beginner Level | IM Alex Astaneh](https://youtu.be/J67FakCQ878)
 5. [Once in a Lifetime you have to sacrifice your Queen | Queen Sacrifice in Chess | IM Alex Astaneh](https://youtu.be/Upy5pGBZC2k)
 
-### Unit ?: Fundamental Rook Endgames — *inferred*
+### Unit 11 (guessed number): Fundamental Rook Endgames — *inferred*
 > First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', all tagged Beginner Level; 8 of them are in the Beginner level playlist.
 
 1. [Learn the Philidor Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/FXxgPK5AceU)
@@ -116,7 +116,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 8. [How to play the Rook Endgame with Doubled Pawns | Beginner Level | GM Alex Ipatov](https://youtu.be/jJpyixzzL2w)
 9. [Forcing your Opponent to a draw with the Vancura Position | Rook Endgames | GM Alex Ipatov](https://youtu.be/LotvVXXTNxk)
 
-### Unit ?: Extra lessons — *unplaced*
+### Extra: Extra lessons — *unplaced*
 > In the Beginner level playlist but in no unit playlist.
 
 1. [The most important Mating Patterns in Chess | For Beginner Players | IM Kostya Kavutskiy](https://youtu.be/uhQhasudq9M)
@@ -124,10 +124,29 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 
 ## Improver (1200+)
 
-### Unit ?: Attack & Defense: Tactical Patterns — *inferred*
+### Unit 1 (guessed number): Attack & Defense: Tactical Patterns — *inferred*
 
 1. [Must-Know Tactical Patterns in Chess | Improver Level | IM Andrey Ostrovskiy | 2D](https://youtu.be/wkh7EctA7os)
 2. [How to Attack Pinned Pieces | Attack & Defense | Improver Level | IM Andrey Ostrovskiy | 2D](https://youtu.be/mgPd0OiiCTk)
+
+### Unit 2 (guessed number): Imbalances and Material — *inferred*
+
+1. [How to identify and exploit Static Imbalances in Chess | Improver Level | IM Kostya Kavutskiy](https://youtu.be/O8arEwebHSs)
+2. [Be careful! One Move can change everything - Dynamic Imbalances | Improver | IM Kostya Kavutskiy](https://youtu.be/QosucU86QHM)
+3. [Attention!! Why you should not always stick to the Point System of the Pieces | IM Kostya Kavutskiy](https://youtu.be/SqSzZe5D-H0)
+4. [Win more Games! How to convert a Material Advantage | Improver Level | IM Kostya Kavutskiy](https://youtu.be/0-ouahZH8X4)
+
+### Unit 3 (guessed number): Attacking the King — *inferred*
+
+1. [Basic attacking Concepts against the castled King | Attacking Chess](https://youtu.be/8BjDrovds3g)
+2. [Basic attacking Concepts against the uncastled King | King in the Center | Attacking Chess](https://youtu.be/zc9IDdRvMlY)
+
+### Unit 4 (guessed number): King & Pawn Endgame Technique — *inferred*
+> Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson.
+
+1. [Key Squares in King and Pawn Endgames | Part 2 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/xBdlgd0utis)
+2. [Key Squares in King and Pawn Endgames | Part 3 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/uqEBlcEvwRs)
+3. [When to convert into a King & Pawn Endgame | Endgame Techniques](https://youtu.be/UWVKBx3Sl1w)
 
 ### Unit 5: Tactical Patterns — *confirmed*
 
@@ -143,6 +162,12 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 10. [Tactical Patterns with Rooks on the 7th and 8th Ranks | Chess Tactics](https://youtu.be/Dya-5vqurR4)
 11. [Tactical Combinations | Advanced Tactical Patterns | Chess Tactics](https://youtu.be/boRy4bvM-F0)
 
+### Unit 6 (guessed number): Diagonals and Batteries — *inferred*
+
+1. [Attacks on the Long Diagonal | Chess Strategy for Middlegame | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/ASsVjtTFdHA)
+2. [How to exploit Diagonals in the Middlegame | Chess Strategy | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/XUoIT4WAw1E)
+3. [The Powerful Queen and Bishop Battery | Chess Middlegame | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/p8xlK_Enz54)
+
 ### Unit 7: Rooks on Open Files — *confirmed*
 
 1. [How to take control over an Open File | Chess Strategy | Improver Level | IM Kostya Kavutskiy](https://youtu.be/5QtdrkAt4hI)
@@ -155,28 +180,18 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 1. [The Golden Opening and Endgame Rules | Chess Principles | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/9ptbztQBxRA)
 2. [The Golden Rules for the Middlegame | Chess Principles | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/78LcnqlzGHk)
 
-### Unit ?: Diagonals and Batteries — *inferred*
-
-1. [Attacks on the Long Diagonal | Chess Strategy for Middlegame | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/ASsVjtTFdHA)
-2. [How to exploit Diagonals in the Middlegame | Chess Strategy | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/XUoIT4WAw1E)
-3. [The Powerful Queen and Bishop Battery | Chess Middlegame | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/p8xlK_Enz54)
-
-### Unit ?: Imbalances and Material — *inferred*
-
-1. [How to identify and exploit Static Imbalances in Chess | Improver Level | IM Kostya Kavutskiy](https://youtu.be/O8arEwebHSs)
-2. [Be careful! One Move can change everything - Dynamic Imbalances | Improver | IM Kostya Kavutskiy](https://youtu.be/QosucU86QHM)
-3. [Attention!! Why you should not always stick to the Point System of the Pieces | IM Kostya Kavutskiy](https://youtu.be/SqSzZe5D-H0)
-4. [Win more Games! How to convert a Material Advantage | Improver Level | IM Kostya Kavutskiy](https://youtu.be/0-ouahZH8X4)
-
-### Unit ?: Pawn Structures — *inferred*
+### Unit 9 (guessed number): Hanging Pawns — *inferred*
 > DqtVyF8fGW0 is tagged Improver Level but missing from the level playlist.
 
 1. [Introduction to Hanging Pawns | Pawn Structures | Improver Level | IM Alex Astaneh](https://youtu.be/N3z5hSdoYCw)
 2. [How to play against Hanging Pawns | Pawn Structures | Improver Level | IM Alex Astaneh](https://youtu.be/DqtVyF8fGW0)
 3. [Winning with Hanging Pawns | Pawn Structures | Improver Level | IM Alex Astaneh](https://youtu.be/5tiZWfT91eE)
-4. [A winning Strategy against a weak Isolated Pawn | Chess Middlegame](https://youtu.be/imajFZUX9hY)
-5. [Best Ways to attack Pawn Chains | Key Strategies & Ideas | Chess Strategy](https://youtu.be/ULKs5mrtHUk)
-6. [Typical Situations that make the Bishop bad | Chess Middlegame Strategy](https://youtu.be/lVcvValRBg4)
+
+### Unit 10 (guessed number): Isolated Pawns, Pawn Chains and Bad Bishops — *inferred*
+
+1. [A winning Strategy against a weak Isolated Pawn | Chess Middlegame](https://youtu.be/imajFZUX9hY)
+2. [Best Ways to attack Pawn Chains | Key Strategies & Ideas | Chess Strategy](https://youtu.be/ULKs5mrtHUk)
+3. [Typical Situations that make the Bishop bad | Chess Middlegame Strategy](https://youtu.be/lVcvValRBg4)
 
 ### Unit 12: Controlling the Center — *confirmed*
 
@@ -194,25 +209,13 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [How to find the right Plan? | Evaluation Training Lesson | Improver Level | IM Alex Astaneh](https://youtu.be/Pn3XpW06qIw)
 5. [Evaluation to Find the Best Chess Moves in any Position | Chess Strategy](https://youtu.be/UAaBFgwoOzk)
 
-### Unit ?: Attacking the King — *inferred*
-
-1. [Basic attacking Concepts against the castled King | Attacking Chess](https://youtu.be/8BjDrovds3g)
-2. [Basic attacking Concepts against the uncastled King | King in the Center | Attacking Chess](https://youtu.be/zc9IDdRvMlY)
-
-### Unit ?: King & Pawn Endgame Technique — *inferred*
-> Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson.
-
-1. [Key Squares in King and Pawn Endgames | Part 2 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/xBdlgd0utis)
-2. [Key Squares in King and Pawn Endgames | Part 3 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/uqEBlcEvwRs)
-3. [When to convert into a King & Pawn Endgame | Endgame Techniques](https://youtu.be/UWVKBx3Sl1w)
-
-### Unit ?: Extra lessons — *unplaced*
+### Extra: Extra lessons — *unplaced*
 
 1. [How to defend in a very active Way | Active Defense for Beginner](https://youtu.be/MNhVWYLXmVw)
 
 ## Intermediate (1400+)
 
-### Unit ?: Passed Pawns: Queen vs Pawn and Fortresses — *inferred*
+### Unit 1 (guessed number): Passed Pawns: Queen vs Pawn and Fortresses — *inferred*
 > rNeNDNYf96I and xMyWyR9tGkY are tagged Intermediate Level but missing from the level playlist.
 
 1. [How to stop the Passed Pawn | Queen vs Pawn Endgame | Intermediate Level | IM Andrey Ostrovskiy | 2D](https://youtu.be/fKomhFOMVRA)
@@ -220,7 +223,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 3. [Winning Techniques to Stop the Outside Passed Pawns | Intermediate Level | IM Andrey Ostrovskiy | 2D](https://youtu.be/xMyWyR9tGkY)
 4. [How to build a Fortress in Chess | Must-Know defensive Method for the Endgame](https://youtu.be/k8yZE4p0arw)
 
-### Unit ?: Defense & Counterattack — *inferred*
+### Unit 2 (guessed number): Defense & Counterattack — *inferred*
 > Series completed from the channel: Methods of Defense Part 2, Counterattack Part 1, Active Counterplay Part 2 etc. were not in the level playlist.
 
 1. [Most common Methods of Defense | Defense & Counterattack | Intermediate Level | IM Andrey Ostrovskiy](https://youtu.be/EshtOF41oX0)
@@ -232,7 +235,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 7. [Counterattack - Attacking is the best Form of Defense | Part 1 | Defense & Counterattack](https://youtu.be/UmdyTX5yzQc)
 8. [Active Counterplay | Part 2 | Defense & Counterattack](https://youtu.be/qIcPZlIeRDo)
 
-### Unit ?: Learning from Master Games — *inferred*
+### Unit 3 (guessed number): Learning from Master Games — *inferred*
 
 1. [Think like a Grandmaster | Uhlmann vs Portisch | Intermediate Level | IM Alex Astaneh](https://youtu.be/06oe9mIWBaE)
 2. [Exploiting Weaknesses | Chess Middlegame | Capablanca - Yates | Intermediate Level | IM Alex Astaneh](https://youtu.be/07B27D_iL2U)
@@ -241,20 +244,20 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 5. [Masterpiece on how to use Weak Squares | Capablanca - Mieses | Intermediate Level | IM Alex Astaneh](https://youtu.be/DZK0ptceLqw)
 6. [Masterpiece on how to play with a good vs bad Minor Piece | Karpov vs Polgar | IM Alex Astaneh](https://youtu.be/x7Dk7qSPSQ8)
 
-### Unit ?: Pawn Structures: Wedges and Doubled Pawns — *inferred*
+### Unit 4 (guessed number): Pawn Structures: Wedges and Doubled Pawns — *inferred*
 
 1. [The Pawn Wedge - A Strategic Advantage | Pawn Structures | Intermediate Level | IM Kostya Kavutskiy](https://youtu.be/dcQUiEFHFsY)
 2. [What to do with Doubled Pawns in the Center? | Chess Strategy | Intermediate Level | GM Ivan Sokolov](https://youtu.be/NBJOF2rAW-A)
 3. [How Magnus Carlsen used Doubled Pawns for his Advantage | Intermediate Level | GM Ivan Sokolov](https://youtu.be/7pkRdOdFL18)
 
-### Unit ?: The Bishop Pair — *inferred*
+### Unit 5 (guessed number): The Bishop Pair — *inferred*
 
 1. [The Advantage of the Bishop Pair - How to exploit this effectively | Intermediate | IM Alex Astaneh](https://youtu.be/PaSbzqI5Yko)
 2. [Power of the Bishop Pair - Restricting the Opponents Mobility | Intermediate Level | IM Alex Astaneh](https://youtu.be/EofHh4cNFRE)
 3. [How the Bishop Pair can decide the Game | Chess Middlegame Strategy](https://youtu.be/L9USYS0sles)
 4. [The ineffective Bishop Pair | Positional Play | GM Sam Shankland](https://youtu.be/9TKtJNUMztI)
 
-### Unit ?: Bishop Endgames — *inferred*
+### Unit 6 (guessed number): Bishop Endgames — *inferred*
 
 1. [Opposite Colored Bishops Endgames | Endgame Strategy | Intermediate Level | IM Andrey Ostrovskiy](https://youtu.be/YDd3w4Tkkgs)
 2. [How to handle connected Passed Pawns in Bishop Endgames? | Intermediate Level | IM Andrey Ostrovskiy](https://youtu.be/Qp1UIGS9Waw)
@@ -280,27 +283,27 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 3. [The most important Exchange Guidelines - Part 1 | Intermediate Level | GM Markus Ragger](https://youtu.be/CNDhCqId5ik)
 4. [The most important Exchange Guidelines - Part 2 | Intermediate Level | GM Markus Ragger](https://youtu.be/6cu8svOU0Jw)
 
-### Unit ?: Maneuvering and Development — *inferred*
+### Unit 9 (guessed number): Maneuvering and Development — *inferred*
 
 1. [Finding the best Squares for your Pieces with Maneuvering | Chess Middlegame | GM Sam Shankland](https://youtu.be/e8vRsqXR4H4)
 2. [How to use Lead in Development for your Advantage | Chess Strategy | GM Sam Shankland](https://youtu.be/UEk4UTmcgrg)
 3. [How to use Lead in Development for your Advantage | Part 2 | Chess Strategy | GM Sam Shankland](https://youtu.be/zY6lTSyHhgA)
 4. [Crushing the Opponent with Lead in Development | Chess Strategy | GM Sam Shankland](https://youtu.be/b1Gcg0Ua_Mk)
 
-### Unit ?: Open Files — *inferred*
+### Unit 10 (guessed number): Open Files — *inferred*
 
 1. [Understanding the importance of Open- & Semi-Open Files | Chess Masterclass | IM Alex Astaneh](https://youtu.be/dRhK33nr5ok)
 2. [When is the right Moment to create an Open File | Chess Masterclass | IM Alex Astaneh](https://youtu.be/SNlgM5k4srQ)
 3. [How to take Control over an Open File | Chess Masterclass | Mamedyarov vs Svidler](https://youtu.be/wRUtoUUtX-8)
 
-### Unit ?: Space Advantage — *inferred*
+### Unit 11 (guessed number): Space Advantage — *inferred*
 
 1. [How to play with Space Advantage | Part 1 | GM Alex Lenderman](https://youtu.be/eX0VWt3yVAY)
 2. [How to play with Space Advantage | Part 2 | GM Alex Lenderman](https://youtu.be/M4EsxpF7jlw)
 
 ## Advanced (1600+)
 
-### Unit ?: Isolated and Hanging Pawns — *inferred*
+### Unit 1 (guessed number): Isolated and Hanging Pawns — *inferred*
 
 1. [How to play Isolated Pawn Positions | Pawn Structures | Advanced Level | GM Alex Lenderman](https://youtu.be/oBsW9tOxwpE)
 2. [How to play with Isolated Pawns | Pawn Structures | Advanced Level | GM Alex Lenderman](https://youtu.be/QPnjrAYn3-8)
@@ -309,7 +312,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 5. [How to play against Hanging Pawns | Part 1 | Pawn Structures | Advanced Level | GM Alex Lenderman](https://youtu.be/rO_orT6HlcM)
 6. [How to play against Hanging Pawns | Part 2 | Pawn Structures | Advanced Level | GM Alex Lenderman](https://youtu.be/kapIGFyyN6U)
 
-### Unit ?: Bishop vs Knight — *inferred*
+### Unit 2 (guessed number): Bishop vs Knight — *inferred*
 
 1. [The Advantages of a Bishop against a Knight | Positional Play | Advanced Level | GM Sam Shankland](https://youtu.be/eYU9W94_MAw)
 2. [The Bishop is better than the Knight | Positional Play | Advanced Level | GM Sam Shankland](https://youtu.be/ufB2Y2t2J8g)
@@ -317,7 +320,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [How to play with equal Minor Pieces | Positional Play | GM Sam Shankland](https://youtu.be/FbaW0F1UITI)
 5. [How to find out which is the superior Minor Piece | Positional Play | GM Sam Shankland](https://youtu.be/7ychSSEowbo)
 
-### Unit ?: Pawn Chains and Pawn Storms — *inferred*
+### Unit 3 (guessed number): Pawn Chains and Pawn Storms — *inferred*
 
 1. [Understanding Pawn Chains in the French Defense | Middlegame | Advanced Level | GM Alex Lenderman](https://youtu.be/6_togi2fgfU)
 2. [Meaning of the Pawn Chain in the French Defense | Middlegame | Advanced Level | GM Alex Lenderman](https://youtu.be/JGtvMx3RJS4)
@@ -325,13 +328,13 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [Pawn Storms in the Kings Indian Defense | Pawn Structures | Advanced Level | GM Alex Lenderman](https://youtu.be/BzTXK3dEILc)
 5. [Pawn Storms in the Sicilian Defense | Pawn Structures | Advanced Level | GM Alex Lenderman](https://youtu.be/uQgJdOoCvVc)
 
-### Unit ?: Pawn Levers — *inferred*
+### Unit 4 (guessed number): Pawn Levers — *inferred*
 
 1. [Understanding Pawn Levers - Strategic Planning | Chess Middlegame |Advanced Level |GM Alex Lenderman](https://youtu.be/oEO6LhFx0p8)
 2. [Disadvantages of Pawn Levers - Strategic Planning | Chess Middlegame | GM Alex Lenderman](https://youtu.be/pTaYHp59vtA)
 3. [Prophylaxis against Pawn Levers - Strategic Planning | Chess Middlegame | GM Alex Lenderman](https://youtu.be/fLpTz1fIAlg)
 
-### Unit ?: Sacrifices and Material Imbalances — *inferred*
+### Unit 5 (guessed number): Sacrifices and Material Imbalances — *inferred*
 
 1. [When to sacrifice a Pawn? | Positional Sacrifice | Advanced Level | GM Arkadij Naiditsch](https://youtu.be/1znot5jv1Lw)
 2. [Starting a decisive Attack with a Pawn Sacrifice in the Opening | GM Arkadij Naiditsch](https://youtu.be/mWqBmxcOBOM)
@@ -348,7 +351,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 5. [Winning Ideas and Strategies for Black in the Carlsbad Structure - Part 2 | GM Alex Lenderman](https://youtu.be/1hIfpEXXMyw)
 6. [Different Types of Carlsbad Structures | Pawn Structure | GM Alex Lenderman](https://youtu.be/0VO0ax3BO6I)
 
-### Unit ?: Endgame Strategy — *inferred*
+### Unit 7 (guessed number): Endgame Strategy — *inferred*
 
 1. [The Role of the active King in the Endgame | Endgame Strategy | Advanced Level | GM Sipke Ernst](https://youtu.be/3WNAV8ettuQ)
 2. [How the active King decides the Endgame | Endgame Strategy](https://youtu.be/gFbY7vztHkc)
@@ -356,7 +359,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [The Principle of Two Weaknesses in the Endgame | Endgame Strategy | Advanced Level | GM Sipke Ernst](https://youtu.be/qM27JxB1tlY)
 5. [The Importance and Power of Space Advantage in the Endgame | Endgame Strategy | GM Sipke Ernst](https://youtu.be/QvFEuakb8xc)
 
-### Unit ?: Practical Rook Endgames — *inferred*
+### Unit 8 (guessed number): Practical Rook Endgames — *inferred*
 > Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'.
 
 1. [Remember the Cheron Position in Rook and Pawn Endgames | Practical Rook Endgames | GM Alex Ipatov](https://youtu.be/ROHaSIps0ws)
@@ -375,7 +378,7 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 5. [How to play the Kings Indian Defense | KID Structure 3 - White | Advanced Level | GM Mauricio Flores](https://youtu.be/jNGmSgoAQZc)
 6. [How to play the Kings Indian Defense | KID Structure 3 - Black | Advanced Level | GM Mauricio Flores](https://youtu.be/IlzJvoyms9E)
 
-### Unit ?: Extra lessons — *unplaced*
+### Extra: Extra lessons — *unplaced*
 
 1. [How powerful Outposts can decide the Game | Advanced Chess Strategy | GM Alex Lenderman](https://youtu.be/cvyZwkECjX8)
 

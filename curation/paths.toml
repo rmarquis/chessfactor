@@ -4,9 +4,12 @@
 #   status = "confirmed"  -> taken verbatim (content + order) from an official "<Level> - N.Unit: ..." playlist
 #   status = "inferred"   -> reconstructed by us from the level playlist + title/series analysis
 #
-# Display order = order in this file. Confirmed units sit at their known number; inferred units
-# fill the gaps in a best-guess pedagogical order (the level playlists are in release order,
-# round-robin across units, so they do not reveal the original unit order).
+#   status = "unplaced"   -> level lessons that fit no unit (shown last, unnumbered)
+#
+# `number` is an official unit number. `guessed_number` is our guess for an inferred unit: inferred
+# units fill the gaps between official numbers in a best-guess pedagogical order (the level playlists
+# are in release order, round-robin across units, so they do not reveal the original unit order).
+# Display order = order in this file, which should follow the numbers.
 #
 # Video IDs are YouTube IDs. Titles in comments are for humans only; the build reads titles from raw/.
 
@@ -77,6 +80,7 @@ playlist = "PL9RQPxG_e-LkKfDgKp5AVNcW5cppg-7ZW"
   playlist = "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA"
 
   [[level.unit]]
+  guessed_number = 11
   title = "Fundamental Rook Endgames"
   status = "inferred"
   note = "First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', all tagged Beginner Level; 8 of them are in the Beginner level playlist."
@@ -108,6 +112,7 @@ rating = "1200+"
 playlist = "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D"
 
   [[level.unit]]
+  guessed_number = 1
   title = "Attack & Defense: Tactical Patterns"
   status = "inferred"
   videos = [
@@ -116,10 +121,51 @@ playlist = "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D"
   ]
 
   [[level.unit]]
+  guessed_number = 2
+  title = "Imbalances and Material"
+  status = "inferred"
+  videos = [
+    "O8arEwebHSs", # Static Imbalances
+    "QosucU86QHM", # Dynamic Imbalances
+    "SqSzZe5D-H0", # Don't always stick to the Point System
+    "0-ouahZH8X4", # How to convert a Material Advantage
+  ]
+
+  [[level.unit]]
+  guessed_number = 3
+  title = "Attacking the King"
+  status = "inferred"
+  videos = [
+    "8BjDrovds3g", # Basic attacking Concepts against the castled King
+    "zc9IDdRvMlY", # Basic attacking Concepts against the uncastled King
+  ]
+
+  [[level.unit]]
+  guessed_number = 4
+  title = "King & Pawn Endgame Technique"
+  status = "inferred"
+  note = "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson."
+  videos = [
+    "xBdlgd0utis", # Key Squares Part 2
+    "uqEBlcEvwRs", # Key Squares Part 3
+    "UWVKBx3Sl1w", # When to convert into a King & Pawn Endgame
+  ]
+
+  [[level.unit]]
   number = 5
   title = "Tactical Patterns"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LmUT9DTUTh_oHPaQx_YfyBZ"
+
+  [[level.unit]]
+  guessed_number = 6
+  title = "Diagonals and Batteries"
+  status = "inferred"
+  videos = [
+    "ASsVjtTFdHA", # Attacks on the Long Diagonal
+    "XUoIT4WAw1E", # How to exploit Diagonals in the Middlegame
+    "p8xlK_Enz54", # The Powerful Queen and Bishop Battery
+  ]
 
   [[level.unit]]
   number = 7
@@ -134,32 +180,21 @@ playlist = "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D"
   playlist = "PL9RQPxG_e-LmXBPqMoD5CqEvFQxu2jJtq"
 
   [[level.unit]]
-  title = "Diagonals and Batteries"
-  status = "inferred"
-  videos = [
-    "ASsVjtTFdHA", # Attacks on the Long Diagonal
-    "XUoIT4WAw1E", # How to exploit Diagonals in the Middlegame
-    "p8xlK_Enz54", # The Powerful Queen and Bishop Battery
-  ]
-
-  [[level.unit]]
-  title = "Imbalances and Material"
-  status = "inferred"
-  videos = [
-    "O8arEwebHSs", # Static Imbalances
-    "QosucU86QHM", # Dynamic Imbalances
-    "SqSzZe5D-H0", # Don't always stick to the Point System
-    "0-ouahZH8X4", # How to convert a Material Advantage
-  ]
-
-  [[level.unit]]
-  title = "Pawn Structures"
+  guessed_number = 9
+  title = "Hanging Pawns"
   status = "inferred"
   note = "DqtVyF8fGW0 is tagged Improver Level but missing from the level playlist."
   videos = [
     "N3z5hSdoYCw", # Introduction to Hanging Pawns
     "DqtVyF8fGW0", # How to play against Hanging Pawns (Improver Level)
     "5tiZWfT91eE", # Winning with Hanging Pawns
+  ]
+
+  [[level.unit]]
+  guessed_number = 10
+  title = "Isolated Pawns, Pawn Chains and Bad Bishops"
+  status = "inferred"
+  videos = [
     "imajFZUX9hY", # A winning Strategy against a weak Isolated Pawn
     "ULKs5mrtHUk", # Best Ways to attack Pawn Chains
     "lVcvValRBg4", # Typical Situations that make the Bishop bad
@@ -178,24 +213,6 @@ playlist = "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D"
   playlist = "PL9RQPxG_e-LkRNT2o2zZVIGVZO8sgxu01"
 
   [[level.unit]]
-  title = "Attacking the King"
-  status = "inferred"
-  videos = [
-    "8BjDrovds3g", # Basic attacking Concepts against the castled King
-    "zc9IDdRvMlY", # Basic attacking Concepts against the uncastled King
-  ]
-
-  [[level.unit]]
-  title = "King & Pawn Endgame Technique"
-  status = "inferred"
-  note = "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson."
-  videos = [
-    "xBdlgd0utis", # Key Squares Part 2
-    "uqEBlcEvwRs", # Key Squares Part 3
-    "UWVKBx3Sl1w", # When to convert into a King & Pawn Endgame
-  ]
-
-  [[level.unit]]
   title = "Extra lessons"
   status = "unplaced"
   videos = [
@@ -209,6 +226,7 @@ rating = "1400+"
 playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
 
   [[level.unit]]
+  guessed_number = 1
   title = "Passed Pawns: Queen vs Pawn and Fortresses"
   status = "inferred"
   note = "rNeNDNYf96I and xMyWyR9tGkY are tagged Intermediate Level but missing from the level playlist."
@@ -220,6 +238,7 @@ playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
   ]
 
   [[level.unit]]
+  guessed_number = 2
   title = "Defense & Counterattack"
   status = "inferred"
   note = "Series completed from the channel: Methods of Defense Part 2, Counterattack Part 1, Active Counterplay Part 2 etc. were not in the level playlist."
@@ -235,6 +254,7 @@ playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
   ]
 
   [[level.unit]]
+  guessed_number = 3
   title = "Learning from Master Games"
   status = "inferred"
   videos = [
@@ -247,6 +267,7 @@ playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
   ]
 
   [[level.unit]]
+  guessed_number = 4
   title = "Pawn Structures: Wedges and Doubled Pawns"
   status = "inferred"
   videos = [
@@ -256,6 +277,7 @@ playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
   ]
 
   [[level.unit]]
+  guessed_number = 5
   title = "The Bishop Pair"
   status = "inferred"
   videos = [
@@ -266,6 +288,7 @@ playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
   ]
 
   [[level.unit]]
+  guessed_number = 6
   title = "Bishop Endgames"
   status = "inferred"
   videos = [
@@ -289,6 +312,7 @@ playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
   playlist = "PL9RQPxG_e-LkcVnVrPI7FvtzraPWrgrzj"
 
   [[level.unit]]
+  guessed_number = 9
   title = "Maneuvering and Development"
   status = "inferred"
   videos = [
@@ -299,6 +323,7 @@ playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
   ]
 
   [[level.unit]]
+  guessed_number = 10
   title = "Open Files"
   status = "inferred"
   videos = [
@@ -308,6 +333,7 @@ playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
   ]
 
   [[level.unit]]
+  guessed_number = 11
   title = "Space Advantage"
   status = "inferred"
   videos = [
@@ -322,6 +348,7 @@ rating = "1600+"
 playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
 
   [[level.unit]]
+  guessed_number = 1
   title = "Isolated and Hanging Pawns"
   status = "inferred"
   videos = [
@@ -334,6 +361,7 @@ playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
   ]
 
   [[level.unit]]
+  guessed_number = 2
   title = "Bishop vs Knight"
   status = "inferred"
   videos = [
@@ -345,6 +373,7 @@ playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
   ]
 
   [[level.unit]]
+  guessed_number = 3
   title = "Pawn Chains and Pawn Storms"
   status = "inferred"
   videos = [
@@ -356,6 +385,7 @@ playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
   ]
 
   [[level.unit]]
+  guessed_number = 4
   title = "Pawn Levers"
   status = "inferred"
   videos = [
@@ -365,6 +395,7 @@ playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
   ]
 
   [[level.unit]]
+  guessed_number = 5
   title = "Sacrifices and Material Imbalances"
   status = "inferred"
   videos = [
@@ -382,6 +413,7 @@ playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
   playlist = "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54"
 
   [[level.unit]]
+  guessed_number = 7
   title = "Endgame Strategy"
   status = "inferred"
   videos = [
@@ -393,6 +425,7 @@ playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
   ]
 
   [[level.unit]]
+  guessed_number = 8
   title = "Practical Rook Endgames"
   status = "inferred"
   note = "Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'."

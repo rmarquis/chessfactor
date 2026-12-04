@@ -50,7 +50,8 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
 - The level playlists are in release order, not curriculum order, and they are incomplete
   (e.g. some "Part 2" videos are missing). The numbered unit playlists are treated as authoritative.
 - Only 19 unit playlists exist (all of Beginner 1–10; Improver 5, 7, 8, 12, 13; Intermediate 7, 8;
-  Advanced 6, 9). All other units are inferred, and their order is a best guess.
+  Advanced 6, 9). All other units are inferred: they get a `guessed_number` that fills the gaps
+  between official numbers in a best-guess order (Improver Unit 11 has no candidate and is left out).
 
 ## Disclaimer
 
