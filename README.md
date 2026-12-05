@@ -49,8 +49,12 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
 - One tab per level, with units as collapsible cards, badged *Official unit*, *Reconstructed* or *Extra*
 - Embedded player with "Mark watched & next"; watched lessons are saved in the browser (`localStorage`)
 - Per-unit and per-level progress, plus a *Continue* button that opens the next unwatched lesson
-- **Map**: every unit on a grid of themes (Tactics, Pawn Structures, Endgames…) × levels, with progress, to
-  follow how a theme develops across levels; click a unit to open it. Themes are set per unit in
+- **Map**, as a metro map: each theme (Tactics, Pawn Structures, Endgames…) is a coloured line and each unit a
+  station, laid out left to right in study order across the levels. A station's ring has one segment per lesson,
+  filled as you watch; the next unit pulses. Hover a station to follow its line and its level's route; click it
+  to open a side panel with its lessons, a Continue button, and the stations before/after it on its line and in
+  study order (←/→). Line names isolate a line; drag to pan, Ctrl+wheel or the buttons to zoom; "Where am I?"
+  jumps to the next unit. A Grid toggle keeps the earlier themes × levels table. Themes are set per unit in
   `curation/paths.toml`, and the build report compares them with ChessFactor's official topic mix.
 - Topic tracks: openings as a tree by first move (1.e4 / 1.d4 / 1.c4 / gambits & traps, with 3D/2D versions
   side by side), plus strategy, tactics, endgames, visualization…; and search across all lessons
