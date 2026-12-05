@@ -16,7 +16,9 @@
 #
 # Video IDs are YouTube IDs. Titles in comments are for humans only; the build reads titles from raw/.
 
-# Themes for the map view: one row per theme, in this order. Each unit has one primary `theme`.
+# Themes for the map view: one row per theme, in this order. Each unit has one primary `theme`, and
+# optionally `also` = secondary themes it clearly covers too (e.g. Basic Planning: half its lessons are
+# endgames). On the city map a unit with `also` is an interchange: those lines run through it as well.
 # `official` maps a theme to the category of ChessFactor's published path composition, used by the
 # build report to compare our tagging with the official mix.
 [[theme]]
@@ -87,6 +89,7 @@ official = { units = 2, hours = 4.75, exercises = 200, composition = { strategy 
   guessed_number = 2
   title = "First Steps in Playing"
   theme = "tactics"
+  also = ["foundations"]
   status = "inferred"
   videos = [
     "NNFEZfYJOZc", # How to Trade and Exchange Pieces
@@ -110,6 +113,7 @@ official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy
   number = 1
   title = "Board Vision and Visualization"
   theme = "tactics"
+  also = ["foundations"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-LnpifIOcQKEgoVCuwBTmlIU"
 
@@ -131,6 +135,7 @@ official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy
   number = 4
   title = "Basic Planning"
   theme = "strategy"
+  also = ["endgames"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-Ll8xvI8LkyedJ3ozT5eYqxF"
 
@@ -138,6 +143,7 @@ official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy
   number = 5
   title = "Piece Improvement"
   theme = "openings"
+  also = ["piece-play"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-LlqmhPXmeD0L0bNtpmoT706"
 
@@ -145,6 +151,7 @@ official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy
   number = 6
   title = "Basic Strategy"
   theme = "piece-play"
+  also = ["strategy"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-LkPg_Y3jd5D5Nv5_NC4ziTn"
 
@@ -152,6 +159,7 @@ official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy
   number = 7
   title = "Basic Attack and Defense"
   theme = "attack-defense"
+  also = ["tactics"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-LmZg8Z88FcKUrU_4OK5-B0o"
 
@@ -159,6 +167,7 @@ official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy
   number = 8
   title = "Basic Tactics - Part II"
   theme = "tactics"
+  also = ["attack-defense"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-LlxJBUh3iCGazt485gXzefK"
 
@@ -213,6 +222,7 @@ official = { units = 15, hours = 28.4, exercises = 830, composition = { strategy
   guessed_number = 1
   title = "Attack & Defense: Tactical Patterns"
   theme = "tactics"
+  also = ["attack-defense"]
   status = "inferred"
   videos = [
     "wkh7EctA7os", # Must-Know Tactical Patterns (Ostrovskiy)
@@ -264,6 +274,7 @@ official = { units = 15, hours = 28.4, exercises = 830, composition = { strategy
   guessed_number = 6
   title = "Diagonals and Batteries"
   theme = "piece-play"
+  also = ["attack-defense"]
   status = "inferred"
   videos = [
     "ASsVjtTFdHA", # Attacks on the Long Diagonal
@@ -282,6 +293,7 @@ official = { units = 15, hours = 28.4, exercises = 830, composition = { strategy
   number = 8
   title = "Logical Play - Move by Move"
   theme = "strategy"
+  also = ["openings"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-LmXBPqMoD5CqEvFQxu2jJtq"
 
@@ -301,6 +313,7 @@ official = { units = 15, hours = 28.4, exercises = 830, composition = { strategy
   guessed_number = 10
   title = "Isolated Pawns, Pawn Chains and Bad Bishops"
   theme = "pawn-structures"
+  also = ["piece-play"]
   status = "inferred"
   videos = [
     "imajFZUX9hY", # A winning Strategy against a weak Isolated Pawn
@@ -341,6 +354,7 @@ official = { units = 15, hours = 34, exercises = 670, composition = { strategy =
   guessed_number = 1
   title = "Passed Pawns: Queen vs Pawn and Fortresses"
   theme = "endgames"
+  also = ["pawn-structures"]
   status = "inferred"
   note = "rNeNDNYf96I and xMyWyR9tGkY are tagged Intermediate Level but missing from the level playlist."
   videos = [
@@ -371,6 +385,7 @@ official = { units = 15, hours = 34, exercises = 670, composition = { strategy =
   guessed_number = 3
   title = "Learning from Master Games"
   theme = "strategy"
+  also = ["pawn-structures"]
   status = "inferred"
   videos = [
     "06oe9mIWBaE", # Think like a Grandmaster | Uhlmann vs Portisch
@@ -408,6 +423,7 @@ official = { units = 15, hours = 34, exercises = 670, composition = { strategy =
   guessed_number = 6
   title = "Bishop Endgames"
   theme = "endgames"
+  also = ["piece-play"]
   status = "inferred"
   videos = [
     "YDd3w4Tkkgs", # Opposite Colored Bishops Endgames
@@ -435,6 +451,7 @@ official = { units = 15, hours = 34, exercises = 670, composition = { strategy =
   guessed_number = 9
   title = "Maneuvering and Development"
   theme = "openings"
+  also = ["piece-play"]
   status = "inferred"
   videos = [
     "e8vRsqXR4H4", # Finding the best Squares with Maneuvering (Shankland)
@@ -502,6 +519,7 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   guessed_number = 3
   title = "Pawn Chains and Pawn Storms"
   theme = "pawn-structures"
+  also = ["attack-defense"]
   status = "inferred"
   videos = [
     "6_togi2fgfU", # Understanding Pawn Chains in the French
@@ -515,6 +533,7 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   guessed_number = 4
   title = "Pawn Levers"
   theme = "pawn-structures"
+  also = ["strategy"]
   status = "inferred"
   videos = [
     "oEO6LhFx0p8", # Understanding Pawn Levers
@@ -526,6 +545,7 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   guessed_number = 5
   title = "Sacrifices and Material Imbalances"
   theme = "tactics"
+  also = ["strategy"]
   status = "inferred"
   videos = [
     "1znot5jv1Lw", # When to sacrifice a Pawn? (Naiditsch)
@@ -539,6 +559,7 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   number = 6
   title = "Carlsbad Structure"
   theme = "pawn-structures"
+  also = ["openings"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54"
 
@@ -546,6 +567,7 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   guessed_number = 7
   title = "Endgame Strategy"
   theme = "endgames"
+  also = ["strategy"]
   status = "inferred"
   videos = [
     "3WNAV8ettuQ", # The Role of the active King (Ernst)
@@ -574,6 +596,7 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   number = 9
   title = "Chess Structures - The KID"
   theme = "pawn-structures"
+  also = ["openings"]
   status = "confirmed"
   playlist = "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR"
 

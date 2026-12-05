@@ -61,7 +61,7 @@ def main():
                 used[vid] += 1
             units_out.append({
                 "number": u.get("number"), "guessed_number": u.get("guessed_number"),
-                "title": u["title"], "status": u["status"], "theme": u.get("theme"),
+                "title": u["title"], "status": u["status"], "theme": u.get("theme"), "also": u.get("also", []),
                 "source_playlist": u.get("playlist"), "note": u.get("note"),
                 "videos": [vid for vid in ids if vid in videos],
             })
@@ -69,6 +69,9 @@ def main():
         for u in lvl["unit"]:
             if u["status"] != "unplaced" and u.get("theme") not in theme_keys:
                 problems.append(f"{lvl['name']} / {u['title']}: missing or unknown theme {u.get('theme')!r}")
+            for a in u.get("also", []):
+                if a not in theme_keys or a == u.get("theme"):
+                    problems.append(f"{lvl['name']} / {u['title']}: bad secondary theme {a!r}")
         nums = [u.get("number") or u.get("guessed_number") for u in lvl["unit"] if u["status"] != "unplaced"]
         if None in nums:
             problems.append(f"{lvl['name']}: a unit has no number or guessed_number")
@@ -129,6 +132,16 @@ def main():
         if n > 1:
             problems.append(f"opening tree: playlist placed {n} times: {pid}")
 
+    # City map layout (scripts/metro_layout.py): one position per themed unit
+    metro = None
+    layout_file = ROOT / "curation" / "metro_layout.json"
+    if layout_file.exists():
+        metro = json.loads(layout_file.read_text(encoding="utf-8"))
+        metro.pop("_comment", None)
+        want = {f"{lo['key']}:{i}" for lo in levels_out for i, u in enumerate(lo["units"]) if u["theme"]}
+        if set(metro["stations"]) != want:
+            problems.append("metro layout is stale (units changed): run scripts/metro_layout.py")
+
     referenced = {v for lo in levels_out for u in lo["units"] for v in u["videos"]} | {v for t in topics for v in t["videos"]}
     out = {
         "source": "https://www.youtube.com/@Chessfactor",
@@ -136,6 +149,7 @@ def main():
         "levels": levels_out,
         "topics": topics,
         "opening_tree": opening_tree,
+        "metro": metro,
         "videos": {vid: videos[vid] for vid in sorted(referenced)},
         "unlisted_in_playlists": sorted(set(videos) - referenced),
     }

@@ -157,31 +157,37 @@ function renderSearch(q) {
 }
 
 /* ---------- map ---------- */
-// Two views of the same graph: a metro map (themes are lines, units are stations, the x axis is the
-// study order) and the original grid of themes x levels.
+// Three views of the same graph: a city metro map (themes are lines, units are stations, levels are
+// districts, units with secondary themes are interchanges), a line map (the x axis is the study order)
+// and the original grid of themes x levels.
 const mapState = {
-  mode: "metro", zoom: 1, route: false, selected: null, focus: null, // focus = theme locked from the legend
-  scroll: null, panelScroll: 0, centered: false,
+  mode: null, zooms: {}, route: false, selected: null, focus: null, // focus = theme locked from the legend
+  scroll: null, panelScroll: 0, centered: {},
 };
+const zoomOf = () => mapState.zooms[mapState.mode] ?? 1;
 let pendingUnit = null;
 
+const MAP_MODES = {
+  city: ["City", "Each theme is a line, each unit a station, each level a district. Interchanges are units that cover two themes."],
+  metro: ["Line", "Each theme is a line, each unit a station. Read left to right: that is the study order."],
+  grid: ["Grid", "Every unit by theme and level: follow a row to see how a theme develops."],
+};
 function renderMap() {
-  const toggle = `<div class="segctl" role="group" aria-label="Map style">
-      <button class="${mapState.mode === "metro" ? "on" : ""}" data-map-mode="metro">Metro</button>
-      <button class="${mapState.mode === "grid" ? "on" : ""}" data-map-mode="grid">Grid</button></div>`;
+  mapState.mode ??= DATA.metro ? "city" : "metro";
+  const modes = Object.keys(MAP_MODES).filter((m) => m !== "city" || DATA.metro);
+  const toggle = `<div class="segctl" role="group" aria-label="Map style">${modes.map((m) =>
+    `<button class="${mapState.mode === m ? "on" : ""}" data-map-mode="${m}">${MAP_MODES[m][0]}</button>`).join("")}</div>`;
   return `<div class="level-head"><h2>Map</h2>
-      <span class="stats">${mapState.mode === "metro"
-        ? "Each theme is a line, each unit a station. Read left to right: that is the study order."
-        : "Every unit by theme and level: follow a row to see how a theme develops."}</span>
+      <span class="stats">${MAP_MODES[mapState.mode][1]}</span>
       <span class="spacer"></span>${toggle}</div>` +
-    (mapState.mode === "metro" ? renderMetro() : renderGrid());
+    (mapState.mode === "city" ? renderCity() : mapState.mode === "metro" ? renderMetro() : renderGrid());
 }
 
 /* --- metro layout --- */
 // Zoom scales the spacing only: stations and text keep their size (and labels hide when too tight).
 const M = { COL: 100, ROW: 84, GAP: 36, PAD: 28, HEAD: 50, R: 15, LABEL_W: 138, Y0: 26 };
 
-function metroLayout(z = mapState.zoom) {
+function metroLayout(z = zoomOf()) {
   const themeIdx = new Map((DATA.themes || []).map((t, i) => [t.key, i]));
   const stations = [];
   let col = 0;
@@ -201,10 +207,12 @@ function metroLayout(z = mapState.zoom) {
     s.done = countWatched(s.u.videos);
     s.total = s.u.videos.length;
     s.extra = s.u.status === "unplaced";
+    s.lines = [s.theme];
   });
   stations.forEach((s, i) => (s.idx = i));
   const W = bands[bands.length - 1].x1 + M.PAD * z, H = DATA.themes.length * M.ROW * z + 8;
-  return { stations, bands, W, H, byKey: new Map(stations.map((s) => [s.key, s])) };
+  return { stations, bands, W, H, byKey: new Map(stations.map((s) => [s.key, s])),
+    line: (t) => stations.filter((s) => s.lines.includes(t)) };
 }
 
 // The station to study next: in the level you are working on (the last one started and not finished,
@@ -243,7 +251,7 @@ const unitNum = (u) => (u.status === "unplaced" ? "+" : u.number != null ? `${u.
 
 function renderMetro() {
   const L = metroLayout();
-  const z = mapState.zoom;
+  const z = zoomOf();
   const next = nextStation(L);
   const themes = DATA.themes;
   const color = (key) => `var(--t${themes.findIndex((t) => t.key === key) + 1})`;
@@ -300,6 +308,17 @@ function renderMetro() {
       <span class="swatch"></span><span>${esc(t.name)}<small>${countWatched(ids)}/${ids.length}</small></span></button>`;
   }).join("");
 
+  return metroFrame(L, next, z < 0.78, `<div class="metro-canvas" style="width:max-content">
+          <div class="metro-corner"></div>
+          <svg class="metro-head" width="${L.W}" height="${M.HEAD}" viewBox="0 0 ${L.W} ${M.HEAD}">${head}</svg>
+          <div class="metro-rows">${rows}</div>
+          <svg class="metro-svg" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}" role="img" aria-label="Metro map of the units">
+            ${bands}<g class="routes">${route}</g>${lines}${stations}</svg>
+        </div>`);
+}
+
+// toolbar, legend, scroll area and side panel, shared by the city and line maps
+function metroFrame(L, next, far, canvas, extraLegend = "", overlay = "") {
   const sel = mapState.selected && L.byKey.get(mapState.selected);
   return `<div class="metro-bar">
       <button class="ghost" data-metro="next" ${next ? "" : "disabled"}>Where am I?</button>
@@ -307,31 +326,214 @@ function renderMetro() {
       <span class="spacer"></span>
       <span class="zoom" role="group" aria-label="Zoom">
         <button class="ghost" data-metro="out" aria-label="Zoom out">−</button>
-        <button class="ghost" data-metro="fit" title="Fit the height">Fit</button>
+        <button class="ghost" data-metro="fit" title="Fit to the window">Fit</button>
         <button class="ghost" data-metro="in" aria-label="Zoom in">+</button></span>
     </div>
     <div class="metro-legend"><span><svg width="18" height="18"><circle cx="9" cy="9" r="6" class="lg-ring"/></svg>a ring segment per lesson, filled when watched</span>
       <span><b>4</b> official unit · <b>~4</b> reconstructed · <b>+</b> extra lessons</span>
       <span><svg width="18" height="18"><circle cx="9" cy="9" r="7" class="lg-next"/></svg>next up</span>
+      ${extraLegend}
       <span>Click a line name to follow it · drag to pan · Ctrl+wheel to zoom</span></div>
-    <div class="metro${sel ? " has-panel" : ""}${z < 0.78 ? " far" : ""}${mapState.route ? " show-route" : ""}">
-      <div class="metro-scroll" tabindex="-1">
-        <div class="metro-canvas" style="width:max-content">
-          <div class="metro-corner"></div>
-          <svg class="metro-head" width="${L.W}" height="${M.HEAD}" viewBox="0 0 ${L.W} ${M.HEAD}">${head}</svg>
-          <div class="metro-rows">${rows}</div>
-          <svg class="metro-svg" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}" role="img" aria-label="Metro map of the units">
-            ${bands}<g class="routes">${route}</g>${lines}${stations}</svg>
-        </div>
-      </div>
+    ${overlay}<div class="metro metro-${mapState.mode}${sel ? " has-panel" : ""}${far ? " far" : ""}${mapState.route ? " show-route" : ""}">
+      <div class="metro-scroll" tabindex="-1">${canvas}</div>
       ${sel ? metroPanel(sel, L) : ""}
     </div>`;
 }
 
+/* --- city map --- */
+// Positions come from curation/metro_layout.json (scripts/metro_layout.py), in grid units on an
+// octilinear grid. Zoom scales the grid; stations and text keep their size.
+const CITY = { CELL: 104, PAD: 84, R: 15, GAP: 7 };
+
+// one-bend octilinear route between two grid points (same rule as the layout script)
+function cityRoute(a, b, opt) {
+  const dx = b[0] - a[0], dy = b[1] - a[1];
+  if (!dx || !dy || Math.abs(dx) === Math.abs(dy)) return [a, b];
+  const m = Math.min(Math.abs(dx), Math.abs(dy)), sx = Math.sign(dx), sy = Math.sign(dy);
+  return [a, opt === 0 ? [a[0] + sx * m, a[1] + sy * m] : [b[0] - sx * m, b[1] - sy * m], b];
+}
+// shift a polyline sideways by d px (parallel tracks), joining offset segments at their intersection
+function offsetLine(pts, d) {
+  if (!d) return pts;
+  const n = pts.slice(1).map((q, i) => {
+    const p = pts[i], len = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1;
+    return [-(q[1] - p[1]) / len, (q[0] - p[0]) / len];
+  });
+  const out = [[pts[0][0] + n[0][0] * d, pts[0][1] + n[0][1] * d]];
+  for (let i = 1; i < pts.length - 1; i++) {
+    const [a, b] = [n[i - 1], n[i]], k = d / (1 + a[0] * b[0] + a[1] * b[1]);   // miter join
+    out.push([pts[i][0] + (a[0] + b[0]) * k, pts[i][1] + (a[1] + b[1]) * k]);
+  }
+  const l = n[n.length - 1], e = pts[pts.length - 1];
+  out.push([e[0] + l[0] * d, e[1] + l[1] * d]);
+  return out;
+}
+// polyline as a path with rounded bends
+function roundedPath(pts, r = 16) {
+  let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+  for (let i = 1; i < pts.length - 1; i++) {
+    const [p, q, n] = [pts[i - 1], pts[i], pts[i + 1]];
+    const l1 = Math.hypot(q[0] - p[0], q[1] - p[1]), l2 = Math.hypot(n[0] - q[0], n[1] - q[1]);
+    const rr = Math.min(r, l1 / 2, l2 / 2);
+    const a = [q[0] - (q[0] - p[0]) / l1 * rr, q[1] - (q[1] - p[1]) / l1 * rr];
+    const b = [q[0] + (n[0] - q[0]) / l2 * rr, q[1] + (n[1] - q[1]) / l2 * rr];
+    d += ` L${a[0].toFixed(1)} ${a[1].toFixed(1)} Q${q[0].toFixed(1)} ${q[1].toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`;
+  }
+  const e = pts[pts.length - 1];
+  return d + ` L${e[0].toFixed(1)} ${e[1].toFixed(1)}`;
+}
+
+function cityLayout(z = zoomOf()) {
+  const base = metroLayout(1);                   // stations in study order, with progress
+  const C = CITY.CELL * z, P = CITY.PAD;
+  const px = ([x, y]) => [P + x * C, P + y * C];
+  const stations = base.stations.filter((s) => DATA.metro.stations[s.key]);
+  stations.forEach((s, i) => {
+    s.idx = i;
+    s.grid = DATA.metro.stations[s.key];
+    [s.x, s.y] = px(s.grid);
+    s.lines = [s.theme, ...(s.u.also || [])];
+  });
+  const byKey = new Map(stations.map((s) => [s.key, s]));
+  const line = (t) => stations.filter((s) => !s.extra && s.lines.includes(t));
+  // unique track edges; lines sharing one run side by side
+  const edges = new Map();
+  const addEdge = (a, b, t) => {
+    const k = [a.key, b.key].sort().join("|");
+    if (!edges.has(k)) edges.set(k, { a: byKey.get(k.split("|")[0]), b: byKey.get(k.split("|")[1]), lines: [] });
+    edges.get(k).lines.push(t);
+  };
+  for (const t of DATA.themes.map((t) => t.key)) {
+    const seq = line(t);
+    seq.slice(1).forEach((b, i) => addEdge(seq[i], b, t));
+  }
+  // extra lessons: a short branch off their line, from its last station so far (as in the layout script)
+  for (const s of stations.filter((s) => s.extra)) {
+    s.anchor = line(s.theme).filter((x) => x.idx < s.idx).pop();
+    if (s.anchor) addEdge(s.anchor, s, s.theme);
+  }
+  for (const [k, e] of edges) e.pts = cityRoute(e.a.grid, e.b.grid, DATA.metro.bends[k] ?? 0).map(px);
+  // a district hugs its stations
+  const districts = DATA.levels.map((l, i) => {
+    const g = stations.filter((s) => s.level === l).map((s) => s.grid);
+    if (!g.length) return null;
+    const xs = g.map((p) => p[0]), ys = g.map((p) => p[1]);
+    const [x0, y0] = px([Math.min(...xs) - 0.5, Math.min(...ys) - 0.5]), [x1, y1] = px([Math.max(...xs) + 0.5, Math.max(...ys) + 0.6]);
+    return { level: l, n: i + 1, x0, y0, x1, y1 };
+  }).filter(Boolean);
+  const W = Math.max(...districts.map((d) => d.x1)) + P / 2, H = Math.max(...districts.map((d) => d.y1)) + P / 2;
+  return { stations, byKey, line, edges: [...edges.values()], districts, W, H };
+}
+
+// Labels: try a few places around each station and keep the one that covers the fewest tracks,
+// stations and labels already placed.
+function placeLabels(L) {
+  const pts = [];                                        // sample points along every track
+  for (const e of L.edges) e.pts.slice(1).forEach((q, i) => {
+    const p = e.pts[i], n = Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 6);
+    for (let k = 0; k <= n; k++) pts.push([p[0] + (q[0] - p[0]) * k / n, p[1] + (q[1] - p[1]) * k / n]);
+  });
+  const boxes = L.stations.map((s) => ({ x0: s.x - 20, y0: s.y - 20, x1: s.x + 20, y1: s.y + 20 }));
+  const hit = (b, x0, y0, x1, y1) => b.x0 < x1 && b.x1 > x0 && b.y0 < y1 && b.y1 > y0;
+  // zone names first: in whichever corner of the district (above or below it) crosses the fewest tracks
+  const inBox = (x0, y0, x1, y1) => pts.reduce((n, p) => n + (p[0] > x0 && p[0] < x1 && p[1] > y0 && p[1] < y1), 0);
+  const placed = L.districts.map((d) => {
+    const w = 46 + d.level.name.length * 9.5;
+    const c = [[d.x0, d.y0 - 26], [d.x1 - w, d.y0 - 26], [d.x0, d.y1 + 2], [d.x1 - w, d.y1 + 2]]
+      .map(([x, y], i) => ({ x0: x, y0: y, x1: x + w, y1: y + 24, cost: inBox(x, y, x + w, y + 24) + i * 0.5 }))
+      .sort((a, b) => a.cost - b.cost)[0];
+    d.tag = c;
+    return c;
+  });
+  for (const s of L.stations) {
+    const lines = wrapLabel(s.u.title, 16, 2);
+    const w = Math.max(...lines.map((l) => l.length)) * 6.1 + 4, h = lines.length * 13, r = CITY.R + 6;
+    const cands = [
+      ["s", s.x - w / 2, s.y + r], ["n", s.x - w / 2, s.y - r - h], ["e", s.x + r, s.y - h / 2], ["w", s.x - r - w, s.y - h / 2],
+      ["se", s.x + r - 6, s.y + r - 6], ["ne", s.x + r - 6, s.y - r - h + 6], ["sw", s.x - r - w + 6, s.y + r - 6], ["nw", s.x - r - w + 6, s.y - r - h + 6],
+    ];
+    let best = null;
+    cands.forEach(([side, x0, y0], order) => {
+      const x1 = x0 + w, y1 = y0 + h;
+      let cost = order * 0.3;                            // prefer below, above, right, left
+      for (const p of pts) if (p[0] > x0 && p[0] < x1 && p[1] > y0 && p[1] < y1) cost += 1;
+      boxes.forEach((b, i) => { if (L.stations[i] !== s && hit(b, x0, y0, x1, y1)) cost += 40; });
+      placed.forEach((b) => { if (hit(b, x0, y0, x1, y1)) cost += 60; });
+      if (!best || cost < best.cost) best = { side, x0, y0, x1, y1, cost };
+    });
+    placed.push(best);
+    s.label = { lines, ...best };
+  }
+}
+
+function renderCity() {
+  const z = zoomOf();
+  const L = cityLayout(z);
+  placeLabels(L);
+  L.W = Math.max(L.W, ...L.stations.map((s) => s.label.x1 + 12));       // room for labels at the edges
+  L.H = Math.max(L.H, ...L.stations.map((s) => s.label.y1 + 12), ...L.districts.map((d) => d.tag.y1 + 8));
+  const next = nextStation(L);
+  const tIdx = new Map(DATA.themes.map((t, i) => [t.key, i]));
+  const color = (k) => `var(--t${tIdx.get(k) + 1})`;
+
+  const districts = L.districts.map((d) => {
+    const ids = d.level.units.flatMap((u) => u.videos);
+    return `<g class="district">
+      <rect x="${d.x0}" y="${d.y0}" width="${d.x1 - d.x0}" height="${d.y1 - d.y0}" rx="22"/>
+      <text class="zone-n" x="${d.tag.x0 + 14}" y="${d.tag.y0 + 16}">${d.n}</text>
+      <text class="zone-name" x="${d.tag.x0 + 30}" y="${d.tag.y0 + 16}">${esc(d.level.name)}
+        <tspan class="zone-sub">${pct(countWatched(ids), ids.length)}%</tspan><title>${esc(`${d.level.name} · rating ${d.level.rating}`)}</title></text></g>`;
+  }).join("");
+  const tracks = L.edges.flatMap((e) => {
+    const ls = [...e.lines].sort((a, b) => tIdx.get(a) - tIdx.get(b));
+    const first = e.a.idx < e.b.idx ? e.a : e.b, travelled = first.total > 0 && first.done === first.total;
+    return ls.map((t, k) => `<path class="track${travelled ? " travelled" : ""}${e.a.extra || e.b.extra ? " dashed" : ""}" data-theme="${t}"
+      style="--c:${color(t)}" d="${roundedPath(offsetLine(e.pts, (k - (ls.length - 1) / 2) * CITY.GAP))}"/>`);
+  }).join("");
+  const route = DATA.levels.map((l) => {
+    const st = L.stations.filter((s) => s.level === l && !s.extra);
+    if (st.length < 2) return "";
+    const d = st.map((s, k) => (k ? `L${s.x} ${s.y}` : `M${s.x} ${s.y}`)).join(" ");
+    return `<path class="route" data-level="${l.key}" d="${d}"/>`;
+  }).join("");
+  const stations = L.stations.map((s) => {
+    const ix = s.lines.length > 1, r = s.extra ? CITY.R - 4 : CITY.R;
+    const cls = ["st", ix && "ix", s.extra && "extra", s.u.status === "inferred" && "guess", s.done === s.total && "complete",
+      s.key === mapState.selected && "sel", next === s && "next"].filter(Boolean).join(" ");
+    const lb = s.label, anchor = { e: "start", ne: "start", se: "start", w: "end", nw: "end", sw: "end" }[lb.side] || "middle";
+    const lx = anchor === "start" ? lb.x0 + 2 : anchor === "end" ? lb.x1 - 2 : (lb.x0 + lb.x1) / 2;
+    const label = lb.lines.map((ln, k) => `<tspan x="${lx}" dy="${k ? 13 : 0}">${esc(ln)}</tspan>`).join("");
+    const what = s.extra ? "Extra lessons" : `Unit ${unitNum(s.u).replace("~", "")}${s.u.status === "inferred" ? " (reconstructed)" : ""}`;
+    const names = s.lines.map((k) => DATA.themes[tIdx.get(k)].name).join(" & ");
+    return `<g class="${cls}" data-st="${esc(s.key)}" data-theme="${s.lines.join(" ")}" style="--c:${color(s.theme)}" tabindex="0" role="button"
+        aria-label="${esc(`${s.level.name}, ${what}: ${s.u.title}. ${names}. ${s.done} of ${s.total} watched`)}">
+      <title>${esc(`${s.level.name} · ${what}\n${s.u.title}\n${ix ? "Interchange: " : ""}${names}\n${s.done}/${s.total} lessons watched · ${fmtHours(sumDur(s.u.videos))}`)}</title>
+      ${next === s ? `<circle class="pulse" cx="${s.x}" cy="${s.y}" r="${r + 8}"/>` : ""}
+      <circle class="hit" cx="${s.x}" cy="${s.y}" r="${CITY.R + 12}"/>
+      ${ix ? `<circle class="ix-ring" cx="${s.x}" cy="${s.y}" r="${r + 5}"/>` : ""}
+      <circle class="disc" cx="${s.x}" cy="${s.y}" r="${r}"/>
+      ${ring(s, r)}
+      <text class="num" x="${s.x}" y="${s.y + 4}">${esc(unitNum(s.u))}</text>
+      <text class="lbl" x="${lx}" y="${lb.y0 + 10}" style="text-anchor:${anchor}">${label}</text>
+    </g>`;
+  }).join("");
+  const legend = DATA.themes.map((t) => {
+    const ids = L.line(t.key).flatMap((s) => s.u.videos);
+    return `<button class="mrow${mapState.focus === t.key ? " on" : ""}" data-focus="${t.key}" style="--c:${color(t.key)}"
+        title="Show only this line" aria-pressed="${mapState.focus === t.key}">
+      <span class="swatch"></span><span>${esc(t.name)}<small>${countWatched(ids)}/${ids.length}</small></span></button>`;
+  }).join("");
+
+  return metroFrame(L, next, z < 0.6, `<svg class="metro-svg city-svg" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}" role="img" aria-label="City metro map of the units">
+        ${districts}<g class="routes">${route}</g>${tracks}${stations}</svg>`,
+    `<span><svg width="22" height="22"><circle cx="11" cy="11" r="9" class="lg-ix"/><circle cx="11" cy="11" r="5" class="lg-ring"/></svg>interchange: a unit on two lines</span>`,
+    `<div class="city-lines" role="group" aria-label="Lines">${legend}</div>`);
+}
+
 function metroPanel(s, L) {
   const theme = DATA.themes.find((t) => t.key === s.theme);
-  const line = L.stations.filter((x) => x.theme === s.theme);
-  const li = line.indexOf(s);
+  const tname = (k) => DATA.themes.find((t) => t.key === k).name;
+  const tcolor = (k) => `var(--t${DATA.themes.findIndex((t) => t.key === k) + 1})`;
   const nav = (x, dir, label) => x
     ? `<button class="nav" data-st="${esc(x.key)}"><small>${dir === -1 ? "← " : ""}${esc(label)}${dir === 1 ? " →" : ""}</small>${esc(x.u.title)}<em>${esc(x.level.name)}</em></button>`
     : `<span class="nav none"></span>`;
@@ -339,7 +541,8 @@ function metroPanel(s, L) {
   const what = s.extra ? "Extra lessons" : `Unit ${unitNum(s.u).replace("~", "")}`;
   return `<aside class="metro-panel" style="--c:var(--t${DATA.themes.indexOf(theme) + 1})" aria-label="Unit details">
     <div class="mp-head">
-      <span class="mp-theme"><span class="swatch"></span>${esc(theme.name)} line</span>
+      <span class="mp-theme">${s.lines.map((k) => `<span class="swatch" style="--c:${tcolor(k)}"></span>`).join("")}
+        ${s.lines.length > 1 ? `Interchange · ${s.lines.map((k) => esc(tname(k))).join(" & ")}` : `${esc(theme.name)} line`}</span>
       <button class="icon" data-metro="close" aria-label="Close">✕</button>
     </div>
     <div class="mp-kicker">${esc(s.level.name)} · ${esc(what)}<span class="badge ${s.u.status}">${BADGE[s.u.status]}</span></div>
@@ -352,8 +555,13 @@ function metroPanel(s, L) {
     </div>
     ${s.u.note ? `<p class="unit-note">${esc(s.u.note)}</p>` : ""}
     <ol class="videos" data-queue="${esc(s.u.videos.join(","))}">${s.u.videos.map((id, i) => videoRow(id, i + 1, nextId)).join("")}</ol>
-    <div class="mp-nav"><h4>Along the ${esc(theme.name)} line</h4>
-      <div class="nav-pair">${nav(line[li - 1], -1, "Before")}${nav(line[li + 1], 1, "After")}</div>
+    <div class="mp-nav">${s.lines.map((k) => {
+      const line = L.line(k), li = line.indexOf(s);
+      if (li < 0) return s.anchor ? `<h4><span class="swatch" style="--c:${tcolor(k)}"></span> A branch of the ${esc(tname(k))} line</h4>
+      <div class="nav-pair">${nav(s.anchor, -1, "Branches off")}<span class="nav none"></span></div>` : "";
+      return `<h4><span class="swatch" style="--c:${tcolor(k)}"></span> Along the ${esc(tname(k))} line</h4>
+      <div class="nav-pair">${nav(line[li - 1], -1, "Before")}${nav(line[li + 1], 1, "After")}</div>`;
+    }).join("")}
       <h4>In study order <kbd>←</kbd><kbd>→</kbd></h4>
       <div class="nav-pair">${nav(L.stations[s.idx - 1], -1, "Previous")}${nav(L.stations[s.idx + 1], 1, "Next")}</div>
     </div>
@@ -361,13 +569,14 @@ function metroPanel(s, L) {
 }
 
 /* --- metro interactions --- */
-const labelW = () => $(".metro-rows")?.offsetWidth || M.LABEL_W;   // the sticky line names column
+const labelW = () => $(".metro-rows")?.offsetWidth || 0;    // the line map's sticky line names column
+const headH = () => $(".metro-head")?.getBoundingClientRect().height || 0;   // ...and its sticky level header
 function metroScrollTo(key, smooth = true) {
   const sc = $(".metro-scroll"), g = sc && sc.querySelector(`.st[data-st="${CSS.escape(key)}"]`);
   if (!g) return;
-  const c = g.querySelector(".disc"), lw = labelW();
-  const x = lw + c.cx.baseVal.value, y = M.HEAD + c.cy.baseVal.value;
-  sc.scrollTo({ left: x - lw - (sc.clientWidth - lw) / 2, top: y - M.HEAD - (sc.clientHeight - M.HEAD) / 2,
+  const c = g.querySelector(".disc"), lw = labelW(), hh = headH();
+  const x = lw + c.cx.baseVal.value, y = hh + c.cy.baseVal.value;
+  sc.scrollTo({ left: x - lw - (sc.clientWidth - lw) / 2, top: y - hh - (sc.clientHeight - hh) / 2,
     behavior: smooth ? "smooth" : "auto" });
 }
 function metroSelect(key, scroll = true) {
@@ -377,27 +586,29 @@ function metroSelect(key, scroll = true) {
   const g = key && $(`.metro .st[data-st="${CSS.escape(key)}"]`);
   if (g && scroll) {
     const sc = $(".metro-scroll"), r = g.getBoundingClientRect(), b = sc.getBoundingClientRect();
-    if (r.left < b.left + labelW() || r.right > b.right || r.top < b.top + M.HEAD || r.bottom > b.bottom) metroScrollTo(key);
+    if (r.left < b.left + labelW() || r.right > b.right || r.top < b.top + headH() || r.bottom > b.bottom) metroScrollTo(key);
     g.focus({ preventScroll: true });
   }
 }
 function metroZoom(z, ax, ay) {
   const sc = $(".metro-scroll");
   z = Math.max(0.4, Math.min(2, z));
-  if (!sc || z === mapState.zoom) return;
-  const lw = labelW();
-  ax = Math.max(ax ?? (sc.clientWidth + lw) / 2, lw); ay = Math.max(ay ?? sc.clientHeight / 2, M.HEAD);
-  const k = z / mapState.zoom;
+  if (!sc || z === zoomOf()) return;
+  const lw = labelW(), hh = headH();
+  ax = Math.max(ax ?? (sc.clientWidth + lw) / 2, lw); ay = Math.max(ay ?? sc.clientHeight / 2, hh);
+  const k = z / zoomOf();
   // keep the map point under (ax, ay) in place
   const left = (sc.scrollLeft + ax - lw) * k - (ax - lw);
-  const top = (sc.scrollTop + ay - M.HEAD) * k - (ay - M.HEAD);
-  mapState.zoom = z;
+  const top = (sc.scrollTop + ay - hh) * k - (ay - hh);
+  mapState.zooms[mapState.mode] = z;
   mapState.scroll = { left, top, keep: true };
   render();
 }
+// theme: one theme key or several, space-separated (an interchange highlights all its lines)
 function metroFocus(theme) {
+  const want = theme ? theme.split(" ") : [];
   document.querySelectorAll(".metro [data-theme]").forEach((el) =>
-    el.classList.toggle("dim", !!theme && el.dataset.theme !== theme));
+    el.classList.toggle("dim", want.length > 0 && !el.dataset.theme.split(" ").some((t) => want.includes(t))));
 }
 function metroLevel(levelKey) {
   document.querySelectorAll(".metro .route").forEach((el) => el.classList.toggle("hot", el.dataset.level === levelKey));
@@ -407,7 +618,7 @@ document.addEventListener("click", (e) => {
   const t = e.target;
   const mode = t.closest("[data-map-mode]");
   if (mode) { mapState.mode = mode.dataset.mapMode; render(); return; }
-  if (!t.closest(".metro, .metro-bar")) return;
+  if (!t.closest(".metro, .metro-bar, .city-lines")) return;
   const st = t.closest("[data-st]");
   if (st) { metroSelect(st.dataset.st === mapState.selected && st.matches("g") ? null : st.dataset.st); return; }
   const f = t.closest("[data-focus]");
@@ -422,11 +633,11 @@ document.addEventListener("click", (e) => {
   if (go) { pendingUnit = go.dataset.gotoUnit; openUnits.add(pendingUnit); return; }
   const a = t.closest("[data-metro]");
   if (!a || a.type === "checkbox") return;
-  const z = mapState.zoom;
+  const z = zoomOf();
   switch (a.dataset.metro) {
     case "in": metroZoom(z * 1.25); break;
     case "out": metroZoom(z / 1.25); break;
-    case "fit": { const sc = $(".metro-scroll"); metroZoom((sc.clientHeight - M.HEAD - 16) / (DATA.themes.length * M.ROW)); break; }
+    case "fit": metroZoom(fitZoom()); break;
     case "close": metroSelect(null); break;
     case "next": { const n = nextStation(metroLayout()); if (n) metroSelect(n.key); break; }
   }
@@ -435,14 +646,14 @@ document.addEventListener("change", (e) => {
   if (e.target.matches('[data-metro="route"]')) { mapState.route = e.target.checked; render(); }
 });
 document.addEventListener("pointerover", (e) => {
-  if (!e.target.closest?.(".metro")) return;
+  if (!e.target.closest?.(".metro, .city-lines")) return;
   const st = e.target.closest(".st, .mrow");
   metroFocus(st ? st.dataset.theme || st.dataset.focus : mapState.focus);
   const lvl = e.target.closest(".lvl");
-  metroLevel(lvl ? lvl.dataset.level : st?.dataset.st?.split(":")[0]);
+  metroLevel(lvl ? lvl.dataset.level : mapState.mode === "metro" ? st?.dataset.st?.split(":")[0] : null);
 });
 document.addEventListener("pointerleave", (e) => {
-  if (e.target.classList?.contains("metro")) { metroFocus(mapState.focus); metroLevel(null); }
+  if (e.target.classList?.contains("metro") || e.target.classList?.contains("city-lines")) { metroFocus(mapState.focus); metroLevel(null); }
 }, true);
 document.addEventListener("keydown", (e) => {
   if (!$(".metro") || $("#player").open || e.target.matches("input, textarea")) return;
@@ -474,10 +685,19 @@ document.addEventListener("wheel", (e) => {
   if (!sc || !(e.ctrlKey || e.metaKey)) return;
   e.preventDefault();
   const b = sc.getBoundingClientRect();
-  metroZoom(mapState.zoom * (e.deltaY < 0 ? 1.12 : 1 / 1.12), e.clientX - b.left, e.clientY - b.top);
+  metroZoom(zoomOf() * (e.deltaY < 0 ? 1.12 : 1 / 1.12), e.clientX - b.left, e.clientY - b.top);
 }, { passive: false });
 
 // keep the metro's scroll, panel scroll and focus across re-renders (progress changes re-render the view)
+// the zoom at which the map fits the window: the height for the line map, all of it for the city map
+function fitZoom() {
+  const sc = $(".metro-scroll");
+  if (mapState.mode === "city") {
+    const L = cityLayout(1);
+    return Math.min((sc.clientWidth - 8) / L.W, (sc.clientHeight - 8) / L.H);
+  }
+  return (sc.clientHeight - headH() - 8) / (DATA.themes.length * M.ROW);
+}
 function metroBeforeRender() {
   const sc = $(".metro-scroll");
   if (sc && !mapState.scroll?.keep) mapState.scroll = { left: sc.scrollLeft, top: sc.scrollTop };
@@ -487,10 +707,11 @@ function metroBeforeRender() {
 function metroAfterRender() {
   const sc = $(".metro-scroll");
   if (!sc) return;
-  if (!mapState.centered) {              // first visit: fit the height, then start at the next station
-    mapState.centered = true;
-    const fit = Math.max(0.8, Math.min(1, (sc.clientHeight - M.HEAD - 8) / (DATA.themes.length * M.ROW)));
-    if (Math.abs(fit - mapState.zoom) > 0.02) { mapState.zoom = fit; mapState.centered = false; render(); return; }
+  const mode = mapState.mode;
+  if (!mapState.centered[mode]) {        // first visit: fit the window (keeping labels readable), then go to the next station
+    mapState.centered[mode] = true;
+    const fit = Math.max(mode === "city" ? 0.75 : 0.8, Math.min(1, fitZoom()));
+    if (Math.abs(fit - zoomOf()) > 0.02) { mapState.zooms[mode] = fit; mapState.centered[mode] = false; render(); return; }
     const n = nextStation(metroLayout());
     if (n) metroScrollTo(n.key, false);
   } else if (mapState.scroll) {

@@ -276,3 +276,27 @@ kbd { font: inherit; font-size: .7rem; border: 1px solid var(--line); border-rad
   .track { opacity: .45; }
   .st .seg { opacity: .35; }
 }
+
+/* ---------- map: city ---------- */
+.metro-city .metro-scroll { background: var(--card); }
+.city-svg { display: block; }
+.district rect { fill: var(--bg); stroke: var(--line); stroke-width: 1; }
+.zone-n { font-size: 13px; font-weight: 800; fill: var(--accent-ink); paint-order: stroke; stroke: var(--accent); stroke-width: 14px;
+  stroke-linejoin: round; text-anchor: middle; }
+.zone-name { font-size: 15px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--card); stroke-width: 5px; stroke-linejoin: round; }
+.zone-sub { font-size: 12px; font-weight: 400; fill: var(--muted); }
+.metro-city .track { fill: none; stroke-width: 5.5; stroke-linejoin: round; }
+.metro-city .route { stroke-width: 1.5; }
+.st .ix-ring { fill: var(--card); stroke: var(--ink); stroke-width: 2.5; }
+.st.ix .disc { fill: var(--card); }
+.st.ix.complete .disc { fill: var(--c); }
+.metro-city .st .lbl { font-size: 11px; }
+.lg-ix { fill: var(--card); stroke: var(--ink); stroke-width: 2; }
+/* the line legend: a row of line names above the map */
+.city-lines { display: flex; flex-wrap: wrap; gap: 2px 4px; margin-bottom: 8px; }
+.city-lines .mrow { width: auto; padding: 3px 10px; font-size: .8rem; align-items: center; border-radius: 999px; border: 1px solid var(--line); }
+.city-lines .mrow small { display: inline; margin-left: 6px; }
+.city-lines .mrow .swatch { margin-top: 0; width: 14px; }
+.city-lines .mrow.on { box-shadow: inset 0 0 0 2px var(--c); background: var(--card); }
+.mp-theme .swatch + .swatch { margin-left: -4px; }
+.mp-nav h4 .swatch { width: 12px; vertical-align: middle; }

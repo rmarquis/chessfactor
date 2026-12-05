@@ -60,6 +60,7 @@
      "title": "The Rules of Chess",
      "status": "inferred",
      "theme": "foundations",
+     "also": [],
      "source_playlist": null,
      "note": "The Elementary path = the 'Chess Essentials | Getting Started' playlist (4.72 h on YouTube vs 4.75 h officially). The split into 2 units is our guess: rules first, then first playing skills.",
      "videos": [
@@ -79,6 +80,9 @@
      "title": "First Steps in Playing",
      "status": "inferred",
      "theme": "tactics",
+     "also": [
+      "foundations"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -119,6 +123,9 @@
      "title": "Board Vision and Visualization",
      "status": "confirmed",
      "theme": "tactics",
+     "also": [
+      "foundations"
+     ],
      "source_playlist": "PL9RQPxG_e-LnpifIOcQKEgoVCuwBTmlIU",
      "note": null,
      "videos": [
@@ -138,6 +145,7 @@
      "title": "Basic Tactics - Part I",
      "status": "confirmed",
      "theme": "tactics",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-Lmllo_8Za-d6RpjBFJmrdCV",
      "note": null,
      "videos": [
@@ -158,6 +166,7 @@
      "title": "Opening Principles",
      "status": "confirmed",
      "theme": "openings",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-LlcpwD2uKdmypPhayspKGJf",
      "note": null,
      "videos": [
@@ -174,6 +183,9 @@
      "title": "Basic Planning",
      "status": "confirmed",
      "theme": "strategy",
+     "also": [
+      "endgames"
+     ],
      "source_playlist": "PL9RQPxG_e-Ll8xvI8LkyedJ3ozT5eYqxF",
      "note": null,
      "videos": [
@@ -194,6 +206,9 @@
      "title": "Piece Improvement",
      "status": "confirmed",
      "theme": "openings",
+     "also": [
+      "piece-play"
+     ],
      "source_playlist": "PL9RQPxG_e-LlqmhPXmeD0L0bNtpmoT706",
      "note": null,
      "videos": [
@@ -212,6 +227,9 @@
      "title": "Basic Strategy",
      "status": "confirmed",
      "theme": "piece-play",
+     "also": [
+      "strategy"
+     ],
      "source_playlist": "PL9RQPxG_e-LkPg_Y3jd5D5Nv5_NC4ziTn",
      "note": null,
      "videos": [
@@ -228,6 +246,9 @@
      "title": "Basic Attack and Defense",
      "status": "confirmed",
      "theme": "attack-defense",
+     "also": [
+      "tactics"
+     ],
      "source_playlist": "PL9RQPxG_e-LmZg8Z88FcKUrU_4OK5-B0o",
      "note": null,
      "videos": [
@@ -242,6 +263,9 @@
      "title": "Basic Tactics - Part II",
      "status": "confirmed",
      "theme": "tactics",
+     "also": [
+      "attack-defense"
+     ],
      "source_playlist": "PL9RQPxG_e-LlxJBUh3iCGazt485gXzefK",
      "note": null,
      "videos": [
@@ -260,6 +284,7 @@
      "title": "Pawn Endgame Principles",
      "status": "confirmed",
      "theme": "endgames",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-LnTJZ1g3gkUVCQsM9-cAh4w",
      "note": null,
      "videos": [
@@ -274,6 +299,7 @@
      "title": "Introduction to Sacrifices",
      "status": "confirmed",
      "theme": "tactics",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA",
      "note": null,
      "videos": [
@@ -290,6 +316,7 @@
      "title": "Fundamental Rook Endgames",
      "status": "unplaced",
      "theme": "endgames",
+     "also": [],
      "source_playlist": null,
      "note": "Tagged Beginner Level and mostly in the Beginner level playlist, but not part of the original path: its 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them. First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov'.",
      "videos": [
@@ -310,6 +337,7 @@
      "title": "Extra lessons",
      "status": "unplaced",
      "theme": null,
+     "also": [],
      "source_playlist": null,
      "note": "In the Beginner level playlist but in no unit playlist.",
      "videos": [
@@ -344,6 +372,9 @@
      "title": "Attack & Defense: Tactical Patterns",
      "status": "inferred",
      "theme": "tactics",
+     "also": [
+      "attack-defense"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -357,6 +388,7 @@
      "title": "Imbalances and Material",
      "status": "inferred",
      "theme": "strategy",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -372,6 +404,7 @@
      "title": "Attacking the King",
      "status": "inferred",
      "theme": "attack-defense",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -385,6 +418,7 @@
      "title": "King & Pawn Endgame Technique",
      "status": "inferred",
      "theme": "endgames",
+     "also": [],
      "source_playlist": null,
      "note": "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson.",
      "videos": [
@@ -399,6 +433,7 @@
      "title": "Tactical Patterns",
      "status": "confirmed",
      "theme": "tactics",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-LmUT9DTUTh_oHPaQx_YfyBZ",
      "note": null,
      "videos": [
@@ -421,6 +456,9 @@
      "title": "Diagonals and Batteries",
      "status": "inferred",
      "theme": "piece-play",
+     "also": [
+      "attack-defense"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -435,6 +473,7 @@
      "title": "Rooks on Open Files",
      "status": "confirmed",
      "theme": "piece-play",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-LlZyd3ACjLtt48mMFZOz9hS",
      "note": null,
      "videos": [
@@ -450,6 +489,9 @@
      "title": "Logical Play - Move by Move",
      "status": "confirmed",
      "theme": "strategy",
+     "also": [
+      "openings"
+     ],
      "source_playlist": "PL9RQPxG_e-LmXBPqMoD5CqEvFQxu2jJtq",
      "note": null,
      "videos": [
@@ -463,6 +505,7 @@
      "title": "Hanging Pawns",
      "status": "inferred",
      "theme": "pawn-structures",
+     "also": [],
      "source_playlist": null,
      "note": "DqtVyF8fGW0 is tagged Improver Level but missing from the level playlist.",
      "videos": [
@@ -477,6 +520,9 @@
      "title": "Isolated Pawns, Pawn Chains and Bad Bishops",
      "status": "inferred",
      "theme": "pawn-structures",
+     "also": [
+      "piece-play"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -491,6 +537,7 @@
      "title": "Controlling the Center",
      "status": "confirmed",
      "theme": "strategy",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-LlYBc9JmpQhM628GyJ7_dZE",
      "note": null,
      "videos": [
@@ -507,6 +554,7 @@
      "title": "Evaluation of the Position",
      "status": "confirmed",
      "theme": "strategy",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-LkRNT2o2zZVIGVZO8sgxu01",
      "note": null,
      "videos": [
@@ -523,6 +571,7 @@
      "title": "Extra lessons",
      "status": "unplaced",
      "theme": "attack-defense",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -556,6 +605,9 @@
      "title": "Passed Pawns: Queen vs Pawn and Fortresses",
      "status": "inferred",
      "theme": "endgames",
+     "also": [
+      "pawn-structures"
+     ],
      "source_playlist": null,
      "note": "rNeNDNYf96I and xMyWyR9tGkY are tagged Intermediate Level but missing from the level playlist.",
      "videos": [
@@ -571,6 +623,7 @@
      "title": "Defense & Counterattack",
      "status": "inferred",
      "theme": "attack-defense",
+     "also": [],
      "source_playlist": null,
      "note": "Series completed from the channel: Methods of Defense Part 2, Counterattack Part 1, Active Counterplay Part 2 etc. were not in the level playlist.",
      "videos": [
@@ -590,6 +643,9 @@
      "title": "Learning from Master Games",
      "status": "inferred",
      "theme": "strategy",
+     "also": [
+      "pawn-structures"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -607,6 +663,7 @@
      "title": "Pawn Structures: Wedges and Doubled Pawns",
      "status": "inferred",
      "theme": "pawn-structures",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -621,6 +678,7 @@
      "title": "The Bishop Pair",
      "status": "inferred",
      "theme": "piece-play",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -636,6 +694,9 @@
      "title": "Bishop Endgames",
      "status": "inferred",
      "theme": "endgames",
+     "also": [
+      "piece-play"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -652,6 +713,7 @@
      "title": "Attacking Strategies",
      "status": "confirmed",
      "theme": "attack-defense",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-LlSbIl3oLJaUGFOOk8MvPuZ",
      "note": null,
      "videos": [
@@ -671,6 +733,7 @@
      "title": "Strategic Exchanges",
      "status": "confirmed",
      "theme": "strategy",
+     "also": [],
      "source_playlist": "PL9RQPxG_e-LkcVnVrPI7FvtzraPWrgrzj",
      "note": null,
      "videos": [
@@ -686,6 +749,9 @@
      "title": "Maneuvering and Development",
      "status": "inferred",
      "theme": "openings",
+     "also": [
+      "piece-play"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -701,6 +767,7 @@
      "title": "Open Files",
      "status": "inferred",
      "theme": "piece-play",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -715,6 +782,7 @@
      "title": "Space Advantage",
      "status": "inferred",
      "theme": "strategy",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -749,6 +817,7 @@
      "title": "Isolated and Hanging Pawns",
      "status": "inferred",
      "theme": "pawn-structures",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -766,6 +835,7 @@
      "title": "Bishop vs Knight",
      "status": "inferred",
      "theme": "piece-play",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -782,6 +852,9 @@
      "title": "Pawn Chains and Pawn Storms",
      "status": "inferred",
      "theme": "pawn-structures",
+     "also": [
+      "attack-defense"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -798,6 +871,9 @@
      "title": "Pawn Levers",
      "status": "inferred",
      "theme": "pawn-structures",
+     "also": [
+      "strategy"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -812,6 +888,9 @@
      "title": "Sacrifices and Material Imbalances",
      "status": "inferred",
      "theme": "tactics",
+     "also": [
+      "strategy"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -828,6 +907,9 @@
      "title": "Carlsbad Structure",
      "status": "confirmed",
      "theme": "pawn-structures",
+     "also": [
+      "openings"
+     ],
      "source_playlist": "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54",
      "note": null,
      "videos": [
@@ -845,6 +927,9 @@
      "title": "Endgame Strategy",
      "status": "inferred",
      "theme": "endgames",
+     "also": [
+      "strategy"
+     ],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -861,6 +946,7 @@
      "title": "Practical Rook Endgames",
      "status": "inferred",
      "theme": "endgames",
+     "also": [],
      "source_playlist": null,
      "note": "Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'.",
      "videos": [
@@ -878,6 +964,9 @@
      "title": "Chess Structures - The KID",
      "status": "confirmed",
      "theme": "pawn-structures",
+     "also": [
+      "openings"
+     ],
      "source_playlist": "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR",
      "note": null,
      "videos": [
@@ -895,6 +984,7 @@
      "title": "Extra lessons",
      "status": "unplaced",
      "theme": "pawn-structures",
+     "also": [],
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -1709,6 +1799,290 @@
    ]
   }
  ],
+ "metro": {
+  "pinned": [],
+  "districts": {
+   "elementary": [
+    0,
+    8,
+    2,
+    12
+   ],
+   "beginner": [
+    0,
+    0,
+    7,
+    6
+   ],
+   "improver": [
+    9,
+    0,
+    17,
+    6
+   ],
+   "intermediate": [
+    12,
+    8,
+    17,
+    14
+   ],
+   "advanced": [
+    4,
+    8,
+    10,
+    14
+   ]
+  },
+  "stations": {
+   "elementary:0": [
+    0,
+    9
+   ],
+   "elementary:1": [
+    1,
+    8
+   ],
+   "beginner:0": [
+    3,
+    6
+   ],
+   "beginner:1": [
+    4,
+    5
+   ],
+   "beginner:2": [
+    5,
+    3
+   ],
+   "beginner:3": [
+    3,
+    1
+   ],
+   "beginner:4": [
+    6,
+    3
+   ],
+   "beginner:5": [
+    5,
+    1
+   ],
+   "beginner:6": [
+    5,
+    5
+   ],
+   "beginner:7": [
+    6,
+    5
+   ],
+   "beginner:8": [
+    3,
+    2
+   ],
+   "beginner:9": [
+    7,
+    5
+   ],
+   "beginner:10": [
+    1,
+    2
+   ],
+   "improver:0": [
+    12,
+    2
+   ],
+   "improver:1": [
+    10,
+    6
+   ],
+   "improver:2": [
+    11,
+    0
+   ],
+   "improver:3": [
+    10,
+    3
+   ],
+   "improver:4": [
+    12,
+    3
+   ],
+   "improver:5": [
+    9,
+    1
+   ],
+   "improver:6": [
+    15,
+    1
+   ],
+   "improver:7": [
+    11,
+    6
+   ],
+   "improver:8": [
+    17,
+    2
+   ],
+   "improver:9": [
+    17,
+    3
+   ],
+   "improver:10": [
+    14,
+    4
+   ],
+   "improver:11": [
+    15,
+    6
+   ],
+   "improver:12": [
+    9,
+    0
+   ],
+   "intermediate:0": [
+    14,
+    8
+   ],
+   "intermediate:1": [
+    14,
+    13
+   ],
+   "intermediate:2": [
+    15,
+    9
+   ],
+   "intermediate:3": [
+    14,
+    11
+   ],
+   "intermediate:4": [
+    17,
+    9
+   ],
+   "intermediate:5": [
+    12,
+    10
+   ],
+   "intermediate:6": [
+    14,
+    14
+   ],
+   "intermediate:7": [
+    16,
+    12
+   ],
+   "intermediate:8": [
+    12,
+    9
+   ],
+   "intermediate:9": [
+    12,
+    8
+   ],
+   "intermediate:10": [
+    12,
+    13
+   ],
+   "advanced:0": [
+    10,
+    13
+   ],
+   "advanced:1": [
+    10,
+    8
+   ],
+   "advanced:2": [
+    9,
+    14
+   ],
+   "advanced:3": [
+    8,
+    12
+   ],
+   "advanced:4": [
+    7,
+    12
+   ],
+   "advanced:5": [
+    8,
+    10
+   ],
+   "advanced:6": [
+    6,
+    13
+   ],
+   "advanced:7": [
+    5,
+    13
+   ],
+   "advanced:8": [
+    8,
+    8
+   ],
+   "advanced:9": [
+    6,
+    8
+   ]
+  },
+  "bends": {
+   "elementary:0|elementary:1": 1,
+   "beginner:0|elementary:1": 1,
+   "beginner:0|beginner:1": 0,
+   "beginner:1|beginner:6": 0,
+   "beginner:6|beginner:7": 0,
+   "beginner:7|beginner:9": 1,
+   "beginner:9|improver:0": 1,
+   "improver:0|improver:4": 0,
+   "advanced:4|improver:4": 1,
+   "beginner:7|improver:0": 0,
+   "improver:0|improver:2": 1,
+   "improver:2|improver:5": 1,
+   "improver:5|intermediate:1": 1,
+   "intermediate:1|intermediate:6": 1,
+   "advanced:2|intermediate:6": 1,
+   "beginner:2|beginner:4": 1,
+   "beginner:4|improver:7": 1,
+   "improver:7|intermediate:8": 1,
+   "advanced:5|intermediate:8": 1,
+   "advanced:5|advanced:8": 1,
+   "beginner:4|beginner:5": 0,
+   "beginner:5|improver:5": 0,
+   "improver:5|improver:6": 1,
+   "improver:6|improver:9": 0,
+   "improver:9|intermediate:4": 0,
+   "intermediate:4|intermediate:5": 0,
+   "intermediate:5|intermediate:8": 0,
+   "intermediate:8|intermediate:9": 0,
+   "advanced:1|intermediate:9": 0,
+   "improver:8|improver:9": 1,
+   "improver:9|intermediate:0": 0,
+   "intermediate:0|intermediate:2": 0,
+   "intermediate:2|intermediate:3": 1,
+   "advanced:0|intermediate:3": 0,
+   "advanced:0|advanced:2": 1,
+   "advanced:2|advanced:3": 0,
+   "advanced:3|advanced:5": 0,
+   "beginner:3|beginner:5": 1,
+   "beginner:5|improver:1": 0,
+   "improver:1|improver:7": 1,
+   "improver:10|improver:7": 0,
+   "improver:10|improver:11": 0,
+   "improver:11|intermediate:2": 1,
+   "intermediate:2|intermediate:7": 0,
+   "intermediate:10|intermediate:7": 0,
+   "advanced:3|intermediate:10": 1,
+   "advanced:3|advanced:4": 1,
+   "advanced:4|advanced:6": 0,
+   "beginner:3|beginner:8": 0,
+   "beginner:8|improver:3": 1,
+   "improver:3|intermediate:0": 1,
+   "intermediate:0|intermediate:5": 1,
+   "advanced:6|intermediate:5": 1,
+   "advanced:6|advanced:7": 1,
+   "beginner:10|beginner:8": 1,
+   "improver:12|improver:5": 0,
+   "advanced:8|advanced:9": 0
+  }
+ },
  "videos": {
   "--4eMFc4MQ0": {
    "id": "--4eMFc4MQ0",
