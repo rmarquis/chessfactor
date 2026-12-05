@@ -49,6 +49,9 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
 - One tab per level, with units as collapsible cards, badged *Official unit*, *Reconstructed* or *Extra*
 - Embedded player with "Mark watched & next"; watched lessons are saved in the browser (`localStorage`)
 - Per-unit and per-level progress, plus a *Continue* button that opens the next unwatched lesson
+- **Map**: every unit on a grid of themes (Tactics, Pawn Structures, Endgames…) × levels, with progress, to
+  follow how a theme develops across levels; click a unit to open it. Themes are set per unit in
+  `curation/paths.toml`, and the build report compares them with ChessFactor's official topic mix.
 - Topic tracks (openings, endgames, visualization…) and search across all lessons
 
 ## Notes on the reconstruction

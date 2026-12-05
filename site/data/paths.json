@@ -1,5 +1,39 @@
 {
  "source": "https://www.youtube.com/@Chessfactor",
+ "themes": [
+  {
+   "key": "foundations",
+   "name": "Foundations"
+  },
+  {
+   "key": "tactics",
+   "name": "Tactics"
+  },
+  {
+   "key": "attack-defense",
+   "name": "Attack & Defense"
+  },
+  {
+   "key": "openings",
+   "name": "Openings & Development"
+  },
+  {
+   "key": "piece-play",
+   "name": "Piece Play"
+  },
+  {
+   "key": "pawn-structures",
+   "name": "Pawn Structures"
+  },
+  {
+   "key": "strategy",
+   "name": "Strategy & Planning"
+  },
+  {
+   "key": "endgames",
+   "name": "Endgames"
+  }
+ ],
  "levels": [
   {
    "key": "elementary",
@@ -9,7 +43,14 @@
    "official": {
     "units": 2,
     "hours": 4.75,
-    "exercises": 200
+    "exercises": 200,
+    "composition": {
+     "strategy": 33,
+     "tactics": 52,
+     "opening": 10,
+     "positional": 0,
+     "endgame": 5
+    }
    },
    "path_hours": 4.72,
    "units": [
@@ -18,6 +59,7 @@
      "guessed_number": 1,
      "title": "The Rules of Chess",
      "status": "inferred",
+     "theme": "foundations",
      "source_playlist": null,
      "note": "The Elementary path = the 'Chess Essentials | Getting Started' playlist (4.72 h on YouTube vs 4.75 h officially). The split into 2 units is our guess: rules first, then first playing skills.",
      "videos": [
@@ -36,6 +78,7 @@
      "guessed_number": 2,
      "title": "First Steps in Playing",
      "status": "inferred",
+     "theme": "tactics",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -59,7 +102,14 @@
    "official": {
     "units": 10,
     "hours": 18.5,
-    "exercises": 600
+    "exercises": 600,
+    "composition": {
+     "strategy": 32,
+     "tactics": 51,
+     "opening": 6,
+     "positional": 8,
+     "endgame": 3
+    }
    },
    "path_hours": 18.23,
    "units": [
@@ -68,6 +118,7 @@
      "guessed_number": null,
      "title": "Board Vision and Visualization",
      "status": "confirmed",
+     "theme": "tactics",
      "source_playlist": "PL9RQPxG_e-LnpifIOcQKEgoVCuwBTmlIU",
      "note": null,
      "videos": [
@@ -86,6 +137,7 @@
      "guessed_number": null,
      "title": "Basic Tactics - Part I",
      "status": "confirmed",
+     "theme": "tactics",
      "source_playlist": "PL9RQPxG_e-Lmllo_8Za-d6RpjBFJmrdCV",
      "note": null,
      "videos": [
@@ -105,6 +157,7 @@
      "guessed_number": null,
      "title": "Opening Principles",
      "status": "confirmed",
+     "theme": "openings",
      "source_playlist": "PL9RQPxG_e-LlcpwD2uKdmypPhayspKGJf",
      "note": null,
      "videos": [
@@ -120,6 +173,7 @@
      "guessed_number": null,
      "title": "Basic Planning",
      "status": "confirmed",
+     "theme": "strategy",
      "source_playlist": "PL9RQPxG_e-Ll8xvI8LkyedJ3ozT5eYqxF",
      "note": null,
      "videos": [
@@ -139,6 +193,7 @@
      "guessed_number": null,
      "title": "Piece Improvement",
      "status": "confirmed",
+     "theme": "openings",
      "source_playlist": "PL9RQPxG_e-LlqmhPXmeD0L0bNtpmoT706",
      "note": null,
      "videos": [
@@ -156,6 +211,7 @@
      "guessed_number": null,
      "title": "Basic Strategy",
      "status": "confirmed",
+     "theme": "piece-play",
      "source_playlist": "PL9RQPxG_e-LkPg_Y3jd5D5Nv5_NC4ziTn",
      "note": null,
      "videos": [
@@ -171,6 +227,7 @@
      "guessed_number": null,
      "title": "Basic Attack and Defense",
      "status": "confirmed",
+     "theme": "attack-defense",
      "source_playlist": "PL9RQPxG_e-LmZg8Z88FcKUrU_4OK5-B0o",
      "note": null,
      "videos": [
@@ -184,6 +241,7 @@
      "guessed_number": null,
      "title": "Basic Tactics - Part II",
      "status": "confirmed",
+     "theme": "tactics",
      "source_playlist": "PL9RQPxG_e-LlxJBUh3iCGazt485gXzefK",
      "note": null,
      "videos": [
@@ -201,6 +259,7 @@
      "guessed_number": null,
      "title": "Pawn Endgame Principles",
      "status": "confirmed",
+     "theme": "endgames",
      "source_playlist": "PL9RQPxG_e-LnTJZ1g3gkUVCQsM9-cAh4w",
      "note": null,
      "videos": [
@@ -214,6 +273,7 @@
      "guessed_number": null,
      "title": "Introduction to Sacrifices",
      "status": "confirmed",
+     "theme": "tactics",
      "source_playlist": "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA",
      "note": null,
      "videos": [
@@ -229,6 +289,7 @@
      "guessed_number": null,
      "title": "Fundamental Rook Endgames",
      "status": "unplaced",
+     "theme": "endgames",
      "source_playlist": null,
      "note": "Tagged Beginner Level and mostly in the Beginner level playlist, but not part of the original path: its 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them. First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov'.",
      "videos": [
@@ -248,6 +309,7 @@
      "guessed_number": null,
      "title": "Extra lessons",
      "status": "unplaced",
+     "theme": null,
      "source_playlist": null,
      "note": "In the Beginner level playlist but in no unit playlist.",
      "videos": [
@@ -265,7 +327,14 @@
    "official": {
     "units": 15,
     "hours": 28.4,
-    "exercises": 830
+    "exercises": 830,
+    "composition": {
+     "strategy": 27,
+     "tactics": 38,
+     "opening": 0,
+     "positional": 24,
+     "endgame": 11
+    }
    },
    "path_hours": 13.13,
    "units": [
@@ -274,6 +343,7 @@
      "guessed_number": 1,
      "title": "Attack & Defense: Tactical Patterns",
      "status": "inferred",
+     "theme": "tactics",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -286,6 +356,7 @@
      "guessed_number": 2,
      "title": "Imbalances and Material",
      "status": "inferred",
+     "theme": "strategy",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -300,6 +371,7 @@
      "guessed_number": 3,
      "title": "Attacking the King",
      "status": "inferred",
+     "theme": "attack-defense",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -312,6 +384,7 @@
      "guessed_number": 4,
      "title": "King & Pawn Endgame Technique",
      "status": "inferred",
+     "theme": "endgames",
      "source_playlist": null,
      "note": "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson.",
      "videos": [
@@ -325,6 +398,7 @@
      "guessed_number": null,
      "title": "Tactical Patterns",
      "status": "confirmed",
+     "theme": "tactics",
      "source_playlist": "PL9RQPxG_e-LmUT9DTUTh_oHPaQx_YfyBZ",
      "note": null,
      "videos": [
@@ -346,6 +420,7 @@
      "guessed_number": 6,
      "title": "Diagonals and Batteries",
      "status": "inferred",
+     "theme": "piece-play",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -359,6 +434,7 @@
      "guessed_number": null,
      "title": "Rooks on Open Files",
      "status": "confirmed",
+     "theme": "piece-play",
      "source_playlist": "PL9RQPxG_e-LlZyd3ACjLtt48mMFZOz9hS",
      "note": null,
      "videos": [
@@ -373,6 +449,7 @@
      "guessed_number": null,
      "title": "Logical Play - Move by Move",
      "status": "confirmed",
+     "theme": "strategy",
      "source_playlist": "PL9RQPxG_e-LmXBPqMoD5CqEvFQxu2jJtq",
      "note": null,
      "videos": [
@@ -385,6 +462,7 @@
      "guessed_number": 9,
      "title": "Hanging Pawns",
      "status": "inferred",
+     "theme": "pawn-structures",
      "source_playlist": null,
      "note": "DqtVyF8fGW0 is tagged Improver Level but missing from the level playlist.",
      "videos": [
@@ -398,6 +476,7 @@
      "guessed_number": 10,
      "title": "Isolated Pawns, Pawn Chains and Bad Bishops",
      "status": "inferred",
+     "theme": "pawn-structures",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -411,6 +490,7 @@
      "guessed_number": null,
      "title": "Controlling the Center",
      "status": "confirmed",
+     "theme": "strategy",
      "source_playlist": "PL9RQPxG_e-LlYBc9JmpQhM628GyJ7_dZE",
      "note": null,
      "videos": [
@@ -426,6 +506,7 @@
      "guessed_number": null,
      "title": "Evaluation of the Position",
      "status": "confirmed",
+     "theme": "strategy",
      "source_playlist": "PL9RQPxG_e-LkRNT2o2zZVIGVZO8sgxu01",
      "note": null,
      "videos": [
@@ -441,6 +522,7 @@
      "guessed_number": null,
      "title": "Extra lessons",
      "status": "unplaced",
+     "theme": "attack-defense",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -457,7 +539,14 @@
    "official": {
     "units": 15,
     "hours": 34,
-    "exercises": 670
+    "exercises": 670,
+    "composition": {
+     "strategy": 27,
+     "tactics": 26,
+     "opening": 0,
+     "positional": 35,
+     "endgame": 12
+    }
    },
    "path_hours": 15.44,
    "units": [
@@ -466,6 +555,7 @@
      "guessed_number": 1,
      "title": "Passed Pawns: Queen vs Pawn and Fortresses",
      "status": "inferred",
+     "theme": "endgames",
      "source_playlist": null,
      "note": "rNeNDNYf96I and xMyWyR9tGkY are tagged Intermediate Level but missing from the level playlist.",
      "videos": [
@@ -480,6 +570,7 @@
      "guessed_number": 2,
      "title": "Defense & Counterattack",
      "status": "inferred",
+     "theme": "attack-defense",
      "source_playlist": null,
      "note": "Series completed from the channel: Methods of Defense Part 2, Counterattack Part 1, Active Counterplay Part 2 etc. were not in the level playlist.",
      "videos": [
@@ -498,6 +589,7 @@
      "guessed_number": 3,
      "title": "Learning from Master Games",
      "status": "inferred",
+     "theme": "strategy",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -514,6 +606,7 @@
      "guessed_number": 4,
      "title": "Pawn Structures: Wedges and Doubled Pawns",
      "status": "inferred",
+     "theme": "pawn-structures",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -527,6 +620,7 @@
      "guessed_number": 5,
      "title": "The Bishop Pair",
      "status": "inferred",
+     "theme": "piece-play",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -541,6 +635,7 @@
      "guessed_number": 6,
      "title": "Bishop Endgames",
      "status": "inferred",
+     "theme": "endgames",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -556,6 +651,7 @@
      "guessed_number": null,
      "title": "Attacking Strategies",
      "status": "confirmed",
+     "theme": "attack-defense",
      "source_playlist": "PL9RQPxG_e-LlSbIl3oLJaUGFOOk8MvPuZ",
      "note": null,
      "videos": [
@@ -574,6 +670,7 @@
      "guessed_number": null,
      "title": "Strategic Exchanges",
      "status": "confirmed",
+     "theme": "strategy",
      "source_playlist": "PL9RQPxG_e-LkcVnVrPI7FvtzraPWrgrzj",
      "note": null,
      "videos": [
@@ -588,6 +685,7 @@
      "guessed_number": 9,
      "title": "Maneuvering and Development",
      "status": "inferred",
+     "theme": "openings",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -602,6 +700,7 @@
      "guessed_number": 10,
      "title": "Open Files",
      "status": "inferred",
+     "theme": "piece-play",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -615,6 +714,7 @@
      "guessed_number": 11,
      "title": "Space Advantage",
      "status": "inferred",
+     "theme": "strategy",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -632,7 +732,14 @@
    "official": {
     "units": 15,
     "hours": 27.5,
-    "exercises": 590
+    "exercises": 590,
+    "composition": {
+     "strategy": 22,
+     "tactics": 20,
+     "opening": 5,
+     "positional": 29,
+     "endgame": 24
+    }
    },
    "path_hours": 13.91,
    "units": [
@@ -641,6 +748,7 @@
      "guessed_number": 1,
      "title": "Isolated and Hanging Pawns",
      "status": "inferred",
+     "theme": "pawn-structures",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -657,6 +765,7 @@
      "guessed_number": 2,
      "title": "Bishop vs Knight",
      "status": "inferred",
+     "theme": "piece-play",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -672,6 +781,7 @@
      "guessed_number": 3,
      "title": "Pawn Chains and Pawn Storms",
      "status": "inferred",
+     "theme": "pawn-structures",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -687,6 +797,7 @@
      "guessed_number": 4,
      "title": "Pawn Levers",
      "status": "inferred",
+     "theme": "pawn-structures",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -700,6 +811,7 @@
      "guessed_number": 5,
      "title": "Sacrifices and Material Imbalances",
      "status": "inferred",
+     "theme": "tactics",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -715,6 +827,7 @@
      "guessed_number": null,
      "title": "Carlsbad Structure",
      "status": "confirmed",
+     "theme": "pawn-structures",
      "source_playlist": "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54",
      "note": null,
      "videos": [
@@ -731,6 +844,7 @@
      "guessed_number": 7,
      "title": "Endgame Strategy",
      "status": "inferred",
+     "theme": "endgames",
      "source_playlist": null,
      "note": null,
      "videos": [
@@ -746,6 +860,7 @@
      "guessed_number": 8,
      "title": "Practical Rook Endgames",
      "status": "inferred",
+     "theme": "endgames",
      "source_playlist": null,
      "note": "Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'.",
      "videos": [
@@ -762,6 +877,7 @@
      "guessed_number": null,
      "title": "Chess Structures - The KID",
      "status": "confirmed",
+     "theme": "pawn-structures",
      "source_playlist": "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR",
      "note": null,
      "videos": [
@@ -778,6 +894,7 @@
      "guessed_number": null,
      "title": "Extra lessons",
      "status": "unplaced",
+     "theme": "pawn-structures",
      "source_playlist": null,
      "note": null,
      "videos": [

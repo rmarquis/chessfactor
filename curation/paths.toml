@@ -16,16 +16,60 @@
 #
 # Video IDs are YouTube IDs. Titles in comments are for humans only; the build reads titles from raw/.
 
+# Themes for the map view: one row per theme, in this order. Each unit has one primary `theme`.
+# `official` maps a theme to the category of ChessFactor's published path composition, used by the
+# build report to compare our tagging with the official mix.
+[[theme]]
+key = "foundations"
+name = "Foundations"
+official = "strategy"
+
+[[theme]]
+key = "tactics"
+name = "Tactics"
+official = "tactics"
+
+[[theme]]
+key = "attack-defense"
+name = "Attack & Defense"
+official = "tactics"
+
+[[theme]]
+key = "openings"
+name = "Openings & Development"
+official = "opening"
+
+[[theme]]
+key = "piece-play"
+name = "Piece Play"
+official = "positional"
+
+[[theme]]
+key = "pawn-structures"
+name = "Pawn Structures"
+official = "positional"
+
+[[theme]]
+key = "strategy"
+name = "Strategy & Planning"
+official = "strategy"
+
+[[theme]]
+key = "endgames"
+name = "Endgames"
+official = "endgame"
+
 [[level]]
 key = "elementary"
 name = "Elementary"
 rating = "up to 1000"
 playlist = "PL9RQPxG_e-LktyUmac6OLRe_2P2PqDkW9"   # "Chess Essentials | Getting Started"
-official = { units = 2, hours = 4.75, exercises = 200 }
+official = { units = 2, hours = 4.75, exercises = 200, composition = { strategy = 33, tactics = 52, opening = 10, positional = 0, endgame = 5 } }
 
   [[level.unit]]
   guessed_number = 1
   title = "The Rules of Chess"
+  theme = "foundations"
   status = "inferred"
   note = "The Elementary path = the 'Chess Essentials | Getting Started' playlist (4.72 h on YouTube vs 4.75 h officially). The split into 2 units is our guess: rules first, then first playing skills."
   videos = [
@@ -42,6 +86,7 @@ official = { units = 2, hours = 4.75, exercises = 200 }
   [[level.unit]]
   guessed_number = 2
   title = "First Steps in Playing"
+  theme = "tactics"
   status = "inferred"
   videos = [
     "NNFEZfYJOZc", # How to Trade and Exchange Pieces
@@ -59,70 +104,81 @@ key = "beginner"
 name = "Beginner"
 rating = "1000+"
 playlist = "PL9RQPxG_e-LkKfDgKp5AVNcW5cppg-7ZW"
-official = { units = 10, hours = 18.5, exercises = 600 }
+official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy = 32, tactics = 51, opening = 6, positional = 8, endgame = 3 } }
 
   [[level.unit]]
   number = 1
   title = "Board Vision and Visualization"
+  theme = "tactics"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LnpifIOcQKEgoVCuwBTmlIU"
 
   [[level.unit]]
   number = 2
   title = "Basic Tactics - Part I"
+  theme = "tactics"
   status = "confirmed"
   playlist = "PL9RQPxG_e-Lmllo_8Za-d6RpjBFJmrdCV"
 
   [[level.unit]]
   number = 3
   title = "Opening Principles"
+  theme = "openings"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LlcpwD2uKdmypPhayspKGJf"
 
   [[level.unit]]
   number = 4
   title = "Basic Planning"
+  theme = "strategy"
   status = "confirmed"
   playlist = "PL9RQPxG_e-Ll8xvI8LkyedJ3ozT5eYqxF"
 
   [[level.unit]]
   number = 5
   title = "Piece Improvement"
+  theme = "openings"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LlqmhPXmeD0L0bNtpmoT706"
 
   [[level.unit]]
   number = 6
   title = "Basic Strategy"
+  theme = "piece-play"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LkPg_Y3jd5D5Nv5_NC4ziTn"
 
   [[level.unit]]
   number = 7
   title = "Basic Attack and Defense"
+  theme = "attack-defense"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LmZg8Z88FcKUrU_4OK5-B0o"
 
   [[level.unit]]
   number = 8
   title = "Basic Tactics - Part II"
+  theme = "tactics"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LlxJBUh3iCGazt485gXzefK"
 
   [[level.unit]]
   number = 9
   title = "Pawn Endgame Principles"
+  theme = "endgames"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LnTJZ1g3gkUVCQsM9-cAh4w"
 
   [[level.unit]]
   number = 10
   title = "Introduction to Sacrifices"
+  theme = "tactics"
   status = "confirmed"
   playlist = "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA"
 
   [[level.unit]]
   title = "Fundamental Rook Endgames"
+  theme = "endgames"
   status = "unplaced"
   note = "Tagged Beginner Level and mostly in the Beginner level playlist, but not part of the original path: its 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them. First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov'."
   videos = [
@@ -151,11 +207,12 @@ key = "improver"
 name = "Improver"
 rating = "1200+"
 playlist = "PL9RQPxG_e-Lnpml6Qja92nn9RMTdBvD3D"
-official = { units = 15, hours = 28.4, exercises = 830 }
+official = { units = 15, hours = 28.4, exercises = 830, composition = { strategy = 27, tactics = 38, opening = 0, positional = 24, endgame = 11 } }
 
   [[level.unit]]
   guessed_number = 1
   title = "Attack & Defense: Tactical Patterns"
+  theme = "tactics"
   status = "inferred"
   videos = [
     "wkh7EctA7os", # Must-Know Tactical Patterns (Ostrovskiy)
@@ -165,6 +222,7 @@ official = { units = 15, hours = 28.4, exercises = 830 }
   [[level.unit]]
   guessed_number = 2
   title = "Imbalances and Material"
+  theme = "strategy"
   status = "inferred"
   videos = [
     "O8arEwebHSs", # Static Imbalances
@@ -176,6 +234,7 @@ official = { units = 15, hours = 28.4, exercises = 830 }
   [[level.unit]]
   guessed_number = 3
   title = "Attacking the King"
+  theme = "attack-defense"
   status = "inferred"
   videos = [
     "8BjDrovds3g", # Basic attacking Concepts against the castled King
@@ -185,6 +244,7 @@ official = { units = 15, hours = 28.4, exercises = 830 }
   [[level.unit]]
   guessed_number = 4
   title = "King & Pawn Endgame Technique"
+  theme = "endgames"
   status = "inferred"
   note = "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson."
   videos = [
@@ -196,12 +256,14 @@ official = { units = 15, hours = 28.4, exercises = 830 }
   [[level.unit]]
   number = 5
   title = "Tactical Patterns"
+  theme = "tactics"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LmUT9DTUTh_oHPaQx_YfyBZ"
 
   [[level.unit]]
   guessed_number = 6
   title = "Diagonals and Batteries"
+  theme = "piece-play"
   status = "inferred"
   videos = [
     "ASsVjtTFdHA", # Attacks on the Long Diagonal
@@ -212,18 +274,21 @@ official = { units = 15, hours = 28.4, exercises = 830 }
   [[level.unit]]
   number = 7
   title = "Rooks on Open Files"
+  theme = "piece-play"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LlZyd3ACjLtt48mMFZOz9hS"
 
   [[level.unit]]
   number = 8
   title = "Logical Play - Move by Move"
+  theme = "strategy"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LmXBPqMoD5CqEvFQxu2jJtq"
 
   [[level.unit]]
   guessed_number = 9
   title = "Hanging Pawns"
+  theme = "pawn-structures"
   status = "inferred"
   note = "DqtVyF8fGW0 is tagged Improver Level but missing from the level playlist."
   videos = [
@@ -235,6 +300,7 @@ official = { units = 15, hours = 28.4, exercises = 830 }
   [[level.unit]]
   guessed_number = 10
   title = "Isolated Pawns, Pawn Chains and Bad Bishops"
+  theme = "pawn-structures"
   status = "inferred"
   videos = [
     "imajFZUX9hY", # A winning Strategy against a weak Isolated Pawn
@@ -245,17 +311,20 @@ official = { units = 15, hours = 28.4, exercises = 830 }
   [[level.unit]]
   number = 12
   title = "Controlling the Center"
+  theme = "strategy"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LlYBc9JmpQhM628GyJ7_dZE"
 
   [[level.unit]]
   number = 13
   title = "Evaluation of the Position"
+  theme = "strategy"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LkRNT2o2zZVIGVZO8sgxu01"
 
   [[level.unit]]
   title = "Extra lessons"
+  theme = "attack-defense"
   status = "unplaced"
   videos = [
     "MNhVWYLXmVw", # How to defend in a very active Way
@@ -266,11 +335,12 @@ key = "intermediate"
 name = "Intermediate"
 rating = "1400+"
 playlist = "PL9RQPxG_e-LnW2Z7V2hiHCmsg6KILYaDN"
-official = { units = 15, hours = 34, exercises = 670 }
+official = { units = 15, hours = 34, exercises = 670, composition = { strategy = 27, tactics = 26, opening = 0, positional = 35, endgame = 12 } }
 
   [[level.unit]]
   guessed_number = 1
   title = "Passed Pawns: Queen vs Pawn and Fortresses"
+  theme = "endgames"
   status = "inferred"
   note = "rNeNDNYf96I and xMyWyR9tGkY are tagged Intermediate Level but missing from the level playlist."
   videos = [
@@ -283,6 +353,7 @@ official = { units = 15, hours = 34, exercises = 670 }
   [[level.unit]]
   guessed_number = 2
   title = "Defense & Counterattack"
+  theme = "attack-defense"
   status = "inferred"
   note = "Series completed from the channel: Methods of Defense Part 2, Counterattack Part 1, Active Counterplay Part 2 etc. were not in the level playlist."
   videos = [
@@ -299,6 +370,7 @@ official = { units = 15, hours = 34, exercises = 670 }
   [[level.unit]]
   guessed_number = 3
   title = "Learning from Master Games"
+  theme = "strategy"
   status = "inferred"
   videos = [
     "06oe9mIWBaE", # Think like a Grandmaster | Uhlmann vs Portisch
@@ -312,6 +384,7 @@ official = { units = 15, hours = 34, exercises = 670 }
   [[level.unit]]
   guessed_number = 4
   title = "Pawn Structures: Wedges and Doubled Pawns"
+  theme = "pawn-structures"
   status = "inferred"
   videos = [
     "dcQUiEFHFsY", # The Pawn Wedge
@@ -322,6 +395,7 @@ official = { units = 15, hours = 34, exercises = 670 }
   [[level.unit]]
   guessed_number = 5
   title = "The Bishop Pair"
+  theme = "piece-play"
   status = "inferred"
   videos = [
     "PaSbzqI5Yko", # The Advantage of the Bishop Pair
@@ -333,6 +407,7 @@ official = { units = 15, hours = 34, exercises = 670 }
   [[level.unit]]
   guessed_number = 6
   title = "Bishop Endgames"
+  theme = "endgames"
   status = "inferred"
   videos = [
     "YDd3w4Tkkgs", # Opposite Colored Bishops Endgames
@@ -345,18 +420,21 @@ official = { units = 15, hours = 34, exercises = 670 }
   [[level.unit]]
   number = 7
   title = "Attacking Strategies"
+  theme = "attack-defense"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LlSbIl3oLJaUGFOOk8MvPuZ"
 
   [[level.unit]]
   number = 8
   title = "Strategic Exchanges"
+  theme = "strategy"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LkcVnVrPI7FvtzraPWrgrzj"
 
   [[level.unit]]
   guessed_number = 9
   title = "Maneuvering and Development"
+  theme = "openings"
   status = "inferred"
   videos = [
     "e8vRsqXR4H4", # Finding the best Squares with Maneuvering (Shankland)
@@ -368,6 +446,7 @@ official = { units = 15, hours = 34, exercises = 670 }
   [[level.unit]]
   guessed_number = 10
   title = "Open Files"
+  theme = "piece-play"
   status = "inferred"
   videos = [
     "dRhK33nr5ok", # Open- & Semi-Open Files
@@ -378,6 +457,7 @@ official = { units = 15, hours = 34, exercises = 670 }
   [[level.unit]]
   guessed_number = 11
   title = "Space Advantage"
+  theme = "strategy"
   status = "inferred"
   videos = [
     "eX0VWt3yVAY", # How to play with Space Advantage Part 1 (Lenderman)
@@ -389,11 +469,12 @@ key = "advanced"
 name = "Advanced"
 rating = "1600+"
 playlist = "PL9RQPxG_e-LnZEIrpGUTGVGWv3MRCZ5h3"
-official = { units = 15, hours = 27.5, exercises = 590 }
+official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy = 22, tactics = 20, opening = 5, positional = 29, endgame = 24 } }
 
   [[level.unit]]
   guessed_number = 1
   title = "Isolated and Hanging Pawns"
+  theme = "pawn-structures"
   status = "inferred"
   videos = [
     "oBsW9tOxwpE", # How to play Isolated Pawn Positions
@@ -407,6 +488,7 @@ official = { units = 15, hours = 27.5, exercises = 590 }
   [[level.unit]]
   guessed_number = 2
   title = "Bishop vs Knight"
+  theme = "piece-play"
   status = "inferred"
   videos = [
     "eYU9W94_MAw", # The Advantages of a Bishop against a Knight
@@ -419,6 +501,7 @@ official = { units = 15, hours = 27.5, exercises = 590 }
   [[level.unit]]
   guessed_number = 3
   title = "Pawn Chains and Pawn Storms"
+  theme = "pawn-structures"
   status = "inferred"
   videos = [
     "6_togi2fgfU", # Understanding Pawn Chains in the French
@@ -431,6 +514,7 @@ official = { units = 15, hours = 27.5, exercises = 590 }
   [[level.unit]]
   guessed_number = 4
   title = "Pawn Levers"
+  theme = "pawn-structures"
   status = "inferred"
   videos = [
     "oEO6LhFx0p8", # Understanding Pawn Levers
@@ -441,6 +525,7 @@ official = { units = 15, hours = 27.5, exercises = 590 }
   [[level.unit]]
   guessed_number = 5
   title = "Sacrifices and Material Imbalances"
+  theme = "tactics"
   status = "inferred"
   videos = [
     "1znot5jv1Lw", # When to sacrifice a Pawn? (Naiditsch)
@@ -453,12 +538,14 @@ official = { units = 15, hours = 27.5, exercises = 590 }
   [[level.unit]]
   number = 6
   title = "Carlsbad Structure"
+  theme = "pawn-structures"
   status = "confirmed"
   playlist = "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54"
 
   [[level.unit]]
   guessed_number = 7
   title = "Endgame Strategy"
+  theme = "endgames"
   status = "inferred"
   videos = [
     "3WNAV8ettuQ", # The Role of the active King (Ernst)
@@ -471,6 +558,7 @@ official = { units = 15, hours = 27.5, exercises = 590 }
   [[level.unit]]
   guessed_number = 8
   title = "Practical Rook Endgames"
+  theme = "endgames"
   status = "inferred"
   note = "Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'."
   videos = [
@@ -485,11 +573,13 @@ official = { units = 15, hours = 27.5, exercises = 590 }
   [[level.unit]]
   number = 9
   title = "Chess Structures - The KID"
+  theme = "pawn-structures"
   status = "confirmed"
   playlist = "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR"
 
   [[level.unit]]
   title = "Extra lessons"
+  theme = "pawn-structures"
   status = "unplaced"
   videos = [
     "cvyZwkECjX8", # How powerful Outposts can decide the Game (Lenderman)

@@ -61,10 +61,14 @@ def main():
                 used[vid] += 1
             units_out.append({
                 "number": u.get("number"), "guessed_number": u.get("guessed_number"),
-                "title": u["title"], "status": u["status"],
+                "title": u["title"], "status": u["status"], "theme": u.get("theme"),
                 "source_playlist": u.get("playlist"), "note": u.get("note"),
                 "videos": [vid for vid in ids if vid in videos],
             })
+        theme_keys = {t["key"] for t in cur.get("theme", [])}
+        for u in lvl["unit"]:
+            if u["status"] != "unplaced" and u.get("theme") not in theme_keys:
+                problems.append(f"{lvl['name']} / {u['title']}: missing or unknown theme {u.get('theme')!r}")
         nums = [u.get("number") or u.get("guessed_number") for u in lvl["unit"] if u["status"] != "unplaced"]
         if None in nums:
             problems.append(f"{lvl['name']}: a unit has no number or guessed_number")
@@ -105,6 +109,7 @@ def main():
     referenced = {v for lo in levels_out for u in lo["units"] for v in u["videos"]} | {v for t in topics for v in t["videos"]}
     out = {
         "source": "https://www.youtube.com/@Chessfactor",
+        "themes": [{"key": t["key"], "name": t["name"]} for t in cur.get("theme", [])],
         "levels": levels_out,
         "topics": topics,
         "videos": {vid: videos[vid] for vid in sorted(referenced)},
@@ -125,6 +130,28 @@ def main():
         L.append(f"| {name} | {st['confirmed']} / {st['inferred']} / {st['unplaced']} | {off.get('units', '?')} "
                  f"| {lo['path_hours']:.1f} h ({off.get('hours', '?')} h{share}) | {nv} | {cov}/{n} | {extra} |")
     L += ["", "Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024)."]
+
+    # Themes: units per theme and level, and our hours per official category vs the published composition.
+    themes = cur.get("theme", [])
+    hours = lambda ids: sum(videos[v]["duration"] or 0 for v in ids) / 3600
+    L += ["", "## Themes", "", "| Theme | " + " | ".join(lo["name"] for lo in levels_out) + " |",
+          "|---|" + "---|" * len(levels_out)]
+    for t in themes:
+        cells = []
+        for lo in levels_out:
+            us = [u for u in lo["units"] if u["theme"] == t["key"] and u["status"] != "unplaced"]
+            cells.append(", ".join(str(u["number"] or u["guessed_number"]) for u in us) or "")
+        L.append(f"| {t['name']} | " + " | ".join(cells) + " |")
+    cats = ["strategy", "tactics", "opening", "positional", "endgame"]
+    to_cat = {t["key"]: t["official"] for t in themes}
+    L += ["", "Share of path hours per official category, ours (official):", "",
+          "| Level | " + " | ".join(c.capitalize() for c in cats) + " |", "|---|" + "---|" * len(cats)]
+    for lo in levels_out:
+        comp = (lo["official"] or {}).get("composition")
+        path = [u for u in lo["units"] if u["status"] != "unplaced"]
+        total = hours([v for u in path for v in u["videos"]]) or 1
+        ours = {c: 100 * hours([v for u in path if to_cat.get(u["theme"]) == c for v in u["videos"]]) / total for c in cats}
+        L.append(f"| {lo['name']} | " + " | ".join(f"{ours[c]:.0f}% ({comp[c]}%)" if comp else f"{ours[c]:.0f}%" for c in cats) + " |")
     L += ["", f"Topic tracks: {len(topics)} playlists, categories: " + ", ".join(f"{c} ({n})" for c, n in Counter(t['category'] for t in topics).most_common()),
           f"Catalog: {len(videos)} videos; {len(out['unlisted_in_playlists'])} are in no path and no playlist.", ""]
     for lo in levels_out:

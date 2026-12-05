@@ -10,6 +10,29 @@
 
 Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024).
 
+## Themes
+
+| Theme | Elementary | Beginner | Improver | Intermediate | Advanced |
+|---|---|---|---|---|---|
+| Foundations | 1 |  |  |  |  |
+| Tactics | 2 | 1, 2, 8, 10 | 1, 5 |  | 5 |
+| Attack & Defense |  | 7 | 3 | 2, 7 |  |
+| Openings & Development |  | 3, 5 |  | 9 |  |
+| Piece Play |  | 6 | 6, 7 | 5, 10 | 2 |
+| Pawn Structures |  |  | 9, 10 | 4 | 1, 3, 4, 6, 9 |
+| Strategy & Planning |  | 4 | 2, 8, 12, 13 | 3, 8, 11 |  |
+| Endgames |  | 9 | 4 | 1, 6 | 7, 8 |
+
+Share of path hours per official category, ours (official):
+
+| Level | Strategy | Tactics | Opening | Positional | Endgame |
+|---|---|---|---|---|---|
+| Elementary | 49% (33%) | 51% (52%) | 0% (10%) | 0% (0%) | 0% (5%) |
+| Beginner | 12% (32%) | 49% (51%) | 24% (6%) | 10% (8%) | 5% (3%) |
+| Improver | 40% (27%) | 23% (38%) | 0% (0%) | 31% (24%) | 7% (11%) |
+| Intermediate | 27% (27%) | 31% (26%) | 7% (0%) | 21% (35%) | 14% (12%) |
+| Advanced | 0% (22%) | 12% (20%) | 0% (5%) | 72% (29%) | 16% (24%) |
+
 Topic tracks: 38 playlists, categories: Openings (15), Strategy & Thinking (11), Tactics & Checkmates (4), Visualization & Calculation (4), Endgames (3), Livestreams (1)
 Catalog: 532 videos; 14 are in no path and no playlist.
 
