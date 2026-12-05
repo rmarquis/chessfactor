@@ -584,3 +584,79 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   videos = [
     "cvyZwkECjX8", # How powerful Outposts can decide the Game (Lenderman)
   ]
+
+# ---------------------------------------------------------------------------------------------------------
+# Opening tree for the Topics view: every opening playlist, grouped by first move. Each line lists its
+# playlists as versions (e.g. the same course in 3D and 2D); the build checks that none is missing.
+
+[[opening_group]]
+first = "1.e4"
+name = "1.e4 e5 · Open games"
+
+  [[opening_group.line]]
+  name = "Italian Game"
+  playlists = ["PL9RQPxG_e-LlwrRs1AbpHiQ4sAdERLfIf"]
+
+  [[opening_group.line]]
+  name = "Ruy Lopez"
+  playlists = ["PL9RQPxG_e-Ln9GUjOTX3Zb84PqZTg5Zp3"]
+
+  [[opening_group.line]]
+  name = "King's Gambit"
+  playlists = ["PL9RQPxG_e-LmOmOUpzD9w-bzZDh0rry6h"]
+
+[[opening_group]]
+first = "1.e4"
+name = "1.e4 · Semi-open defences"
+
+  [[opening_group.line]]
+  name = "Sicilian Defense"
+  playlists = ["PL9RQPxG_e-LlZd1KglWCASjaLv0cjUpzX", "PL9RQPxG_e-Lk5kqWNNYfnZ_LgtVY4dp4X"]   # 3D, 2D
+
+  [[opening_group.line]]
+  name = "French Defense"
+  playlists = ["PL9RQPxG_e-Lm9gKP5T7dzUuhw_D45SDLP"]
+
+  [[opening_group.line]]
+  name = "Caro-Kann Defense"
+  playlists = ["PL9RQPxG_e-LmXOjbqXE_Pccyy7pvRUI1O"]
+
+[[opening_group]]
+first = "1.d4"
+name = "1.d4 · Queen's pawn openings"
+
+  [[opening_group.line]]
+  name = "Queen's Gambit"
+  playlists = ["PL9RQPxG_e-Ln7LKSgIniZQNV0gflmcK5K", "PL9RQPxG_e-LnO2-rAaXtuzGi18UTaGTGg"]   # original, 2D re-upload
+
+  [[opening_group.line]]
+  name = "Catalan"
+  playlists = ["PL9RQPxG_e-LknXaRUkDzgqHQmUmHbVuxl"]
+
+  [[opening_group.line]]
+  name = "London System"
+  playlists = ["PL9RQPxG_e-Ln-2uIhSws3CO47PQlADUhx"]
+
+[[opening_group]]
+first = "1.c4"
+name = "1.c4 · Flank openings"
+
+  [[opening_group.line]]
+  name = "English Opening"
+  playlists = ["PL9RQPxG_e-LmVMgHtPDAFX492LiVoAOJE"]
+
+[[opening_group]]
+first = "Any"
+name = "Gambits, traps & surprises"
+
+  [[opening_group.line]]
+  name = "Top Chess Gambits"
+  playlists = ["PL9RQPxG_e-Ln_veobHkgLEdjKEdupFgyG"]
+
+  [[opening_group.line]]
+  name = "Opening Tricks and Traps"
+  playlists = ["PL9RQPxG_e-LmkUS0hDMsaRBgrJ5iw27DI"]
+
+  [[opening_group.line]]
+  name = "Crazy & Exotic Openings"
+  playlists = ["PL9RQPxG_e-LnwIWNx839n11UU--upwBpB"]

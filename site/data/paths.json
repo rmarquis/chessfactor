@@ -1552,6 +1552,163 @@
    ]
   }
  ],
+ "opening_tree": [
+  {
+   "first": "1.e4",
+   "name": "1.e4 e5 · Open games",
+   "lines": [
+    {
+     "name": "Italian Game",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-LlwrRs1AbpHiQ4sAdERLfIf",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "name": "Ruy Lopez",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-Ln9GUjOTX3Zb84PqZTg5Zp3",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "name": "King's Gambit",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-LmOmOUpzD9w-bzZDh0rry6h",
+       "label": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "first": "1.e4",
+   "name": "1.e4 · Semi-open defences",
+   "lines": [
+    {
+     "name": "Sicilian Defense",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-LlZd1KglWCASjaLv0cjUpzX",
+       "label": "3D"
+      },
+      {
+       "playlist": "PL9RQPxG_e-Lk5kqWNNYfnZ_LgtVY4dp4X",
+       "label": "2D"
+      }
+     ]
+    },
+    {
+     "name": "French Defense",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-Lm9gKP5T7dzUuhw_D45SDLP",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "name": "Caro-Kann Defense",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-LmXOjbqXE_Pccyy7pvRUI1O",
+       "label": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "first": "1.d4",
+   "name": "1.d4 · Queen's pawn openings",
+   "lines": [
+    {
+     "name": "Queen's Gambit",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-Ln7LKSgIniZQNV0gflmcK5K",
+       "label": "Original"
+      },
+      {
+       "playlist": "PL9RQPxG_e-LnO2-rAaXtuzGi18UTaGTGg",
+       "label": "2D"
+      }
+     ]
+    },
+    {
+     "name": "Catalan",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-LknXaRUkDzgqHQmUmHbVuxl",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "name": "London System",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-Ln-2uIhSws3CO47PQlADUhx",
+       "label": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "first": "1.c4",
+   "name": "1.c4 · Flank openings",
+   "lines": [
+    {
+     "name": "English Opening",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-LmVMgHtPDAFX492LiVoAOJE",
+       "label": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "first": "Any",
+   "name": "Gambits, traps & surprises",
+   "lines": [
+    {
+     "name": "Top Chess Gambits",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-Ln_veobHkgLEdjKEdupFgyG",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "name": "Opening Tricks and Traps",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-LmkUS0hDMsaRBgrJ5iw27DI",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "name": "Crazy & Exotic Openings",
+     "versions": [
+      {
+       "playlist": "PL9RQPxG_e-LnwIWNx839n11UU--upwBpB",
+       "label": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "videos": {
   "--4eMFc4MQ0": {
    "id": "--4eMFc4MQ0",

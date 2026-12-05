@@ -102,6 +102,7 @@ function renderTopics() {
   return `<div class="level-head"><h2>Topic tracks</h2>
       <span class="stats">ChessFactor's other playlists, outside the level paths</span></div>` +
     order.filter((c) => byCat.has(c)).map((c) =>
+      c === "Openings" && DATA.opening_tree ? `<h3 class="cat">Openings</h3>${renderOpeningTree()}` :
       `<h3 class="cat">${esc(c)}</h3>` + byCat.get(c).map((t) => {
         const ids = t.videos.filter((id) => DATA.videos[id]);
         const nextId = ids.find((id) => !watched.has(id));
@@ -109,6 +110,32 @@ function renderTopics() {
         return unitBlock(`topic:${t.id}`, { num: `${ids.length} videos`, title }, "", "", ids, openUnits.has(`topic:${t.id}`) ? nextId : null);
       }).join("")
     ).join("");
+}
+
+// Openings as a tree: first move -> group (open games, semi-open defences…) -> opening, with versions
+// (e.g. the same course in 3D and 2D) to switch between.
+const versionChoice = new Map();      // opening line name -> chosen version index
+function renderOpeningTree() {
+  const topicById = new Map(DATA.topics.map((t) => [t.id, t]));
+  const firsts = [...new Set(DATA.opening_tree.map((g) => g.first))];
+  return `<div class="otree">${firsts.map((first) => `
+    <div class="otree-root">
+      <div class="otree-move">${esc(first === "Any" ? "★" : first)}</div>
+      <div class="otree-groups">${DATA.opening_tree.filter((g) => g.first === first).map((g) => `
+        <div class="otree-group"><h4>${esc(g.name)}</h4>${g.lines.map((line) => {
+          const vi = Math.min(versionChoice.get(line.name) ?? 0, line.versions.length - 1);
+          const v = line.versions[vi];
+          const ids = (topicById.get(v.playlist)?.videos || []).filter((id) => DATA.videos[id]);
+          const chips = line.versions.length > 1
+            ? `<span class="versions">${line.versions.map((x, i) =>
+                `<button class="${i === vi ? "on" : ""}" data-version="${esc(line.name)}|${i}" title="Switch version">${esc(x.label)}</button>`).join("")}</span>`
+            : "";
+          const key = `topic:${v.playlist}`;
+          return unitBlock(key, { num: `${ids.length} videos`, title: line.name }, chips, "", ids,
+            openUnits.has(key) ? ids.find((id) => !watched.has(id)) : null);
+        }).join("")}</div>`).join("")}
+      </div>
+    </div>`).join("")}</div>`;
 }
 
 function renderSearch(q) {
@@ -209,6 +236,14 @@ function closePlayer() { $("#player-frame").src = "about:blank"; if ($("#player"
 
 /* ---------- events ---------- */
 document.addEventListener("click", (e) => {
+  const ver = e.target.closest("[data-version]");
+  if (ver) {                              // version switch inside a summary: don't toggle the details
+    e.preventDefault();
+    const [name, i] = ver.dataset.version.split("|");
+    versionChoice.set(name, +i);
+    render();
+    return;
+  }
   const chipEl = e.target.closest("a.chip[data-unit]");
   if (chipEl) { pendingUnit = chipEl.dataset.unit; openUnits.add(pendingUnit); return; }   // the href switches level
   const p = e.target.closest("[data-play]");

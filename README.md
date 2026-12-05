@@ -52,7 +52,8 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
 - **Map**: every unit on a grid of themes (Tactics, Pawn Structures, Endgames…) × levels, with progress, to
   follow how a theme develops across levels; click a unit to open it. Themes are set per unit in
   `curation/paths.toml`, and the build report compares them with ChessFactor's official topic mix.
-- Topic tracks (openings, endgames, visualization…) and search across all lessons
+- Topic tracks: openings as a tree by first move (1.e4 / 1.d4 / 1.c4 / gambits & traps, with 3D/2D versions
+  side by side), plus strategy, tactics, endgames, visualization…; and search across all lessons
 
 ## Notes on the reconstruction
 

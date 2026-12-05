@@ -106,12 +106,36 @@ def main():
             cat = "Livestreams"
         topics.append({"id": p["id"], "title": p["title"], "category": cat, "videos": p["videos"]})
 
+    # Opening tree (Topics view): every opening playlist must be placed exactly once.
+    opening_tree, placed_pl = [], []
+    for g in cur.get("opening_group", []):
+        lines = []
+        for line in g["line"]:
+            versions = []
+            for pid in line["playlists"]:
+                if pid not in playlists:
+                    problems.append(f"opening tree: unknown playlist {pid} ({line['name']})")
+                    continue
+                fmt = re.search(r"(?<![A-Za-z0-9])([23]D)(?![A-Za-z0-9])", playlists[pid]["title"])
+                label = fmt.group(1) if fmt else ("Original" if len(line["playlists"]) > 1 else "")
+                versions.append({"playlist": pid, "label": label})
+                placed_pl.append(pid)
+            lines.append({"name": line["name"], "versions": versions})
+        opening_tree.append({"first": g["first"], "name": g["name"], "lines": lines})
+    for t in topics:
+        if t["category"] == "Openings" and t["id"] not in placed_pl:
+            problems.append(f"opening tree: playlist not placed: {t['title']}")
+    for pid, n in Counter(placed_pl).items():
+        if n > 1:
+            problems.append(f"opening tree: playlist placed {n} times: {pid}")
+
     referenced = {v for lo in levels_out for u in lo["units"] for v in u["videos"]} | {v for t in topics for v in t["videos"]}
     out = {
         "source": "https://www.youtube.com/@Chessfactor",
         "themes": [{"key": t["key"], "name": t["name"]} for t in cur.get("theme", [])],
         "levels": levels_out,
         "topics": topics,
+        "opening_tree": opening_tree,
         "videos": {vid: videos[vid] for vid in sorted(referenced)},
         "unlisted_in_playlists": sorted(set(videos) - referenced),
     }

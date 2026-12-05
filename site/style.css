@@ -143,3 +143,19 @@ main.wrap.wide { max-width: 1240px; }
   .top { position: static; }          /* the header would take half the screen */
   .map { grid-template-columns: 112px repeat(var(--cols), minmax(140px, 1fr)); min-width: calc(112px + var(--cols) * 140px); }
 }
+
+/* ---------- opening tree (Topics) ---------- */
+.otree { display: flex; flex-direction: column; gap: 18px; margin-bottom: 8px; }
+.otree-root { display: grid; grid-template-columns: 64px 1fr; gap: 0 12px; }
+.otree-move { font-weight: 700; font-size: 1.1rem; color: var(--accent); padding-top: 4px; text-align: right; }
+.otree-groups { border-left: 2px solid var(--line); padding-left: 18px; display: flex; flex-direction: column; gap: 12px; }
+.otree-group { position: relative; }
+.otree-group::before { content: ""; position: absolute; left: -18px; top: 11px; width: 12px; border-top: 2px solid var(--line); }
+.otree-group h4 { margin: 0 0 8px; font-size: .9rem; color: var(--muted); font-weight: 600; }
+.versions { display: inline-flex; gap: 2px; margin-left: 8px; vertical-align: middle; }
+.versions button { font-size: .7rem; padding: 0 8px; border-radius: 999px; background: transparent; color: var(--accent); }
+.versions button.on { background: var(--accent); color: var(--accent-ink); }
+@media (max-width: 600px) {
+  .otree-root { grid-template-columns: 1fr; }
+  .otree-move { text-align: left; padding: 0 0 6px; }
+}
