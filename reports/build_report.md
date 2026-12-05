@@ -5,8 +5,8 @@
 | Elementary | 0 / 2 / 0 | 2 | 4.7 h (4.75 h = 99%) | 16 | 16/16 | 0 |
 | Beginner | 10 / 0 / 2 | 10 | 18.2 h (18.5 h = 99%) | 72 | 55/55 | 17 |
 | Improver | 5 / 7 / 1 | 15 | 13.1 h (28.4 h = 46%) | 48 | 46/46 | 2 |
-| Intermediate | 2 / 9 / 0 | 15 | 15.4 h (34 h = 45%) | 51 | 37/37 | 14 |
-| Advanced | 2 / 7 / 1 | 15 | 13.9 h (27.5 h = 51%) | 48 | 34/34 | 14 |
+| Intermediate | 2 / 11 / 0 | 15 | 17.9 h (34 h = 53%) | 59 | 37/37 | 22 |
+| Advanced | 2 / 8 / 1 | 15 | 15.5 h (27.5 h = 56%) | 54 | 34/34 | 20 |
 
 Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024).
 
@@ -15,13 +15,13 @@ Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ vi
 | Theme | Elementary | Beginner | Improver | Intermediate | Advanced |
 |---|---|---|---|---|---|
 | Foundations | 1 |  |  |  |  |
-| Tactics | 2 | 1, 2, 8, 10 | 1, 5 |  | 5 |
+| Tactics | 2 | 1, 2, 8, 10 | 1, 5 |  | 7 |
 | Attack & Defense |  | 7 | 3 | 2, 7 |  |
 | Openings & Development |  | 3, 5 |  | 9 |  |
-| Piece Play |  | 6 | 6, 7 | 5, 10 | 2 |
-| Pawn Structures |  |  | 9, 10 | 4 | 1, 3, 4, 6, 9 |
-| Strategy & Planning |  | 4 | 2, 8, 12, 13 | 3, 8, 11 |  |
-| Endgames |  | 9 | 4 | 1, 6 | 7, 8 |
+| Piece Play |  | 6 | 6, 7 | 5, 12 | 2 |
+| Pawn Structures |  |  | 9, 10 | 4, 10 | 1, 4, 5, 6, 9 |
+| Strategy & Planning |  | 4 | 2, 8, 12, 13 | 3, 8, 11, 13 | 3 |
+| Endgames |  | 9 | 4 | 1, 6 | 8, 10 |
 
 Share of path hours per official category, ours (official):
 
@@ -30,8 +30,8 @@ Share of path hours per official category, ours (official):
 | Elementary | 49% (33%) | 51% (52%) | 0% (10%) | 0% (0%) | 0% (5%) |
 | Beginner | 12% (32%) | 49% (51%) | 24% (6%) | 10% (8%) | 5% (3%) |
 | Improver | 40% (27%) | 23% (38%) | 0% (0%) | 31% (24%) | 7% (11%) |
-| Intermediate | 27% (27%) | 31% (26%) | 7% (0%) | 21% (35%) | 14% (12%) |
-| Advanced | 0% (22%) | 12% (20%) | 0% (5%) | 72% (29%) | 16% (24%) |
+| Intermediate | 28% (27%) | 27% (26%) | 6% (0%) | 27% (35%) | 12% (12%) |
+| Advanced | 10% (22%) | 11% (20%) | 0% (5%) | 64% (29%) | 15% (24%) |
 
 Topic tracks: 38 playlists, categories: Openings (15), Strategy & Thinking (11), Tactics & Checkmates (4), Visualization & Calculation (4), Endgames (3), Livestreams (1)
 Catalog: 532 videos; 14 are in no path and no playlist.
@@ -303,10 +303,11 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 
 ### Unit 5 (guessed number): The Bishop Pair — *inferred*
 
-1. [The Advantage of the Bishop Pair - How to exploit this effectively | Intermediate | IM Alex Astaneh](https://youtu.be/PaSbzqI5Yko)
-2. [Power of the Bishop Pair - Restricting the Opponents Mobility | Intermediate Level | IM Alex Astaneh](https://youtu.be/EofHh4cNFRE)
-3. [How the Bishop Pair can decide the Game | Chess Middlegame Strategy](https://youtu.be/L9USYS0sles)
-4. [The ineffective Bishop Pair | Positional Play | GM Sam Shankland](https://youtu.be/9TKtJNUMztI)
+1. [Unfolding the Full Potential of the Bishop Pair | Positional Play | GM Sam Shankland](https://youtu.be/JSnLAaNcsbU)
+2. [The Advantage of the Bishop Pair - How to exploit this effectively | Intermediate | IM Alex Astaneh](https://youtu.be/PaSbzqI5Yko)
+3. [Power of the Bishop Pair - Restricting the Opponents Mobility | Intermediate Level | IM Alex Astaneh](https://youtu.be/EofHh4cNFRE)
+4. [How the Bishop Pair can decide the Game | Chess Middlegame Strategy](https://youtu.be/L9USYS0sles)
+5. [The ineffective Bishop Pair | Positional Play | GM Sam Shankland](https://youtu.be/9TKtJNUMztI)
 
 ### Unit 6 (guessed number): Bishop Endgames — *inferred*
 
@@ -341,13 +342,28 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 3. [How to use Lead in Development for your Advantage | Part 2 | Chess Strategy | GM Sam Shankland](https://youtu.be/zY6lTSyHhgA)
 4. [Crushing the Opponent with Lead in Development | Chess Strategy | GM Sam Shankland](https://youtu.be/b1Gcg0Ua_Mk)
 
-### Unit 10 (guessed number): Open Files — *inferred*
+### Unit 10 (guessed number): Blockade and Minority Attack — *inferred*
+> Unlisted on YouTube (uploaded 2020-12-19, no unit playlist). Found only in GM Sam Shankland's 'Advanced Strategy' playlist, after his Intermediate lessons on the Bishop Pair and Lead in Development: placed in Intermediate after those units, following the playlist order.
+
+1. [Blockade - Part I](https://youtu.be/pScE5CH-QJ0)
+2. [Blockade - Part II](https://youtu.be/SIYbjlVL_EI)
+3. [Minority Attack - Part I](https://youtu.be/VOiM1c2H_e8)
+4. [Minority Attack - Part II](https://youtu.be/velN2LHtBVY)
+
+### Unit 11 (guessed number): The Weakest Piece and Opposite-Colored Bishops — *inferred*
+> Unlisted on YouTube (uploaded 2020-12-19, no unit playlist). Found only in GM Sam Shankland's 'Advanced Strategy' playlist, after 'Blockade' and 'Minority Attack': placed after that unit, following the playlist order.
+
+1. [Principle of the Weakest Piece](https://youtu.be/zL_QjbRN-7w)
+2. [Superior Opposite Colored Bishops - Part I](https://youtu.be/j8t368DU_7I)
+3. [Superior Opposite Colored Bishops - Part II](https://youtu.be/dlJ7Ri0fHv8)
+
+### Unit 12 (guessed number): Open Files — *inferred*
 
 1. [Understanding the importance of Open- & Semi-Open Files | Chess Masterclass | IM Alex Astaneh](https://youtu.be/dRhK33nr5ok)
 2. [When is the right Moment to create an Open File | Chess Masterclass | IM Alex Astaneh](https://youtu.be/SNlgM5k4srQ)
 3. [How to take Control over an Open File | Chess Masterclass | Mamedyarov vs Svidler](https://youtu.be/wRUtoUUtX-8)
 
-### Unit 11 (guessed number): Space Advantage — *inferred*
+### Unit 13 (guessed number): Space Advantage — *inferred*
 
 1. [How to play with Space Advantage | Part 1 | GM Alex Lenderman](https://youtu.be/eX0VWt3yVAY)
 2. [How to play with Space Advantage | Part 2 | GM Alex Lenderman](https://youtu.be/M4EsxpF7jlw)
@@ -371,7 +387,17 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [How to play with equal Minor Pieces | Positional Play | GM Sam Shankland](https://youtu.be/FbaW0F1UITI)
 5. [How to find out which is the superior Minor Piece | Positional Play | GM Sam Shankland](https://youtu.be/7ychSSEowbo)
 
-### Unit 3 (guessed number): Pawn Chains and Pawn Storms — *inferred*
+### Unit 3 (guessed number): Maneuvering and Space — *inferred*
+> Unlisted on YouTube (uploaded 2020-12-10, no unit playlist). Found only in GM Sam Shankland's 'Advanced Positional Play' playlist, right after his Advanced 'Bishop vs Knight' lessons: placed after that unit, following the playlist order.
+
+1. [Maneuvering - Part I](https://youtu.be/YBfrzBIAHv8)
+2. [Maneuvering - Part II](https://youtu.be/iRvNuhZLMNc)
+3. [Maneuvering - Part III](https://youtu.be/B-e1sjjCkos)
+4. [The Importance of Space - Part I](https://youtu.be/iU1NoMZD36w)
+5. [The Importance of Space - Part II](https://youtu.be/tIzEpJY4XhA)
+6. [The Importance of Space - Part III](https://youtu.be/59gJIV0R9kY)
+
+### Unit 4 (guessed number): Pawn Chains and Pawn Storms — *inferred*
 
 1. [Understanding Pawn Chains in the French Defense | Middlegame | Advanced Level | GM Alex Lenderman](https://youtu.be/6_togi2fgfU)
 2. [Meaning of the Pawn Chain in the French Defense | Middlegame | Advanced Level | GM Alex Lenderman](https://youtu.be/JGtvMx3RJS4)
@@ -379,19 +405,11 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [Pawn Storms in the Kings Indian Defense | Pawn Structures | Advanced Level | GM Alex Lenderman](https://youtu.be/BzTXK3dEILc)
 5. [Pawn Storms in the Sicilian Defense | Pawn Structures | Advanced Level | GM Alex Lenderman](https://youtu.be/uQgJdOoCvVc)
 
-### Unit 4 (guessed number): Pawn Levers — *inferred*
+### Unit 5 (guessed number): Pawn Levers — *inferred*
 
 1. [Understanding Pawn Levers - Strategic Planning | Chess Middlegame |Advanced Level |GM Alex Lenderman](https://youtu.be/oEO6LhFx0p8)
 2. [Disadvantages of Pawn Levers - Strategic Planning | Chess Middlegame | GM Alex Lenderman](https://youtu.be/pTaYHp59vtA)
 3. [Prophylaxis against Pawn Levers - Strategic Planning | Chess Middlegame | GM Alex Lenderman](https://youtu.be/fLpTz1fIAlg)
-
-### Unit 5 (guessed number): Sacrifices and Material Imbalances — *inferred*
-
-1. [When to sacrifice a Pawn? | Positional Sacrifice | Advanced Level | GM Arkadij Naiditsch](https://youtu.be/1znot5jv1Lw)
-2. [Starting a decisive Attack with a Pawn Sacrifice in the Opening | GM Arkadij Naiditsch](https://youtu.be/mWqBmxcOBOM)
-3. [Material Imbalances in the Gruenfeld Defense | GM Ivan Sokolov](https://youtu.be/5clSsdl8dB4)
-4. [A very risky Queen Sacrifice | Material Imbalances | GM Ivan Sokolov](https://youtu.be/jOdER9yAsug)
-5. [Very interesting exchange Sacrifice in the Nimzo-Indian Defense | Material Imbalances](https://youtu.be/hAbculqJpqk)
 
 ### Unit 6: Carlsbad Structure — *confirmed*
 
@@ -402,23 +420,21 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 5. [Winning Ideas and Strategies for Black in the Carlsbad Structure - Part 2 | GM Alex Lenderman](https://youtu.be/1hIfpEXXMyw)
 6. [Different Types of Carlsbad Structures | Pawn Structure | GM Alex Lenderman](https://youtu.be/0VO0ax3BO6I)
 
-### Unit 7 (guessed number): Endgame Strategy — *inferred*
+### Unit 7 (guessed number): Sacrifices and Material Imbalances — *inferred*
+
+1. [When to sacrifice a Pawn? | Positional Sacrifice | Advanced Level | GM Arkadij Naiditsch](https://youtu.be/1znot5jv1Lw)
+2. [Starting a decisive Attack with a Pawn Sacrifice in the Opening | GM Arkadij Naiditsch](https://youtu.be/mWqBmxcOBOM)
+3. [Material Imbalances in the Gruenfeld Defense | GM Ivan Sokolov](https://youtu.be/5clSsdl8dB4)
+4. [A very risky Queen Sacrifice | Material Imbalances | GM Ivan Sokolov](https://youtu.be/jOdER9yAsug)
+5. [Very interesting exchange Sacrifice in the Nimzo-Indian Defense | Material Imbalances](https://youtu.be/hAbculqJpqk)
+
+### Unit 8 (guessed number): Endgame Strategy — *inferred*
 
 1. [The Role of the active King in the Endgame | Endgame Strategy | Advanced Level | GM Sipke Ernst](https://youtu.be/3WNAV8ettuQ)
 2. [How the active King decides the Endgame | Endgame Strategy](https://youtu.be/gFbY7vztHkc)
 3. [Do not hurry in the Endgame | Endgame Strategy | Advanced Level | GM Sipke Ernst](https://youtu.be/l-IdRQ0O0jo)
 4. [The Principle of Two Weaknesses in the Endgame | Endgame Strategy | Advanced Level | GM Sipke Ernst](https://youtu.be/qM27JxB1tlY)
 5. [The Importance and Power of Space Advantage in the Endgame | Endgame Strategy | GM Sipke Ernst](https://youtu.be/QvFEuakb8xc)
-
-### Unit 8 (guessed number): Practical Rook Endgames — *inferred*
-> Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'.
-
-1. [Remember the Cheron Position in Rook and Pawn Endgames | Practical Rook Endgames | GM Alex Ipatov](https://youtu.be/ROHaSIps0ws)
-2. [Important Cheron Positions in Rook and Pawn Endgames | Practical Rook Endgames | GM Alex Ipatov](https://youtu.be/8b5ubMi75w0)
-3. [Attack both Flanks at the same Time! | Important Rook Endgame Principles | GM Alex Ipatov](https://youtu.be/sWSsS8eU2Pw)
-4. [Activate your King to win the Endgame | Important Rook Endgame Principles | Part 2 | GM Alex Ipatov](https://youtu.be/dltD8cXE54A)
-5. [Bring your Rook behind the passed Pawn | Important Rook Endgame Principles | Part 3 | GM Alex Ipatov](https://youtu.be/vqmP0Ry68AY)
-6. [Analyzing my best Rook Endgame! | Practical Rook and Pawn Endgames | GM Alex Ipatov](https://youtu.be/HFayM0nahLI)
 
 ### Unit 9: Chess Structures - The KID — *confirmed*
 
@@ -428,6 +444,16 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [How to play the Kings Indian Defense | KID Structure 2 - Black | Advanced Level | GM Mauricio Flores](https://youtu.be/DLt_l9BsDu4)
 5. [How to play the Kings Indian Defense | KID Structure 3 - White | Advanced Level | GM Mauricio Flores](https://youtu.be/jNGmSgoAQZc)
 6. [How to play the Kings Indian Defense | KID Structure 3 - Black | Advanced Level | GM Mauricio Flores](https://youtu.be/IlzJvoyms9E)
+
+### Unit 10 (guessed number): Practical Rook Endgames — *inferred*
+> Last 6 videos of 'Practical Rook Endgames by GM Alex Ipatov'.
+
+1. [Remember the Cheron Position in Rook and Pawn Endgames | Practical Rook Endgames | GM Alex Ipatov](https://youtu.be/ROHaSIps0ws)
+2. [Important Cheron Positions in Rook and Pawn Endgames | Practical Rook Endgames | GM Alex Ipatov](https://youtu.be/8b5ubMi75w0)
+3. [Attack both Flanks at the same Time! | Important Rook Endgame Principles | GM Alex Ipatov](https://youtu.be/sWSsS8eU2Pw)
+4. [Activate your King to win the Endgame | Important Rook Endgame Principles | Part 2 | GM Alex Ipatov](https://youtu.be/dltD8cXE54A)
+5. [Bring your Rook behind the passed Pawn | Important Rook Endgame Principles | Part 3 | GM Alex Ipatov](https://youtu.be/vqmP0Ry68AY)
+6. [Analyzing my best Rook Endgame! | Practical Rook and Pawn Endgames | GM Alex Ipatov](https://youtu.be/HFayM0nahLI)
 
 ### Extra: Extra lessons — *unplaced*
 

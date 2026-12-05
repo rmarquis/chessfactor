@@ -413,6 +413,7 @@ official = { units = 15, hours = 34, exercises = 670, composition = { strategy =
   theme = "piece-play"
   status = "inferred"
   videos = [
+    "JSnLAaNcsbU", # Unfolding the Full Potential of the Bishop Pair (Shankland; in no level playlist, found in his 'Advanced Strategy' playlist)
     "PaSbzqI5Yko", # The Advantage of the Bishop Pair
     "EofHh4cNFRE", # Power of the Bishop Pair - Restricting Mobility
     "L9USYS0sles", # How the Bishop Pair can decide the Game
@@ -462,6 +463,33 @@ official = { units = 15, hours = 34, exercises = 670, composition = { strategy =
 
   [[level.unit]]
   guessed_number = 10
+  title = "Blockade and Minority Attack"
+  theme = "pawn-structures"
+  also = ["strategy"]
+  status = "inferred"
+  note = "Unlisted on YouTube (uploaded 2020-12-19, no unit playlist). Found only in GM Sam Shankland's 'Advanced Strategy' playlist, after his Intermediate lessons on the Bishop Pair and Lead in Development: placed in Intermediate after those units, following the playlist order."
+  videos = [
+    "pScE5CH-QJ0", # Blockade - Part I
+    "SIYbjlVL_EI", # Blockade - Part II
+    "VOiM1c2H_e8", # Minority Attack - Part I
+    "velN2LHtBVY", # Minority Attack - Part II
+  ]
+
+  [[level.unit]]
+  guessed_number = 11
+  title = "The Weakest Piece and Opposite-Colored Bishops"
+  theme = "strategy"
+  also = ["piece-play"]
+  status = "inferred"
+  note = "Unlisted on YouTube (uploaded 2020-12-19, no unit playlist). Found only in GM Sam Shankland's 'Advanced Strategy' playlist, after 'Blockade' and 'Minority Attack': placed after that unit, following the playlist order."
+  videos = [
+    "zL_QjbRN-7w", # Principle of the Weakest Piece
+    "j8t368DU_7I", # Superior Opposite Colored Bishops - Part I
+    "dlJ7Ri0fHv8", # Superior Opposite Colored Bishops - Part II
+  ]
+
+  [[level.unit]]
+  guessed_number = 12
   title = "Open Files"
   theme = "piece-play"
   status = "inferred"
@@ -472,7 +500,7 @@ official = { units = 15, hours = 34, exercises = 670, composition = { strategy =
   ]
 
   [[level.unit]]
-  guessed_number = 11
+  guessed_number = 13
   title = "Space Advantage"
   theme = "strategy"
   status = "inferred"
@@ -517,6 +545,22 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
 
   [[level.unit]]
   guessed_number = 3
+  title = "Maneuvering and Space"
+  theme = "strategy"
+  also = ["piece-play"]
+  status = "inferred"
+  note = "Unlisted on YouTube (uploaded 2020-12-10, no unit playlist). Found only in GM Sam Shankland's 'Advanced Positional Play' playlist, right after his Advanced 'Bishop vs Knight' lessons: placed after that unit, following the playlist order."
+  videos = [
+    "YBfrzBIAHv8", # Maneuvering - Part I
+    "iRvNuhZLMNc", # Maneuvering - Part II
+    "B-e1sjjCkos", # Maneuvering - Part III
+    "iU1NoMZD36w", # The Importance of Space - Part I
+    "tIzEpJY4XhA", # The Importance of Space - Part II
+    "59gJIV0R9kY", # The Importance of Space - Part III
+  ]
+
+  [[level.unit]]
+  guessed_number = 4
   title = "Pawn Chains and Pawn Storms"
   theme = "pawn-structures"
   also = ["attack-defense"]
@@ -530,7 +574,7 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   ]
 
   [[level.unit]]
-  guessed_number = 4
+  guessed_number = 5
   title = "Pawn Levers"
   theme = "pawn-structures"
   also = ["strategy"]
@@ -542,7 +586,15 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   ]
 
   [[level.unit]]
-  guessed_number = 5
+  number = 6
+  title = "Carlsbad Structure"
+  theme = "pawn-structures"
+  also = ["openings"]
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54"
+
+  [[level.unit]]
+  guessed_number = 7
   title = "Sacrifices and Material Imbalances"
   theme = "tactics"
   also = ["strategy"]
@@ -556,15 +608,7 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   ]
 
   [[level.unit]]
-  number = 6
-  title = "Carlsbad Structure"
-  theme = "pawn-structures"
-  also = ["openings"]
-  status = "confirmed"
-  playlist = "PL9RQPxG_e-LmZ0evS5olTsngtyuz0hP54"
-
-  [[level.unit]]
-  guessed_number = 7
+  guessed_number = 8
   title = "Endgame Strategy"
   theme = "endgames"
   also = ["strategy"]
@@ -578,7 +622,15 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   ]
 
   [[level.unit]]
-  guessed_number = 8
+  number = 9
+  title = "Chess Structures - The KID"
+  theme = "pawn-structures"
+  also = ["openings"]
+  status = "confirmed"
+  playlist = "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR"
+
+  [[level.unit]]
+  guessed_number = 10
   title = "Practical Rook Endgames"
   theme = "endgames"
   status = "inferred"
@@ -591,14 +643,6 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
     "vqmP0Ry68AY", # Rook behind the passed Pawn (Part 3)
     "HFayM0nahLI", # Analyzing my best Rook Endgame
   ]
-
-  [[level.unit]]
-  number = 9
-  title = "Chess Structures - The KID"
-  theme = "pawn-structures"
-  also = ["openings"]
-  status = "confirmed"
-  playlist = "PL9RQPxG_e-Ln01GHhXyVfopOKZxrXd-TR"
 
   [[level.unit]]
   title = "Extra lessons"

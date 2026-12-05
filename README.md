@@ -11,8 +11,8 @@ The official sizes below come from the archived chessfactor.com/explore/ page (u
 | Elementary   | up to 1000 | 2              | 4.75 h         | 4.7 h — complete                |
 | Beginner     | 1000+      | 10             | 18.5 h         | 18.2 h — complete               |
 | Improver     | 1200+      | 15             | 28.4 h         | 13.1 h (46%)                    |
-| Intermediate | 1400+      | 15             | 34 h           | 15.4 h (45%)                    |
-| Advanced     | 1600+      | 15             | 27.5 h         | 13.9 h (51%)                    |
+| Intermediate | 1400+      | 15             | 34 h           | 17.9 h (53%)                    |
+| Advanced     | 1600+      | 15             | 27.5 h         | 15.5 h (56%)                    |
 
 The paths also had 200-830 interactive exercises each; those were not archived and are lost.
 
@@ -87,6 +87,17 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
   Advanced 6, 9). All other units are inferred: they get a `guessed_number` that fills the gaps
   between official numbers in a best-guess order. Improver, Intermediate and Advanced had 15 units each,
   so several unit numbers have no candidate on YouTube.
+- The order of inferred units is a guess. Public release order does not reliably follow unit numbers
+  (Beginner, all official, was released as units 2, 1, 4, 3, 6, 9, 8, 10, 5, 7; Improver's official
+  units came out as 8, 13, 12, 7, 5), so it is only a weak hint.
+- ChessFactor first uploaded some unit videos **unlisted** (December 2020, before the public release),
+  with bare titles such as "Maneuvering - Part I". Some sit in official unit playlists (all of Beginner
+  unit 2); 13 others appear only in two playlists of GM Sam Shankland. Those became three units
+  (Advanced "Maneuvering and Space", Intermediate "Blockade and Minority Attack" and "The Weakest Piece
+  and Opposite-Colored Bishops"), each placed right after the unit that precedes it in his playlist.
+- The missing hours are video, not exercises: Beginner's official 18.5 h match its 10 official unit
+  playlists (18.2 h) although it also had 600 exercises. The rest of the missing video was never
+  published on YouTube, or is unlisted and unreachable without the original site.
 
 ## Disclaimer
 
