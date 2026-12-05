@@ -57,7 +57,9 @@ function unitBlock(key, head, badge, note, ids, nextId) {
   </details>`;
 }
 
-const BADGE = { confirmed: "Official unit", inferred: "Reconstructed", unplaced: "Extra" };
+// Units are numbered 1..n per level in the learning views (`seq`, set on load). Where a unit comes from
+// (an official playlist, or our reconstruction) and its original number are shown on the About page only.
+const STATUS = { confirmed: "Official unit", inferred: "Reconstructed", unplaced: "Extra" };
 
 function renderLevel(level) {
   const all = level.units.flatMap((u) => u.videos);
@@ -65,10 +67,9 @@ function renderLevel(level) {
   const done = countWatched(all);
   let n = 0;
   const units = level.units.map((u, i) => {
-    const num = u.status === "unplaced" ? "Extra" : `Unit ${u.number ?? u.guessed_number ?? "?"}`;
+    const num = u.status === "unplaced" ? "Extra" : `Unit ${u.seq}`;
     if (u.status !== "unplaced") n++;
-    const badge = `<span class="badge ${u.status}">${BADGE[u.status]}</span>`;
-    return unitBlock(`${level.key}:${i}`, { num, title: u.title }, badge, u.note, u.videos, nextId);
+    return unitBlock(`${level.key}:${i}`, { num, title: u.title }, "", "", u.videos, nextId);
   }).join("");
   return `<div class="level-head">
       <h2>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
@@ -78,18 +79,7 @@ function renderLevel(level) {
       ${nextId ? `<button data-play="${esc(nextId)}" data-continue>${done ? "Continue" : "Start"}</button>` : "<strong>Level complete 🎉</strong>"}
     </div>
     <div class="bar level-bar"><span style="width:${pct(done, all.length)}%"></span></div>
-    ${officialNote(level, n)}
     ${units}`;
-}
-
-function officialNote(level, n) {
-  const off = level.official;
-  if (!off) return "";
-  const share = Math.round((100 * level.path_hours) / off.hours);
-  const complete = share >= 95 && n >= off.units;
-  return `<p class="official">The original path had <strong>${off.units} units</strong> and <strong>${off.hours} h</strong> of video
-    (plus ${off.exercises} interactive exercises, now lost).
-    ${complete ? "All of it is available on YouTube." : `About <strong>${share}%</strong> of that video is available on YouTube; the rest was never published there.`}</p>`;
 }
 
 function renderTopics() {
@@ -194,7 +184,7 @@ function metroLayout(z = zoomOf()) {
   const bands = DATA.levels.map((l, li) => {
     const x0 = (M.PAD + col * M.COL + li * M.GAP) * z;
     const units = l.units.map((u, i) => ({ u, i })).filter(({ u }) => themeIdx.has(u.theme));
-    const order = (u) => (u.status === "unplaced" ? 1e3 : u.number ?? u.guessed_number ?? 999);
+    const order = (u) => (u.status === "unplaced" ? 1e3 : u.seq);
     units.sort((a, b) => order(a.u) - order(b.u));
     for (const { u, i } of units) {
       stations.push({ key: `${l.key}:${i}`, level: l, u, theme: u.theme, row: themeIdx.get(u.theme),
@@ -247,7 +237,7 @@ function wrapLabel(text, max = 15, lines = 3) {
   }
   return out;
 }
-const unitNum = (u) => (u.status === "unplaced" ? "+" : u.number != null ? `${u.number}` : `~${u.guessed_number}`);
+const unitNum = (u) => (u.status === "unplaced" ? "+" : `${u.seq}`);
 
 function renderMetro() {
   const L = metroLayout();
@@ -278,10 +268,10 @@ function renderMetro() {
   }).join("");
   const stations = L.stations.map((s) => {
     const r = s.extra ? M.R - 4 : M.R;
-    const cls = ["st", s.extra && "extra", s.u.status === "inferred" && "guess", s.done === s.total && "complete",
+    const cls = ["st", s.extra && "extra", s.done === s.total && "complete",
       s.key === mapState.selected && "sel", next === s && "next"].filter(Boolean).join(" ");
     const label = wrapLabel(s.u.title, 16, 2).map((ln, k) => `<tspan x="${s.x}" dy="${k ? 13 : 0}">${esc(ln)}</tspan>`).join("");
-    const what = s.extra ? "Extra lessons" : `Unit ${unitNum(s.u).replace("~", "")}${s.u.status === "inferred" ? " (reconstructed)" : ""}`;
+    const what = s.extra ? "Extra lessons" : `Unit ${s.u.seq}`;
     return `<g class="${cls}" data-st="${esc(s.key)}" data-theme="${s.theme}" style="--c:${color(s.theme)}" tabindex="0" role="button"
         aria-label="${esc(`${s.level.name}, ${what}: ${s.u.title}. ${s.done} of ${s.total} watched`)}">
       <title>${esc(`${s.level.name} · ${what}\n${s.u.title}\n${s.done}/${s.total} lessons watched · ${fmtHours(sumDur(s.u.videos))}`)}</title>
@@ -330,7 +320,7 @@ function metroFrame(L, next, far, canvas, extraLegend = "", overlay = "") {
         <button class="ghost" data-metro="in" aria-label="Zoom in">+</button></span>
     </div>
     <div class="metro-legend"><span><svg width="18" height="18"><circle cx="9" cy="9" r="6" class="lg-ring"/></svg>a ring segment per lesson, filled when watched</span>
-      <span><b>4</b> official unit · <b>~4</b> reconstructed · <b>+</b> extra lessons</span>
+      <span><b>4</b> unit number in its level · <b>+</b> extra lessons</span>
       <span><svg width="18" height="18"><circle cx="9" cy="9" r="7" class="lg-next"/></svg>next up</span>
       ${extraLegend}
       <span>Click a line name to follow it · drag to pan · Ctrl+wheel to zoom</span></div>
@@ -498,12 +488,12 @@ function renderCity() {
   }).join("");
   const stations = L.stations.map((s) => {
     const ix = s.lines.length > 1, r = s.extra ? CITY.R - 4 : CITY.R;
-    const cls = ["st", ix && "ix", s.extra && "extra", s.u.status === "inferred" && "guess", s.done === s.total && "complete",
+    const cls = ["st", ix && "ix", s.extra && "extra", s.done === s.total && "complete",
       s.key === mapState.selected && "sel", next === s && "next"].filter(Boolean).join(" ");
     const lb = s.label, anchor = { e: "start", ne: "start", se: "start", w: "end", nw: "end", sw: "end" }[lb.side] || "middle";
     const lx = anchor === "start" ? lb.x0 + 2 : anchor === "end" ? lb.x1 - 2 : (lb.x0 + lb.x1) / 2;
     const label = lb.lines.map((ln, k) => `<tspan x="${lx}" dy="${k ? 13 : 0}">${esc(ln)}</tspan>`).join("");
-    const what = s.extra ? "Extra lessons" : `Unit ${unitNum(s.u).replace("~", "")}${s.u.status === "inferred" ? " (reconstructed)" : ""}`;
+    const what = s.extra ? "Extra lessons" : `Unit ${s.u.seq}`;
     const names = s.lines.map((k) => DATA.themes[tIdx.get(k)].name).join(" & ");
     return `<g class="${cls}" data-st="${esc(s.key)}" data-theme="${s.lines.join(" ")}" style="--c:${color(s.theme)}" tabindex="0" role="button"
         aria-label="${esc(`${s.level.name}, ${what}: ${s.u.title}. ${names}. ${s.done} of ${s.total} watched`)}">
@@ -538,14 +528,14 @@ function metroPanel(s, L) {
     ? `<button class="nav" data-st="${esc(x.key)}"><small>${dir === -1 ? "← " : ""}${esc(label)}${dir === 1 ? " →" : ""}</small>${esc(x.u.title)}<em>${esc(x.level.name)}</em></button>`
     : `<span class="nav none"></span>`;
   const nextId = s.u.videos.find((id) => !watched.has(id));
-  const what = s.extra ? "Extra lessons" : `Unit ${unitNum(s.u).replace("~", "")}`;
+  const what = s.extra ? "Extra lessons" : `Unit ${s.u.seq}`;
   return `<aside class="metro-panel" style="--c:var(--t${DATA.themes.indexOf(theme) + 1})" aria-label="Unit details">
     <div class="mp-head">
       <span class="mp-theme">${s.lines.map((k) => `<span class="swatch" style="--c:${tcolor(k)}"></span>`).join("")}
         ${s.lines.length > 1 ? `Interchange · ${s.lines.map((k) => esc(tname(k))).join(" & ")}` : `${esc(theme.name)} line`}</span>
       <button class="icon" data-metro="close" aria-label="Close">✕</button>
     </div>
-    <div class="mp-kicker">${esc(s.level.name)} · ${esc(what)}<span class="badge ${s.u.status}">${BADGE[s.u.status]}</span></div>
+    <div class="mp-kicker">${esc(s.level.name)} · ${esc(what)}</div>
     <h3>${esc(s.u.title)}</h3>
     <div class="mp-stats">${s.done}/${s.total} watched · ${fmtHours(sumDur(s.u.videos))}</div>
     <div class="bar"><span style="width:${pct(s.done, s.total)}%"></span></div>
@@ -553,7 +543,6 @@ function metroPanel(s, L) {
       ${nextId ? `<button data-play="${esc(nextId)}" data-queue="${esc(s.u.videos.join(","))}">${s.done ? "Continue" : "Start"}</button>` : "<strong>Unit complete ✓</strong>"}
       <a href="#${s.level.key}" data-goto-unit="${esc(s.key)}">Open in ${esc(s.level.name)}</a>
     </div>
-    ${s.u.note ? `<p class="unit-note">${esc(s.u.note)}</p>` : ""}
     <ol class="videos" data-queue="${esc(s.u.videos.join(","))}">${s.u.videos.map((id, i) => videoRow(id, i + 1, nextId)).join("")}</ol>
     <div class="mp-nav">${s.lines.map((k) => {
       const line = L.line(k), li = line.indexOf(s);
@@ -735,11 +724,11 @@ function renderGrid() {
   }));
   const chip = (lvl, { u, i }) => {
     const done = countWatched(u.videos), total = u.videos.length;
-    const num = u.status === "unplaced" ? "Extra" : `${u.number ?? u.guessed_number}`;
+    const num = u.status === "unplaced" ? "Extra" : `${u.seq}`;
     const cls = ["chip", u.status, done === total && "complete", done > 0 && done < total && "started",
       nextUnit.get(lvl.key) === i && "next"].filter(Boolean).join(" ");
     return `<a class="${cls}" href="#${lvl.key}" data-unit="${esc(`${lvl.key}:${i}`)}"
-        title="${esc(`${lvl.name} · ${u.status === "unplaced" ? "Extra" : "Unit " + num} · ${done}/${total} watched${u.status === "inferred" ? " · reconstructed" : ""}`)}">
+        title="${esc(`${lvl.name} · ${u.status === "unplaced" ? "Extra" : "Unit " + num} · ${done}/${total} watched`)}">
       <span class="chip-num">${esc(num)}</span><span class="chip-title">${esc(u.title)}</span>
       <span class="bar"><span style="width:${pct(done, total)}%"></span></span></a>`;
   };
@@ -749,7 +738,7 @@ function renderGrid() {
       levels.map((l) => `<div class="map-cell">${cellUnits(l, t.key).map((x) => chip(l, x)).join("")}</div>`).join("");
   }).join("");
   return `<div class="map-legend"><span class="chip next">Next up</span><span class="chip started">Started</span>
-      <span class="chip complete">Complete</span><span class="chip inferred">Reconstructed</span><span class="chip unplaced">Extra</span></div>
+      <span class="chip complete">Complete</span><span class="chip unplaced">Extra</span></div>
     <div class="map-scroll"><div class="map" style="--cols:${levels.length}">
       <div class="map-corner"></div>
       ${levels.map((l) => `<a class="map-level" href="#${l.key}">${esc(l.name)}<small>${esc(l.rating)}</small></a>`).join("")}
@@ -757,9 +746,51 @@ function renderGrid() {
     </div></div>`;
 }
 
+/* ---------- about: how the courses were rebuilt (the archive view) ---------- */
+function renderAbout() {
+  const plUrl = (id) => `https://www.youtube.com/playlist?list=${encodeURIComponent(id)}`;
+  const sizes = DATA.levels.map((l) => {
+    const off = l.official, n = l.units.filter((u) => u.status !== "unplaced").length;
+    const share = off ? Math.round((100 * l.path_hours) / off.hours) : null;
+    return `<tr><th scope="row">${esc(l.name)}</th><td>${esc(l.rating)}</td><td>${off ? off.units : "–"}</td><td>${off ? `${off.hours} h` : "–"}</td>
+      <td>${off ? off.exercises : "–"}</td><td>${n}</td><td>${l.path_hours.toFixed(1)} h${share != null ? ` <small>(${Math.min(share, 100)}%)</small>` : ""}</td></tr>`;
+  }).join("");
+  const levels = DATA.levels.map((l) => `
+    <h3 class="cat">${esc(l.name)}${l.source_playlist ? ` <a class="pl" href="${plUrl(l.source_playlist)}" target="_blank" rel="noopener">level playlist</a>` : ""}</h3>
+    <div class="arch-scroll"><table class="arch"><thead><tr><th>Here</th><th>Original</th><th>Unit</th><th>Source</th><th>Lessons</th></tr></thead><tbody>
+    ${l.units.map((u) => `<tr>
+      <td>${u.status === "unplaced" ? "Extra" : u.seq}</td>
+      <td>${u.number != null ? `Unit ${u.number}` : u.guessed_number != null ? `<span title="our guess">~${u.guessed_number}</span>` : "–"}</td>
+      <td><strong>${esc(u.title)}</strong>${u.note ? `<small class="arch-note">${esc(u.note)}</small>` : ""}</td>
+      <td><span class="badge ${u.status}">${STATUS[u.status]}</span>${u.source_playlist ? ` <a href="${plUrl(u.source_playlist)}" target="_blank" rel="noopener">playlist</a>` : ""}</td>
+      <td>${u.videos.length} · ${fmtHours(sumDur(u.videos))}</td></tr>`).join("")}
+    </tbody></table></div>`).join("");
+  return `<div class="level-head"><h2>About</h2><span class="stats">How these courses were rebuilt</span></div>
+    <div class="about">
+      <p>ChessFactor organised its video lessons into learning paths by rating, each split into numbered units, with
+        interactive exercises in between. The site is no longer online, but most lessons are still free on
+        <a href="https://www.youtube.com/@Chessfactor" target="_blank" rel="noopener">its YouTube channel</a>.
+        This site rebuilds the paths from those videos.</p>
+      <p>Some units come straight from an official unit playlist, with ChessFactor's own content and order. The others
+        we <strong>reconstructed</strong>: the level playlists list lessons in release order, not in course order, so we
+        grouped them into units from their titles and series, and their order is our best guess. In the courses,
+        units are simply numbered 1, 2, 3… in each level; the tables below give their original (or guessed) numbers.
+        Not every lesson of the original paths was published on YouTube, and the exercises are lost.</p>
+      <p>The themes of the map, and which units count as interchanges between two themes, are our own tagging.
+        Sources, curation and code: <a href="https://github.com/rmarquis/chessfactor" target="_blank" rel="noopener">github.com/rmarquis/chessfactor</a>.</p>
+      <h3 class="cat">The original paths</h3>
+      <p class="arch-cap">As published on chessfactor.com (Wayback Machine snapshots, 2019–2024), and what is on YouTube today.</p>
+      <div class="arch-scroll"><table class="arch"><thead><tr><th>Path</th><th>Rating</th><th>Units</th><th>Video</th><th>Exercises</th>
+        <th>Units here</th><th>Video here</th></tr></thead><tbody>${sizes}</tbody></table></div>
+      <p class="arch-cap"><span class="badge confirmed">Official unit</span> taken as-is from a ChessFactor unit playlist ·
+        <span class="badge inferred">Reconstructed</span> grouped by us · <span class="badge unplaced">Extra</span> level lessons that fit no unit</p>
+      ${levels}
+    </div>`;
+}
+
 function currentRoute() {
   const h = location.hash.slice(1);
-  return DATA.levels.some((l) => l.key === h) || h === "topics" || h === "map" ? h : DATA.levels[0].key;
+  return DATA.levels.some((l) => l.key === h) || h === "topics" || h === "map" || h === "about" ? h : DATA.levels[0].key;
 }
 
 function render() {
@@ -769,12 +800,13 @@ function render() {
     const ids = l.units.flatMap((u) => u.videos);
     return `<a href="#${l.key}" ${!q && route === l.key ? 'aria-current="page"' : ""}>${esc(l.name)}<small>${pct(countWatched(ids), ids.length)}%</small></a>`;
   }).join("") + `<a href="#map" ${!q && route === "map" ? 'aria-current="page"' : ""}>Map</a>`
-    + `<a href="#topics" ${!q && route === "topics" ? 'aria-current="page"' : ""}>Topics</a>`;
+    + `<a href="#topics" ${!q && route === "topics" ? 'aria-current="page"' : ""}>Topics</a>`
+    + `<a href="#about" ${!q && route === "about" ? 'aria-current="page"' : ""}>About</a>`;
   $("#progress-count").textContent = `${watched.size} lessons watched`;
   const scroll = window.scrollY;
   metroBeforeRender();
   $("#view").classList.toggle("wide", !q && route === "map");
-  $("#view").innerHTML = q ? renderSearch(q) : route === "topics" ? renderTopics() : route === "map" ? renderMap()
+  $("#view").innerHTML = q ? renderSearch(q) : route === "topics" ? renderTopics() : route === "map" ? renderMap() : route === "about" ? renderAbout()
     : renderLevel(DATA.levels.find((l) => l.key === route));
   window.scrollTo(0, scroll);
   metroAfterRender();
@@ -884,7 +916,13 @@ window.addEventListener("hashchange", () => { $("#search").value = ""; window.sc
 
 fetch("data/paths.json")
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then((d) => { DATA = d; render(); })
+  .then((d) => {
+    for (const l of d.levels) {             // display numbers: 1..n per level, in curriculum order
+      let n = 0;
+      for (const u of l.units) if (u.status !== "unplaced") u.seq = ++n;
+    }
+    DATA = d; render();
+  })
   .catch((err) => {
     $("#view").innerHTML = `<p class="empty">Could not load data/paths.json (${esc(err.message)}).
       Serve this folder over HTTP, e.g. <code>uv run python -m http.server -d site</code>.</p>`;

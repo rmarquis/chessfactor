@@ -53,7 +53,9 @@ uv run --no-project python -m http.server 8000 -d site   # view the site at http
 `site/` is a static page (no build step, no dependencies) that can be hosted as-is, e.g. on GitHub Pages.
 It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTube embeds do not play from `file://`.
 
-- One tab per level, with units as collapsible cards, badged *Official unit*, *Reconstructed* or *Extra*
+- One tab per level, with units as collapsible cards numbered 1…n in each level, plus *Extra* units (bonus
+  lessons outside the main path). Whether a unit is official or reconstructed is not shown in the courses
+  or maps, only on the **About** page.
 - Embedded player with "Mark watched & next"; watched lessons are saved in the browser (`localStorage`)
 - Per-unit and per-level progress, plus a *Continue* button that opens the next unwatched lesson
 - **Map**, three views of the same graph, where each theme (Tactics, Pawn Structures, Endgames…) is a coloured line
@@ -68,6 +70,8 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
   panel with its lessons, a Continue button, and the stations before/after it on each of its lines and in study
   order (←/→). Line names isolate a line; drag to pan, Ctrl+wheel or the buttons to zoom; "Where am I?" jumps to
   the next unit.
+- **About**: how the courses were rebuilt, the original path sizes vs what is on YouTube, and every unit with its
+  source (official unit playlist, reconstructed or extra), its original or guessed number, and curation notes
 - Topic tracks: openings as a tree by first move (1.e4 / 1.d4 / 1.c4 / gambits & traps, with 3D/2D versions
   side by side), plus strategy, tactics, endgames, visualization…; and search across all lessons
 

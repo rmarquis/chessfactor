@@ -103,8 +103,6 @@ dialog#player::backdrop { background: rgba(0,0,0,.7); }
   ol.videos li { grid-template-columns: 28px 1fr auto; }
   .idx { display: none; }
 }
-.official { margin: -8px 0 18px; color: var(--muted); font-size: .9rem; }
-.official strong { color: var(--ink); font-weight: 600; }
 
 /* ---------- map: themes x levels ---------- */
 .map-link { font-size: .85rem; }
@@ -129,7 +127,6 @@ dialog#player::backdrop { background: rgba(0,0,0,.7); }
 .chip-num { font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
 .chip-title { overflow-wrap: anywhere; }
 .chip .bar { grid-column: 1 / 3; height: 3px; margin-top: 4px; }
-.chip.inferred { border-style: dashed; }
 .chip.unplaced { opacity: .6; }
 .chip.started { border-color: var(--accent); }
 .chip.complete { background: var(--accent-soft); border-color: var(--accent); }
@@ -225,8 +222,6 @@ main.wrap.wide { max-width: 1240px; }
 .st.complete .disc { fill: var(--c); }
 .st.complete .num { fill: var(--card); }
 .st .num { text-anchor: middle; font-size: 12px; font-weight: 700; fill: var(--ink); font-variant-numeric: tabular-nums; pointer-events: none; }
-.st.guess .num { font-weight: 500; font-style: italic; fill: var(--muted); }
-.st.guess.complete .num { fill: var(--card); }
 .st.extra .num { font-size: 13px; fill: var(--muted); }
 .st .lbl { text-anchor: middle; font-size: 11px; fill: var(--ink); pointer-events: none; }
 .st.extra .lbl { fill: var(--muted); }
@@ -300,3 +295,19 @@ kbd { font: inherit; font-size: .7rem; border: 1px solid var(--line); border-rad
 .city-lines .mrow.on { box-shadow: inset 0 0 0 2px var(--c); background: var(--card); }
 .mp-theme .swatch + .swatch { margin-left: -4px; }
 .mp-nav h4 .swatch { width: 12px; vertical-align: middle; }
+
+/* ---------- about ---------- */
+.about p { max-width: 70ch; }
+.about .badge { margin-left: 0; }
+.arch-scroll { overflow-x: auto; }
+table.arch { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  font-size: .88rem; margin-bottom: 8px; }
+table.arch th, table.arch td { text-align: left; padding: 7px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+table.arch thead th { border-top: none; color: var(--muted); font-weight: 600; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
+table.arch td:first-child, table.arch td:nth-child(2) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+table.arch td:nth-child(4) { white-space: nowrap; }
+table.arch td:last-child { white-space: nowrap; color: var(--muted); }
+table.arch small { color: var(--muted); }
+.arch-note { display: block; margin-top: 2px; }
+.arch-cap { color: var(--muted); font-size: .85rem; }
+h3.cat .pl { font-size: .8rem; text-transform: none; letter-spacing: 0; font-weight: 400; margin-left: 8px; }
