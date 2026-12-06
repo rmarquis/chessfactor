@@ -4,15 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chess Learning Paths</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
     <div class="wrap">
       <div class="top-row">
-        <div>
+        <div class="brand">
+          <!-- logo: a knight's move drawn as a metro route on a 3x3 board (same drawing as favicon.svg) -->
+          <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+            <clipPath id="logo-board"><rect x="1" y="1" width="30" height="30" rx="6"/></clipPath>
+            <g clip-path="url(#logo-board)"><rect x="1" y="1" width="30" height="30" fill="var(--card)"/>
+              <g fill="var(--line)"><rect x="1" y="1" width="10" height="10"/><rect x="21" y="1" width="10" height="10"/>
+                <rect x="11" y="11" width="10" height="10"/><rect x="1" y="21" width="10" height="10"/><rect x="21" y="21" width="10" height="10"/></g></g>
+            <rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="var(--line)"/>
+            <path d="M6 26 V10 L10 6 H16" fill="none" stroke="var(--accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="6" cy="26" r="3.4" fill="var(--card)" stroke="var(--accent)" stroke-width="2.2"/>
+            <circle cx="16" cy="6" r="3.4" fill="var(--card)" stroke="var(--accent)" stroke-width="2.2"/>
+          </svg>
           <h1>Chess Learning Paths</h1>
-          <p class="sub">The ChessFactor video curriculum, rebuilt from its free YouTube lessons.</p>
         </div>
         <div class="progress-menu">
           <button class="progress-btn" id="progress-btn" aria-expanded="false" aria-controls="progress-panel">
@@ -30,6 +41,7 @@
             <p id="progress-msg" role="status"></p>
           </div>
         </div>
+        <p class="sub">The ChessFactor video curriculum, rebuilt from its free YouTube lessons.</p>
       </div>
       <nav id="tabs" class="tabs" aria-label="Levels"></nav>
       <input id="search" type="search" placeholder="Search all lessons…" aria-label="Search all lessons">

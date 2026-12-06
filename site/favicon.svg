@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- the header logo (index.html), with the site's light and dark colours written out: a favicon can't read the page's CSS -->
+  <style>
+    .card { fill: #ffffff; } .sq { fill: #e3e1da; } .edge { stroke: #e3e1da; } .line { stroke: #2f6b4f; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #1f201e; } .sq { fill: #33342f; } .edge { stroke: #33342f; } .line { stroke: #6fbf95; }
+    }
+  </style>
+  <clipPath id="board"><rect x="1" y="1" width="30" height="30" rx="6"/></clipPath>
+  <g clip-path="url(#board)"><rect class="card" x="1" y="1" width="30" height="30"/>
+    <g class="sq"><rect x="1" y="1" width="10" height="10"/><rect x="21" y="1" width="10" height="10"/>
+      <rect x="11" y="11" width="10" height="10"/><rect x="1" y="21" width="10" height="10"/><rect x="21" y="21" width="10" height="10"/></g></g>
+  <rect class="edge" x="1" y="1" width="30" height="30" rx="6" fill="none"/>
+  <path class="line" d="M6 26 V10 L10 6 H16" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="card line" cx="6" cy="26" r="3.4" stroke-width="2.2"/>
+  <circle class="card line" cx="16" cy="6" r="3.4" stroke-width="2.2"/>
+</svg>
