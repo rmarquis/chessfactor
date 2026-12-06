@@ -684,6 +684,48 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
 "PL9RQPxG_e-LlGO4FHVMxvCi73oDp1NrpP" = "GM Sam Shankland"   # Advanced Positional Play
 "PL9RQPxG_e-Lma8xlOMgeaVj80oUb5MiDV" = "GM Sam Shankland"   # Advanced Strategy
 
-# Single lessons whose coach is clear from their series, though their own title names none.
+# Single lessons whose title names no coach, but whose series or YouTube description does.
 [coach_videos]
 "CH35UUydilY" = "IM Alex Astaneh"   # Weak Squares - Part II (Part I is his "Be aware of Weak Squares")
+# From the YouTube descriptions, which credit the coach (fetched 2026-12-06):
+"BZq7th4wPMg" = "IM Alex Astaneh"       # How to create Threats in Chess
+"UXuxyQdxmp0" = "IM Alex Astaneh"       # How to find the Threat that creates the biggest Problems for your Opponent
+"k7A2IE73tX8" = "IM Alex Astaneh"       # How to identify Threats in Chess
+"_VNtVAFlSwI" = "IM Alex Astaneh"       # A great Method to identify Threats in Chess
+"sABw7tJehZg" = "IM Alex Astaneh"       # How to convert an extra Pawn in the Endgame
+"gOFE9H5fKo4" = "IM Alex Astaneh"       # The 3 most important Endgame Principles in King and Pawn Endgames
+"mfSim0-kmfk" = "IM Alex Astaneh"       # Basic Endgame Principle - The Rule of the Square
+"UEeSu6FVYJ4" = "IM Kostya Kavutskiy"   # General Opening Guidelines for Beginners
+"AHxYF6Fsc9M" = "IM Alex Astaneh"       # How to optimize your Pieces
+"5w3WtMFwApQ" = "IM Alex Astaneh"       # How to optimize your Pieces
+"fbK-1iHOx30" = "IM Alex Astaneh"       # How to optimize your Pieces
+"KoClhMkqXcs" = "IM Alex Astaneh"       # How to optimize your Pieces
+"kFq2PmJAHRs" = "IM Kostya Kavutskiy"   # How to prevent your Opponent from Castling
+"s4gVs7NR63k" = "IM Alex Astaneh"       # This Method will help you to master passive Positions in Chess
+"RpVvAwMBucw" = "IM Alex Astaneh"       # Learn the SWAP Method
+"JaarusbXpJQ" = "IM Alex Astaneh"       # Must-Know Smothered Mates in the Opening Stage
+"vWjh4SxZEeg" = "IM Alex Astaneh"       # How to take Advantage of overloaded Pieces
+"4Wlx1_i1W-c" = "IM Alex Astaneh"       # Removing the Defender
+"18e4AgaSrU8" = "IM Alex Astaneh"       # What is the X-Ray Tactic in Chess
+"8BjDrovds3g" = "IM Andrey Ostrovskiy"  # Basic attacking Concepts against the castled King
+"zc9IDdRvMlY" = "IM Andrey Ostrovskiy"  # Basic attacking Concepts against the uncastled King
+"UWVKBx3Sl1w" = "IM Alex Astaneh"       # When to convert into a King & Pawn Endgame
+"NTiNg6h9p3c" = "IM Kostya Kavutskiy"   # Trapping Bad Pieces in the Middlegame
+"mcXv9M_ZNHc" = "IM Kostya Kavutskiy"   # What is the Desperado Tactic in Chess
+"P9i_cSdhTto" = "IM Kostya Kavutskiy"   # Line Blocking and Line Clearing in Chess
+"Dya-5vqurR4" = "IM Kostya Kavutskiy"   # Tactical Patterns with Rooks on the 7th and 8th Ranks
+"boRy4bvM-F0" = "IM Kostya Kavutskiy"   # Tactical Combinations
+"imajFZUX9hY" = "IM Alex Astaneh"       # A winning Strategy against a weak Isolated Pawn
+"ULKs5mrtHUk" = "IM Kostya Kavutskiy"   # Best Ways to attack Pawn Chains
+"lVcvValRBg4" = "IM Andrey Ostrovskiy"  # Typical Situations that make the Bishop bad
+"1VrQem7XnQk" = "IM Andrey Ostrovskiy"  # The Influence of centralized Pieces in the Middlegame
+"EV-R-u0277Y" = "IM Andrey Ostrovskiy"  # The Mobility and Flexibility of Centralized Pieces
+"UAaBFgwoOzk" = "IM Alex Astaneh"       # Evaluation to Find the Best Chess Moves in any Position
+"MNhVWYLXmVw" = "IM Kostya Kavutskiy"   # How to defend in a very active Way
+"k8yZE4p0arw" = "IM Andrey Ostrovskiy"  # How to build a Fortress in Chess
+"UmdyTX5yzQc" = "IM Andrey Ostrovskiy"  # Counterattack - Attacking is the best Form of Defense
+"qIcPZlIeRDo" = "IM Andrey Ostrovskiy"  # Active Counterplay
+"cFjWAgENPds" = "IM Andrey Ostrovskiy"  # The important short Diagonal in same colored Bishop Endgames
+"wRUtoUUtX-8" = "IM Alex Astaneh"       # How to take Control over an Open File (description: "Alex is covering")
+"hAbculqJpqk" = "GM Ivan Sokolov"       # Very interesting exchange Sacrifice in the Nimzo-Indian Defense
+"gFbY7vztHkc" = "GM Sipke Ernst"        # How the active King decides the Endgame
