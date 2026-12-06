@@ -372,6 +372,33 @@ function placeLabels(L) {
   }
 }
 
+/**
+ * A level's study route on the city map: an arc from each unit to the next, all bending the same way
+ * (so steps that overlap stay apart), with an arrow halfway. Steps from a finished unit are faded.
+ * @param {CityStation[]} st the level's units, in study order
+ * @param {Level} level
+ * @param {boolean} on the route shown when the study route is switched on
+ */
+function studyRoute(st, level, on) {
+  if (st.length < 2) return "";
+  const steps = st.slice(1).map((b, k) => {
+    const a = st[k], dx = b.x - a.x, dy = b.y - a.y, len = Math.hypot(dx, dy) || 1;
+    const bend = Math.min(0.22 * len, 60);                     // control point to the left of the travel direction
+    const cx = (a.x + b.x) / 2 + (dy / len) * bend, cy = (a.y + b.y) / 2 - (dx / len) * bend;
+    const d = `M${a.x.toFixed(1)} ${a.y.toFixed(1)} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+    // halfway along the curve, its tangent is parallel to the chord
+    const mx = (a.x + 2 * cx + b.x) / 4, my = (a.y + 2 * cy + b.y) / 4, ux = dx / len, uy = dy / len;
+    const tip = [mx + ux * 5, my + uy * 5], l = [mx - ux * 4 + uy * 4.5, my - uy * 4 - ux * 4.5], r = [mx - ux * 4 - uy * 4.5, my - uy * 4 + ux * 4.5];
+    const arrow = [tip, l, r].map((p) => p.map((v) => v.toFixed(1)).join(",")).join(" ");
+    const done = a.total > 0 && a.done === a.total ? " done" : "";
+    return { d, arrow, done };
+  });
+  return `<g class="croute${on ? " on" : ""}" data-level="${level.key}">
+    ${steps.map((s) => `<path class="halo${s.done}" d="${s.d}"/>`).join("")}
+    ${steps.map((s) => `<path class="step${s.done}" d="${s.d}"/><polygon class="arrow${s.done}" points="${s.arrow}"/>`).join("")}
+  </g>`;
+}
+
 /** @type {Record<string, string>} label side -> text-anchor */
 const ANCHOR = { e: "start", ne: "start", se: "start", w: "end", nw: "end", sw: "end" };
 
@@ -385,7 +412,7 @@ function renderCity() {
 
   const districts = L.districts.map((d) => {
     const ids = d.level.units.flatMap((u) => u.videos);
-    return `<g class="district">
+    return `<g class="district" data-level="${d.level.key}">
       <rect x="${d.x0}" y="${d.y0}" width="${d.x1 - d.x0}" height="${d.y1 - d.y0}" rx="22"/>
       <text class="zone-n" x="${d.tag.x0 + 14}" y="${d.tag.y0 + 16}">${d.n}</text>
       <text class="zone-name" x="${d.tag.x0 + 30}" y="${d.tag.y0 + 16}">${esc(d.level.name)}
@@ -397,12 +424,10 @@ function renderCity() {
     return ls.map((t, k) => `<path class="track${travelled ? " travelled" : ""}${e.a.extra || e.b.extra ? " dashed" : ""}" data-theme="${t}"
       style="--c:${themeColor(t)}" d="${roundedPath(offsetLine(e.pts, (k - (ls.length - 1) / 2) * CITY.GAP))}"/>`);
   }).join("");
-  const route = DATA.levels.map((l) => {
-    const st = L.stations.filter((s) => s.level === l && !s.extra);
-    if (st.length < 2) return "";
-    const d = st.map((s, k) => (k ? `L${s.x} ${s.y}` : `M${s.x} ${s.y}`)).join(" ");
-    return `<path class="route" data-level="${l.key}" d="${d}"/>`;
-  }).join("");
+  // the study route, one level at a time: the selected station's level, else the one being studied
+  // (hovering a district shows its own instead)
+  const routeLevel = (mapState.selected && L.byKey.get(mapState.selected)?.level) || next?.level || DATA.levels[0];
+  const route = DATA.levels.map((l) => studyRoute(L.stations.filter((s) => s.level === l && !s.extra), l, l === routeLevel)).join("");
   const stations = L.stations.map((s) => {
     const ix = s.lines.length > 1, r = s.extra ? CITY.R - 4 : CITY.R;
     const cls = ["st", ix && "ix", s.extra && "extra", s.done === s.total && "complete",
@@ -432,7 +457,7 @@ function renderCity() {
   }).join("");
 
   return metroFrame(L, next, z < 0.6, `<svg class="metro-svg city-svg" width="${L.W}" height="${L.H}" viewBox="0 0 ${L.W} ${L.H}" role="img" aria-label="City metro map of the units">
-        ${districts}<g class="routes">${route}</g>${tracks}${stations}</svg>`,
+        ${districts}${tracks}<g class="routes">${route}</g>${stations}</svg>`,
     `<span><svg width="22" height="22"><circle cx="11" cy="11" r="9" class="lg-ix"/><circle cx="11" cy="11" r="5" class="lg-ring"/></svg>interchange: a unit on two lines</span>`,
     `<div class="city-lines" role="group" aria-label="Lines">${legend}</div>`);
 }
@@ -569,7 +594,7 @@ function metroFocus(theme) {
 }
 /** Highlight a level's study route. @param {string | null | undefined} levelKey */
 function metroLevel(levelKey) {
-  document.querySelectorAll(".metro .route").forEach((el) => el.classList.toggle("hot", el.getAttribute("data-level") === levelKey));
+  document.querySelectorAll(".metro .route, .metro .croute").forEach((el) => el.classList.toggle("hot", el.getAttribute("data-level") === levelKey));
 }
 
 // the zoom at which the map fits the window: the width for the city map, the height for the line map
@@ -652,8 +677,8 @@ export function initMap() {
     if (!closest(e, ".metro, .city-lines")) return;
     const st = closest(e, ".st, .mrow");
     metroFocus(st ? st.dataset.theme || st.dataset.focus : mapState.focus);
-    const lvl = closest(e, ".lvl");
-    metroLevel(lvl ? lvl.dataset.level : mapState.mode === "metro" ? st?.dataset.st?.split(":")[0] : null);
+    const lvl = closest(e, ".lvl, .district");
+    metroLevel(lvl ? lvl.dataset.level : mapState.mode !== "grid" ? st?.dataset.st?.split(":")[0] : null);
   });
   document.addEventListener("pointerleave", (e) => {
     const t = e.target;

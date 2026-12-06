@@ -290,8 +290,15 @@ kbd { font: inherit; font-size: .7rem; border: 1px solid var(--line); border-rad
   stroke-linejoin: round; text-anchor: middle; }
 .zone-name { font-size: 15px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--card); stroke-width: 5px; stroke-linejoin: round; }
 .zone-sub { font-size: 12px; font-weight: 400; fill: var(--muted); }
-.metro-city .track { fill: none; stroke-width: 5.5; stroke-linejoin: round; }
-.metro-city .route { stroke-width: 1.5; }
+.metro-city .track { fill: none; stroke-width: 5.5; stroke-linejoin: round; pointer-events: none; }   /* hover reaches the district below */
+/* city map study route: one level at a time (the current one, or the hovered district's) */
+.croute { fill: none; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.show-route .croute.on, .show-route .croute.hot { opacity: 1; }
+.show-route .routes:has(.croute.hot) .croute.on:not(.hot) { opacity: 0; }
+.croute .halo { stroke: var(--bg); stroke-width: 6; stroke-linecap: round; opacity: .85; }
+.croute .step { stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
+.croute .arrow { fill: var(--ink); }
+.croute .done { opacity: .3; }
 .st .ix-ring { fill: var(--card); stroke: var(--ink); stroke-width: 2.5; }
 .st.ix .disc { fill: var(--card); }
 .st.ix.complete .disc { fill: var(--c); }
