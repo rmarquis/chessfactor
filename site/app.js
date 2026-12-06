@@ -767,7 +767,8 @@ function renderAbout() {
       <p>The order of reconstructed units is a guess. The public release on YouTube did not follow unit numbers
         (the Beginner path, whose numbers are all known, came out as units 2, 1, 4, 3, 6, 9, 8, 10, 5, 7). Some
         units were found as unlisted videos in a coach's playlist; those are placed after the unit that precedes
-        them there. The missing hours are video that never reached YouTube, not exercises: Beginner's 18.5 h of
+        them there. A few lessons sit in another level than their level playlist, to keep a series
+        or a coach's lessons together; the unit notes below say why. The missing hours are video that never reached YouTube, not exercises: Beginner's 18.5 h of
         video are all here although it also had 600 exercises.</p>
       <p>The themes of the map, and which units count as interchanges between two themes, are our own tagging.
         Sources, curation and code: <a href="https://github.com/rmarquis/chessfactor" target="_blank" rel="noopener">github.com/rmarquis/chessfactor</a>.</p>

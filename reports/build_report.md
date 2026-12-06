@@ -1,12 +1,12 @@
 # Build report
 
-| Level | Units (confirmed / inferred / extra) | Official units | Path hours (official) | Videos in path | Level playlist covered | Added beyond level playlist |
-|---|---|---|---|---|---|---|
-| Elementary | 0 / 2 / 0 | 2 | 4.7 h (4.75 h = 99%) | 16 | 16/16 | 0 |
-| Beginner | 10 / 0 / 2 | 10 | 18.2 h (18.5 h = 99%) | 72 | 55/55 | 17 |
-| Improver | 5 / 7 / 1 | 15 | 13.1 h (28.4 h = 46%) | 48 | 46/46 | 2 |
-| Intermediate | 2 / 11 / 0 | 15 | 17.9 h (34 h = 53%) | 59 | 37/37 | 22 |
-| Advanced | 2 / 8 / 1 | 15 | 15.5 h (27.5 h = 56%) | 54 | 34/34 | 20 |
+| Level | Units (confirmed / inferred / extra) | Official units | Path hours (official) | Videos in path | Level playlist covered | Level playlist placed in another level | Added beyond level playlist |
+|---|---|---|---|---|---|---|---|
+| Elementary | 0 / 2 / 0 | 2 | 4.7 h (4.75 h = 99%) | 16 | 16/16 | 0 | 0 |
+| Beginner | 10 / 0 / 0 | 10 | 18.2 h (18.5 h = 99%) | 61 | 45/55 | 10 | 16 |
+| Improver | 5 / 9 / 0 | 15 | 15.3 h (28.4 h = 54%) | 59 | 46/46 | 0 | 13 |
+| Intermediate | 2 / 11 / 0 | 15 | 18.3 h (34 h = 54%) | 60 | 37/37 | 0 | 23 |
+| Advanced | 2 / 8 / 0 | 15 | 15.5 h (27.5 h = 56%) | 53 | 34/34 | 0 | 19 |
 
 Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024).
 
@@ -16,12 +16,12 @@ Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ vi
 |---|---|---|---|---|---|
 | Foundations | 1 |  |  |  |  |
 | Tactics | 2 | 1, 2, 8, 10 | 1, 5 |  | 7 |
-| Attack & Defense |  | 7 | 3 | 2, 7 |  |
+| Attack & Defense |  | 7 | 3, 11 | 2, 7 |  |
 | Openings & Development |  | 3, 5 |  | 9 |  |
 | Piece Play |  | 6 | 6, 7 | 5, 12 | 2 |
 | Pawn Structures |  |  | 9, 10 | 4, 10 | 1, 4, 5, 6, 9 |
 | Strategy & Planning |  | 4 | 2, 8, 12, 13 | 3, 8, 11, 13 | 3 |
-| Endgames |  | 9 | 4 | 1, 6 | 8, 10 |
+| Endgames |  | 9 | 4, 14 | 1, 6 | 8, 10 |
 
 Share of path hours per official category, ours (official):
 
@@ -29,8 +29,8 @@ Share of path hours per official category, ours (official):
 |---|---|---|---|---|---|
 | Elementary | 49% (33%) | 51% (52%) | 0% (10%) | 0% (0%) | 0% (5%) |
 | Beginner | 12% (32%) | 49% (51%) | 24% (6%) | 10% (8%) | 5% (3%) |
-| Improver | 40% (27%) | 23% (38%) | 0% (0%) | 31% (24%) | 7% (11%) |
-| Intermediate | 28% (27%) | 27% (26%) | 6% (0%) | 27% (35%) | 12% (12%) |
+| Improver | 34% (27%) | 24% (38%) | 0% (0%) | 27% (24%) | 15% (11%) |
+| Intermediate | 30% (27%) | 26% (26%) | 6% (0%) | 26% (35%) | 12% (12%) |
 | Advanced | 10% (22%) | 11% (20%) | 0% (5%) | 64% (29%) | 15% (24%) |
 
 Topic tracks: 38 playlists, categories: Openings (15), Strategy & Thinking (11), Tactics & Checkmates (4), Visualization & Calculation (4), Endgames (3), Livestreams (1)
@@ -154,25 +154,6 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [Stay calm when sacrificing your Rook | Rook Sacrifices | Beginner Level | IM Alex Astaneh](https://youtu.be/J67FakCQ878)
 5. [Once in a Lifetime you have to sacrifice your Queen | Queen Sacrifice in Chess | IM Alex Astaneh](https://youtu.be/Upy5pGBZC2k)
 
-### Extra: Fundamental Rook Endgames — *unplaced*
-> Tagged Beginner Level and mostly in the Beginner level playlist, but not part of the original path: its 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them. First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov'.
-
-1. [Learn the Philidor Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/FXxgPK5AceU)
-2. [Learn the Lucena Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/7-LUSW1HX-w)
-3. [The Long Side/Short Side Principle in Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/xB_fuTcVVv0)
-4. [Don't miss this important Rook Endgame Technique | Beginner Level | GM Alex Ipatov](https://youtu.be/QUrqG-uAsFQ)
-5. [How the Skewer can decide your Rook Endgame | Beginner Level | GM Alex Ipatov](https://youtu.be/obP_UDIlQv0)
-6. [Know your Rook Endgame Technique | Basic Rook Endings | Beginner Level | GM Alex Ipatov](https://youtu.be/4tCcgI51lXE)
-7. [Improve your Endgame Play with this instructive Mastergame | Beginner Level | GM Alex Ipatov](https://youtu.be/aWC4OawZxks)
-8. [How to play the Rook Endgame with Doubled Pawns | Beginner Level | GM Alex Ipatov](https://youtu.be/jJpyixzzL2w)
-9. [Forcing your Opponent to a draw with the Vancura Position | Rook Endgames | GM Alex Ipatov](https://youtu.be/LotvVXXTNxk)
-
-### Extra: Extra lessons — *unplaced*
-> In the Beginner level playlist but in no unit playlist.
-
-1. [The most important Mating Patterns in Chess | For Beginner Players | IM Kostya Kavutskiy](https://youtu.be/uhQhasudq9M)
-2. [Key Squares in King and Pawn Endgames | Part 1 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/fkFXB2V3SY8)
-
 ## Improver (1200+)
 
 ### Unit 1 (guessed number): Attack & Defense: Tactical Patterns — *inferred*
@@ -193,11 +174,12 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 2. [Basic attacking Concepts against the uncastled King | King in the Center | Attacking Chess](https://youtu.be/zc9IDdRvMlY)
 
 ### Unit 4 (guessed number): King & Pawn Endgame Technique — *inferred*
-> Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson.
+> Key Squares Part 1 sits in the Beginner level playlist, Parts 2-3 in the Improver one; the series is kept together here (all three share the subtitle 'Beginner Endgame Technique', and Beginner's 10 official units are complete without it).
 
-1. [Key Squares in King and Pawn Endgames | Part 2 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/xBdlgd0utis)
-2. [Key Squares in King and Pawn Endgames | Part 3 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/uqEBlcEvwRs)
-3. [When to convert into a King & Pawn Endgame | Endgame Techniques](https://youtu.be/UWVKBx3Sl1w)
+1. [Key Squares in King and Pawn Endgames | Part 1 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/fkFXB2V3SY8)
+2. [Key Squares in King and Pawn Endgames | Part 2 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/xBdlgd0utis)
+3. [Key Squares in King and Pawn Endgames | Part 3 | Beginner Endgame Technique | IM Alex Astaneh](https://youtu.be/uqEBlcEvwRs)
+4. [When to convert into a King & Pawn Endgame | Endgame Techniques](https://youtu.be/UWVKBx3Sl1w)
 
 ### Unit 5: Tactical Patterns — *confirmed*
 
@@ -244,6 +226,12 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 2. [Best Ways to attack Pawn Chains | Key Strategies & Ideas | Chess Strategy](https://youtu.be/ULKs5mrtHUk)
 3. [Typical Situations that make the Bishop bad | Chess Middlegame Strategy](https://youtu.be/lVcvValRBg4)
 
+### Unit 11 (guessed number): Mating Patterns and Active Defense — *inferred*
+> Two IM Kostya Kavutskiy lessons titled for beginners, one in the Beginner level playlist and one in the Improver one. Beginner's 10 official units are complete without them, and from Improver up every official unit has a single coach, so they form their own unit here rather than joining another coach's.
+
+1. [The most important Mating Patterns in Chess | For Beginner Players | IM Kostya Kavutskiy](https://youtu.be/uhQhasudq9M)
+2. [How to defend in a very active Way | Active Defense for Beginner](https://youtu.be/MNhVWYLXmVw)
+
 ### Unit 12: Controlling the Center — *confirmed*
 
 1. [The Importance of Controlling the Center | Chess Strategy | Improver Level | IM Andrey Ostrovskiy](https://youtu.be/aQtKjqC_htI)
@@ -260,9 +248,18 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [How to find the right Plan? | Evaluation Training Lesson | Improver Level | IM Alex Astaneh](https://youtu.be/Pn3XpW06qIw)
 5. [Evaluation to Find the Best Chess Moves in any Position | Chess Strategy](https://youtu.be/UAaBFgwoOzk)
 
-### Extra: Extra lessons — *unplaced*
+### Unit 14 (guessed number): Fundamental Rook Endgames — *inferred*
+> First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', tagged Beginner Level and in the Beginner level playlist. Beginner's 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them, so they are placed in Improver, after its King & Pawn endgames; the series' last 6 videos are Advanced 'Practical Rook Endgames'.
 
-1. [How to defend in a very active Way | Active Defense for Beginner](https://youtu.be/MNhVWYLXmVw)
+1. [Learn the Philidor Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/FXxgPK5AceU)
+2. [Learn the Lucena Position | Fundamental Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/7-LUSW1HX-w)
+3. [The Long Side/Short Side Principle in Rook Endgames | Beginner Level | GM Alex Ipatov](https://youtu.be/xB_fuTcVVv0)
+4. [Don't miss this important Rook Endgame Technique | Beginner Level | GM Alex Ipatov](https://youtu.be/QUrqG-uAsFQ)
+5. [How the Skewer can decide your Rook Endgame | Beginner Level | GM Alex Ipatov](https://youtu.be/obP_UDIlQv0)
+6. [Know your Rook Endgame Technique | Basic Rook Endings | Beginner Level | GM Alex Ipatov](https://youtu.be/4tCcgI51lXE)
+7. [Improve your Endgame Play with this instructive Mastergame | Beginner Level | GM Alex Ipatov](https://youtu.be/aWC4OawZxks)
+8. [How to play the Rook Endgame with Doubled Pawns | Beginner Level | GM Alex Ipatov](https://youtu.be/jJpyixzzL2w)
+9. [Forcing your Opponent to a draw with the Vancura Position | Rook Endgames | GM Alex Ipatov](https://youtu.be/LotvVXXTNxk)
 
 ## Intermediate (1400+)
 
@@ -363,10 +360,12 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 2. [When is the right Moment to create an Open File | Chess Masterclass | IM Alex Astaneh](https://youtu.be/SNlgM5k4srQ)
 3. [How to take Control over an Open File | Chess Masterclass | Mamedyarov vs Svidler](https://youtu.be/wRUtoUUtX-8)
 
-### Unit 13 (guessed number): Space Advantage — *inferred*
+### Unit 13 (guessed number): Outposts and Space Advantage — *inferred*
+> cvyZwkECjX8 is in no level playlist ('Advanced Chess Strategy' is a subtitle, not a level tag): placed with GM Alex Lenderman's Space Advantage lessons, released just after it.
 
-1. [How to play with Space Advantage | Part 1 | GM Alex Lenderman](https://youtu.be/eX0VWt3yVAY)
-2. [How to play with Space Advantage | Part 2 | GM Alex Lenderman](https://youtu.be/M4EsxpF7jlw)
+1. [How powerful Outposts can decide the Game | Advanced Chess Strategy | GM Alex Lenderman](https://youtu.be/cvyZwkECjX8)
+2. [How to play with Space Advantage | Part 1 | GM Alex Lenderman](https://youtu.be/eX0VWt3yVAY)
+3. [How to play with Space Advantage | Part 2 | GM Alex Lenderman](https://youtu.be/M4EsxpF7jlw)
 
 ## Advanced (1600+)
 
@@ -454,10 +453,6 @@ Catalog: 532 videos; 14 are in no path and no playlist.
 4. [Activate your King to win the Endgame | Important Rook Endgame Principles | Part 2 | GM Alex Ipatov](https://youtu.be/dltD8cXE54A)
 5. [Bring your Rook behind the passed Pawn | Important Rook Endgame Principles | Part 3 | GM Alex Ipatov](https://youtu.be/vqmP0Ry68AY)
 6. [Analyzing my best Rook Endgame! | Practical Rook and Pawn Endgames | GM Alex Ipatov](https://youtu.be/HFayM0nahLI)
-
-### Extra: Extra lessons — *unplaced*
-
-1. [How powerful Outposts can decide the Game | Advanced Chess Strategy | GM Alex Lenderman](https://youtu.be/cvyZwkECjX8)
 
 ## Videos in no playlist and no path
 

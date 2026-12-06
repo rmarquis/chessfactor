@@ -101,14 +101,17 @@ def main():
                            "path_hours": round(sum(videos[v]["duration"] or 0 for v in path_ids) / 3600, 2),
                            "units": units_out})
 
-    # Every video of a level playlist should be placed somewhere in that level.
+    # Every video of a level playlist should be placed: in that level, or (when the curation moved it, e.g. to
+    # keep a series together) in another one, which the report counts.
     coverage = []
+    placed_anywhere = {v for lo in levels_out for u in lo["units"] for v in u["videos"]}
     for lvl, lo in zip(cur["level"], levels_out):
         placed = {v for u in lo["units"] for v in u["videos"]}
         lp = playlists[lvl["playlist"]]["videos"]
-        missing = [v for v in lp if v not in placed]
+        moved = [v for v in lp if v not in placed and v in placed_anywhere]
+        missing = [v for v in lp if v not in placed_anywhere]
         extra = len(placed - set(lp))
-        coverage.append((lvl["name"], len(lp), len(lp) - len(missing), extra, missing))
+        coverage.append((lvl["name"], len(lp), len(lp) - len(missing) - len(moved), extra, len(moved)))
         for v in missing:
             problems.append(f"{lvl['name']} level playlist video not placed: {v} {videos[v]['title']}")
 
@@ -164,15 +167,15 @@ def main():
 
     # Report
     L = ["# Build report", ""]
-    L += ["| Level | Units (confirmed / inferred / extra) | Official units | Path hours (official) | Videos in path | Level playlist covered | Added beyond level playlist |",
-          "|---|---|---|---|---|---|---|"]
-    for lo, (name, n, cov, extra, _) in zip(levels_out, coverage):
+    L += ["| Level | Units (confirmed / inferred / extra) | Official units | Path hours (official) | Videos in path | Level playlist covered | Level playlist placed in another level | Added beyond level playlist |",
+          "|---|---|---|---|---|---|---|---|"]
+    for lo, (name, n, cov, extra, moved) in zip(levels_out, coverage):
         st = Counter(u["status"] for u in lo["units"])
         nv = sum(len(u["videos"]) for u in lo["units"])
         off = lo["official"] or {}
         share = f" = {100 * lo['path_hours'] / off['hours']:.0f}%" if off.get("hours") else ""
         L.append(f"| {name} | {st['confirmed']} / {st['inferred']} / {st['unplaced']} | {off.get('units', '?')} "
-                 f"| {lo['path_hours']:.1f} h ({off.get('hours', '?')} h{share}) | {nv} | {cov}/{n} | {extra} |")
+                 f"| {lo['path_hours']:.1f} h ({off.get('hours', '?')} h{share}) | {nv} | {cov}/{n} | {moved} | {extra} |")
     L += ["", "Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024)."]
 
     # Themes: units per theme and level, and our hours per official category vs the published composition.

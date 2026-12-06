@@ -10,8 +10,8 @@ The official sizes below come from the archived chessfactor.com/explore/ page (u
 |--------------|------------|----------------|----------------|---------------------------------|
 | Elementary   | up to 1000 | 2              | 4.75 h         | 4.7 h — complete                |
 | Beginner     | 1000+      | 10             | 18.5 h         | 18.2 h — complete               |
-| Improver     | 1200+      | 15             | 28.4 h         | 13.1 h (46%)                    |
-| Intermediate | 1400+      | 15             | 34 h           | 17.9 h (53%)                    |
+| Improver     | 1200+      | 15             | 28.4 h         | 15.3 h (54%)                    |
+| Intermediate | 1400+      | 15             | 34 h           | 18.3 h (54%)                    |
 | Advanced     | 1600+      | 15             | 27.5 h         | 15.5 h (56%)                    |
 
 The paths also had 200-830 interactive exercises each; those were not archived and are lost.
@@ -53,8 +53,8 @@ uv run --no-project python -m http.server 8000 -d site   # view the site at http
 `site/` is a static page (no build step, no dependencies) that can be hosted as-is, e.g. on GitHub Pages.
 It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTube embeds do not play from `file://`.
 
-- One tab per level, with units as collapsible cards numbered 1…n in each level, plus *Extra* units (bonus
-  lessons outside the main path). Whether a unit is official or reconstructed is not shown in the courses
+- One tab per level, with units as collapsible cards numbered 1…n in each level, plus *Extra* units for any
+  lessons that fit no unit (currently none). Whether a unit is official or reconstructed is not shown in the courses
   or maps, only on the **About** page.
 - Embedded player with "Mark watched & next"; watched lessons are saved in the browser (`localStorage`)
 - Per-unit and per-level progress, plus a *Continue* button that opens the next unwatched lesson
@@ -81,8 +81,13 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
   (e.g. some "Part 2" videos are missing). The numbered unit playlists are treated as authoritative.
 - The Elementary path is the "Chess Essentials | Getting Started" playlist (its length matches the
   official figure); its split into 2 units is our guess.
-- The Beginner path is complete: its 10 official unit playlists add up to the official length. Other
-  lessons tagged Beginner (e.g. the fundamental rook endgames) are shown as *Extra*.
+- The Beginner path is complete: its 10 official unit playlists add up to the official length. The other
+  lessons in the Beginner level playlist are placed in Improver: Key Squares Part 1 with Parts 2-3, the
+  fundamental rook endgames (GM Alex Ipatov) as their own unit, and IM Kostya Kavutskiy's mating patterns
+  with his active defense lesson.
+- Level playlists are a weak signal (the Beginner one holds lessons outside its complete units), so a
+  series is kept together across them. From Improver up every official unit has a single coach, so
+  inferred units there keep one coach where possible.
 - Only 19 unit playlists exist (all of Beginner 1–10; Improver 5, 7, 8, 12, 13; Intermediate 7, 8;
   Advanced 6, 9). All other units are inferred: they get a `guessed_number` that fills the gaps
   between official numbers in a best-guess order. Improver, Intermediate and Advanced had 15 units each,

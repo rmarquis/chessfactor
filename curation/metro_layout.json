@@ -35,56 +35,52 @@
  },
  "stations": {
   "elementary:0": [
-   1,
+   2,
    9
   ],
   "elementary:1": [
-   1,
+   2,
    8
   ],
   "beginner:0": [
-   1,
-   6
+   2,
+   4
   ],
   "beginner:1": [
    2,
-   6
+   3
   ],
   "beginner:2": [
-   6,
-   5
+   5,
+   6
   ],
   "beginner:3": [
-   2,
-   2
+   4,
+   0
   ],
   "beginner:4": [
-   7,
-   5
+   6,
+   6
   ],
   "beginner:5": [
    7,
-   3
+   5
   ],
   "beginner:6": [
    3,
-   6
+   2
   ],
   "beginner:7": [
-   4,
-   4
+   6,
+   2
   ],
   "beginner:8": [
-   2,
-   3
-  ],
-  "beginner:9": [
-   6,
+   5,
    0
   ],
-  "beginner:10": [
-   0,
-   3
+  "beginner:9": [
+   7,
+   2
   ],
   "improver:0": [
    9,
@@ -95,76 +91,80 @@
    5
   ],
   "improver:2": [
-   12,
-   1
+   9,
+   2
   ],
   "improver:3": [
-   11,
-   6
+   15,
+   0
   ],
   "improver:4": [
-   10,
+   11,
    2
   ],
   "improver:5": [
-   14,
+   9,
    3
   ],
   "improver:6": [
-   15,
+   13,
    3
   ],
   "improver:7": [
-   11,
-   4
+   10,
+   6
   ],
   "improver:8": [
-   17,
-   3
-  ],
-  "improver:9": [
-   16,
+   15,
    4
   ],
+  "improver:9": [
+   15,
+   5
+  ],
   "improver:10": [
-   12,
+   10,
    4
   ],
   "improver:11": [
-   14,
-   5
+   11,
+   6
   ],
   "improver:12": [
-   14,
+   13,
+   6
+  ],
+  "improver:13": [
+   16,
    1
   ],
   "intermediate:0": [
-   14,
+   16,
    8
   ],
   "intermediate:1": [
-   12,
-   10
+   15,
+   12
   ],
   "intermediate:2": [
-   17,
+   16,
    9
   ],
   "intermediate:3": [
-   16,
-   13
+   17,
+   10
   ],
   "intermediate:4": [
-   14,
-   10
+   13,
+   8
   ],
   "intermediate:5": [
-   13,
-   10
+   14,
+   9
   ],
   "intermediate:6": [
-   13,
-   13
+   12,
+   14
   ],
   "intermediate:7": [
    16,
@@ -172,132 +172,129 @@
   ],
   "intermediate:8": [
    13,
-   8
+   10
   ],
   "intermediate:9": [
-   15,
-   13
+   17,
+   11
   ],
   "intermediate:10": [
-   16,
-   11
+   14,
+   14
   ],
   "intermediate:11": [
    13,
-   14
-  ],
-  "intermediate:12": [
-   14,
-   11
-  ],
-  "advanced:0": [
-   10,
-   9
-  ],
-  "advanced:1": [
-   10,
    13
   ],
-  "advanced:2": [
+  "intermediate:12": [
+   12,
+   13
+  ],
+  "advanced:0": [
    9,
+   14
+  ],
+  "advanced:1": [
+   7,
+   12
+  ],
+  "advanced:2": [
+   6,
    12
   ],
   "advanced:3": [
-   9,
-   10
+   10,
+   14
   ],
   "advanced:4": [
-   8,
+   7,
    10
   ],
   "advanced:5": [
    7,
-   13
+   8
   ],
   "advanced:6": [
+   9,
+   9
+  ],
+  "advanced:7": [
+   10,
+   9
+  ],
+  "advanced:8": [
    6,
    8
   ],
-  "advanced:7": [
-   5,
-   11
-  ],
-  "advanced:8": [
-   7,
-   14
-  ],
   "advanced:9": [
-   4,
+   9,
    11
-  ],
-  "advanced:10": [
-   5,
-   14
   ]
  },
  "bends": {
   "elementary:0|elementary:1": 1,
   "beginner:0|elementary:1": 0,
-  "beginner:0|beginner:1": 0,
-  "beginner:1|beginner:6": 1,
-  "beginner:6|beginner:7": 0,
+  "beginner:0|beginner:1": 1,
+  "beginner:1|beginner:6": 0,
+  "beginner:6|beginner:7": 1,
   "beginner:7|beginner:9": 1,
   "beginner:9|improver:0": 1,
-  "improver:0|improver:4": 0,
-  "advanced:6|improver:4": 0,
+  "improver:0|improver:4": 1,
+  "improver:10|improver:4": 0,
+  "advanced:6|improver:10": 1,
   "beginner:7|improver:0": 0,
-  "improver:0|improver:2": 0,
+  "improver:0|improver:2": 1,
   "improver:2|improver:5": 0,
-  "improver:5|intermediate:1": 0,
+  "improver:10|improver:5": 0,
+  "improver:10|intermediate:1": 0,
   "intermediate:1|intermediate:6": 0,
   "advanced:3|intermediate:6": 1,
   "beginner:2|beginner:4": 1,
-  "beginner:4|improver:7": 0,
+  "beginner:4|improver:7": 1,
   "improver:7|intermediate:8": 0,
   "advanced:5|intermediate:8": 0,
   "advanced:5|advanced:8": 0,
   "beginner:4|beginner:5": 0,
   "beginner:5|improver:5": 0,
-  "improver:5|improver:6": 0,
-  "improver:6|improver:9": 1,
-  "improver:9|intermediate:4": 1,
+  "improver:5|improver:6": 1,
+  "improver:6|improver:9": 0,
+  "improver:9|intermediate:4": 0,
   "intermediate:4|intermediate:5": 0,
-  "intermediate:5|intermediate:8": 1,
+  "intermediate:5|intermediate:8": 0,
   "intermediate:10|intermediate:8": 1,
   "intermediate:10|intermediate:11": 1,
-  "advanced:1|intermediate:11": 0,
+  "intermediate:11|intermediate:12": 0,
+  "advanced:1|intermediate:12": 1,
   "advanced:1|advanced:2": 1,
-  "improver:8|improver:9": 1,
-  "improver:9|intermediate:0": 0,
-  "intermediate:0|intermediate:2": 0,
+  "improver:8|improver:9": 0,
+  "improver:9|intermediate:0": 1,
+  "intermediate:0|intermediate:2": 1,
   "intermediate:2|intermediate:3": 1,
   "intermediate:3|intermediate:9": 0,
   "advanced:0|intermediate:9": 0,
-  "advanced:0|advanced:3": 1,
-  "advanced:3|advanced:4": 0,
+  "advanced:0|advanced:3": 0,
+  "advanced:3|advanced:4": 1,
   "advanced:4|advanced:5": 0,
   "beginner:3|beginner:5": 1,
   "beginner:5|improver:1": 0,
-  "improver:1|improver:7": 0,
-  "improver:10|improver:7": 0,
-  "improver:10|improver:11": 1,
-  "improver:11|intermediate:2": 1,
+  "improver:1|improver:7": 1,
+  "improver:11|improver:7": 1,
+  "improver:11|improver:12": 1,
+  "improver:12|intermediate:2": 0,
   "intermediate:2|intermediate:7": 1,
-  "intermediate:7|intermediate:9": 0,
-  "intermediate:10|intermediate:9": 1,
-  "intermediate:10|intermediate:12": 0,
-  "advanced:2|intermediate:12": 1,
+  "intermediate:7|intermediate:9": 1,
+  "intermediate:10|intermediate:9": 0,
+  "intermediate:10|intermediate:12": 1,
+  "advanced:2|intermediate:12": 0,
   "advanced:2|advanced:4": 1,
   "advanced:4|advanced:6": 0,
-  "advanced:6|advanced:7": 0,
+  "advanced:6|advanced:7": 1,
   "beginner:3|beginner:8": 0,
   "beginner:8|improver:3": 0,
-  "improver:3|intermediate:0": 1,
-  "intermediate:0|intermediate:5": 1,
-  "advanced:7|intermediate:5": 1,
-  "advanced:7|advanced:9": 0,
-  "beginner:10|beginner:8": 0,
-  "improver:12|improver:5": 1,
-  "advanced:10|advanced:8": 0
+  "improver:13|improver:3": 1,
+  "improver:13|intermediate:0": 1,
+  "intermediate:0|intermediate:5": 0,
+  "advanced:7|intermediate:5": 0,
+  "advanced:7|advanced:9": 0
  }
 }

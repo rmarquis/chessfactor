@@ -188,32 +188,6 @@ official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy
   status = "confirmed"
   playlist = "PL9RQPxG_e-Ll9gGTYizman-VHkKZSmuEA"
 
-  [[level.unit]]
-  title = "Fundamental Rook Endgames"
-  theme = "endgames"
-  status = "unplaced"
-  note = "Tagged Beginner Level and mostly in the Beginner level playlist, but not part of the original path: its 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them. First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov'."
-  videos = [
-    "FXxgPK5AceU", # Learn the Philidor Position
-    "7-LUSW1HX-w", # Learn the Lucena Position
-    "xB_fuTcVVv0", # The Long Side/Short Side Principle
-    "QUrqG-uAsFQ", # Don't miss this important Rook Endgame Technique
-    "obP_UDIlQv0", # How the Skewer can decide your Rook Endgame
-    "4tCcgI51lXE", # Know your Rook Endgame Technique
-    "aWC4OawZxks", # Improve your Endgame Play with this instructive Mastergame
-    "jJpyixzzL2w", # Rook Endgame with Doubled Pawns
-    "LotvVXXTNxk", # Vancura Position
-  ]
-
-  [[level.unit]]
-  title = "Extra lessons"
-  status = "unplaced"
-  note = "In the Beginner level playlist but in no unit playlist."
-  videos = [
-    "uhQhasudq9M", # The most important Mating Patterns in Chess (Kavutskiy)
-    "fkFXB2V3SY8", # Key Squares in K+P Endgames Part 1 (Parts 2-3 are in the Improver level playlist)
-  ]
-
 [[level]]
 key = "improver"
 name = "Improver"
@@ -259,8 +233,9 @@ official = { units = 15, hours = 28.4, exercises = 830, composition = { strategy
   title = "King & Pawn Endgame Technique"
   theme = "endgames"
   status = "inferred"
-  note = "Key Squares Part 1 sits in the Beginner level playlist; kept there as an extra lesson."
+  note = "Key Squares Part 1 sits in the Beginner level playlist, Parts 2-3 in the Improver one; the series is kept together here (all three share the subtitle 'Beginner Endgame Technique', and Beginner's 10 official units are complete without it)."
   videos = [
+    "fkFXB2V3SY8", # Key Squares Part 1 (Beginner level playlist)
     "xBdlgd0utis", # Key Squares Part 2
     "uqEBlcEvwRs", # Key Squares Part 3
     "UWVKBx3Sl1w", # When to convert into a King & Pawn Endgame
@@ -325,6 +300,18 @@ official = { units = 15, hours = 28.4, exercises = 830, composition = { strategy
   ]
 
   [[level.unit]]
+  guessed_number = 11
+  title = "Mating Patterns and Active Defense"
+  theme = "attack-defense"
+  also = ["tactics"]
+  status = "inferred"
+  note = "Two IM Kostya Kavutskiy lessons titled for beginners, one in the Beginner level playlist and one in the Improver one. Beginner's 10 official units are complete without them, and from Improver up every official unit has a single coach, so they form their own unit here rather than joining another coach's."
+  videos = [
+    "uhQhasudq9M", # The most important Mating Patterns in Chess (Beginner level playlist)
+    "MNhVWYLXmVw", # How to defend in a very active Way
+  ]
+
+  [[level.unit]]
   number = 12
   title = "Controlling the Center"
   theme = "strategy"
@@ -339,11 +326,21 @@ official = { units = 15, hours = 28.4, exercises = 830, composition = { strategy
   playlist = "PL9RQPxG_e-LkRNT2o2zZVIGVZO8sgxu01"
 
   [[level.unit]]
-  title = "Extra lessons"
-  theme = "attack-defense"
-  status = "unplaced"
+  guessed_number = 14
+  title = "Fundamental Rook Endgames"
+  theme = "endgames"
+  status = "inferred"
+  note = "First 9 videos of 'Practical Rook Endgames by GM Alex Ipatov', tagged Beginner Level and in the Beginner level playlist. Beginner's 10 official units (18.2 h on YouTube vs 18.5 h officially) are complete without them, so they are placed in Improver, after its King & Pawn endgames; the series' last 6 videos are Advanced 'Practical Rook Endgames'."
   videos = [
-    "MNhVWYLXmVw", # How to defend in a very active Way
+    "FXxgPK5AceU", # Learn the Philidor Position
+    "7-LUSW1HX-w", # Learn the Lucena Position
+    "xB_fuTcVVv0", # The Long Side/Short Side Principle
+    "QUrqG-uAsFQ", # Don't miss this important Rook Endgame Technique
+    "obP_UDIlQv0", # How the Skewer can decide your Rook Endgame
+    "4tCcgI51lXE", # Know your Rook Endgame Technique
+    "aWC4OawZxks", # Improve your Endgame Play with this instructive Mastergame
+    "jJpyixzzL2w", # Rook Endgame with Doubled Pawns
+    "LotvVXXTNxk", # Vancura Position
   ]
 
 [[level]]
@@ -504,10 +501,13 @@ official = { units = 15, hours = 34, exercises = 670, composition = { strategy =
 
   [[level.unit]]
   guessed_number = 13
-  title = "Space Advantage"
+  title = "Outposts and Space Advantage"
   theme = "strategy"
+  also = ["piece-play"]
   status = "inferred"
+  note = "cvyZwkECjX8 is in no level playlist ('Advanced Chess Strategy' is a subtitle, not a level tag): placed with GM Alex Lenderman's Space Advantage lessons, released just after it."
   videos = [
+    "cvyZwkECjX8", # How powerful Outposts can decide the Game (Lenderman)
     "eX0VWt3yVAY", # How to play with Space Advantage Part 1 (Lenderman)
     "M4EsxpF7jlw", # Part 2
   ]
@@ -645,14 +645,6 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
     "dltD8cXE54A", # Activate your King (Part 2)
     "vqmP0Ry68AY", # Rook behind the passed Pawn (Part 3)
     "HFayM0nahLI", # Analyzing my best Rook Endgame
-  ]
-
-  [[level.unit]]
-  title = "Extra lessons"
-  theme = "pawn-structures"
-  status = "unplaced"
-  videos = [
-    "cvyZwkECjX8", # How powerful Outposts can decide the Game (Lenderman)
   ]
 
 # ---------------------------------------------------------------------------------------------------------
