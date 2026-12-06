@@ -50,8 +50,20 @@ uv run --no-project python -m http.server 8000 -d site   # view the site at http
 
 ## The site
 
-`site/` is a static page (no build step, no dependencies) that can be hosted as-is, e.g. on GitHub Pages.
-It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTube embeds do not play from `file://`.
+`site/` is a static page (no build step, no runtime dependencies) that can be hosted as-is, e.g. on GitHub Pages.
+It must be served over HTTP: it loads `data/paths.json` with `fetch`, its scripts are ES modules, and YouTube
+embeds do not play from `file://`.
+
+The code is plain JavaScript in ES modules (`site/js/`, entry point `main.js`), type-checked by TypeScript in
+strict mode through JSDoc annotations: `site/js/types.d.ts` describes `paths.json` (the contract with
+`scripts/build.py`) and the map's shapes. Checking needs [Node.js](https://nodejs.org/), not the site:
+
+```sh
+npm install      # once: installs TypeScript
+npm run check    # type-check site/js (also runs in CI on every push and pull request)
+```
+
+When `scripts/build.py` changes the shape of `paths.json`, update `site/js/types.d.ts` to match.
 
 - One tab per level, with units as collapsible cards numbered 1…n in each level, plus *Extra* units for any
   lessons that fit no unit (currently none). Whether a unit is official or reconstructed is not shown in the courses

@@ -1,0 +1,24 @@
+name: Type-check the site
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "package.json", "package-lock.json", "tsconfig.json", ".github/workflows/check.yml"]
+  pull_request:
+    paths: ["site/**", "package.json", "package-lock.json", "tsconfig.json", ".github/workflows/check.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+      - run: npm ci
+      - run: npm run check

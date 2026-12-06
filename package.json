@@ -1,0 +1,12 @@
+{
+  "name": "chessfactor-site",
+  "private": true,
+  "description": "Type checking for the static site in site/ (the site itself has no build step)",
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p ."
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

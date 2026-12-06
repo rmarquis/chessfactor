@@ -1,0 +1,97 @@
+// Entry point: routing (#map, #<level>, #topics, #about, or a search), page-wide events, and loading
+// data/paths.json.
+import { DATA, setData, watched, save, openUnits, pending, countWatched, setRenderer, rerender } from "./state.js";
+import { ui, $, closest, esc, pct } from "./util.js";
+import { renderLevel, renderTopics, renderSearch } from "./courses.js";
+import { renderMap, metroBeforeRender, metroAfterRender, initMap } from "./map.js";
+import { renderAbout } from "./about.js";
+import { play, initPlayer } from "./player.js";
+import { renderProgress, initProgress } from "./progress.js";
+
+function currentRoute() {
+  const h = location.hash.slice(1);
+  return DATA.levels.some((l) => l.key === h) || h === "topics" || h === "map" || h === "about" ? h : "map";
+}
+
+/** @param {string} route */
+function renderView(route) {
+  const q = ui.search.value.trim();
+  if (q) return renderSearch(q);
+  const level = DATA.levels.find((l) => l.key === route);
+  return level ? renderLevel(level) : route === "topics" ? renderTopics() : route === "about" ? renderAbout() : renderMap();
+}
+
+function render() {
+  const route = currentRoute();
+  const q = ui.search.value.trim();
+  /** @param {string} r */
+  const current = (r) => (!q && route === r ? 'aria-current="page"' : "");
+  ui.tabs.innerHTML = `<a href="#map" ${current("map")}>Map</a>`
+    + DATA.levels.map((l) => {
+      const ids = l.units.flatMap((u) => u.videos);
+      return `<a href="#${l.key}" ${current(l.key)}>${esc(l.name)}<small>${pct(countWatched(ids), ids.length)}%</small></a>`;
+    }).join("")
+    + `<a href="#topics" ${current("topics")}>Topics</a>`
+    + `<a href="#about" ${current("about")}>About</a>`;
+  renderProgress();
+  const scroll = window.scrollY;
+  metroBeforeRender();
+  ui.view.classList.toggle("wide", !q && route === "map");
+  ui.view.innerHTML = renderView(route);
+  window.scrollTo(0, scroll);
+  metroAfterRender();
+  if (pending.unit) {                      // arriving from the map: open and show the chosen unit
+    const el = document.querySelector(`details.unit[data-key="${CSS.escape(pending.unit)}"]`);
+    pending.unit = null;
+    if (el instanceof HTMLDetailsElement) {
+      el.open = true;
+      el.scrollIntoView({ block: "start" });
+      window.scrollBy(0, -($(".top")?.offsetHeight ?? 0) - 8);
+    }
+  }
+}
+
+function initEvents() {
+  document.addEventListener("click", (e) => {
+    const chip = closest(e, "a.chip[data-unit]")?.dataset.unit;
+    if (chip) { pending.unit = chip; openUnits.add(chip); return; }   // the href switches level
+    const p = closest(e, "[data-play]");
+    const id = p?.dataset.play;
+    if (!p || !id) return;
+    const ids = p.hasAttribute("data-continue")
+      ? DATA.levels.find((l) => l.key === currentRoute())?.units.flatMap((u) => u.videos) ?? []
+      : (p.closest("[data-queue]")?.getAttribute("data-queue") || "").split(",").filter(Boolean);
+    play(id, ids);
+  });
+  document.addEventListener("change", (e) => {
+    const t = e.target;
+    if (t instanceof HTMLInputElement && t.matches('ol.videos input[type="checkbox"]')) {
+      const id = t.closest("li")?.dataset.id;
+      if (!id) return;
+      t.checked ? watched.add(id) : watched.delete(id);
+      save(); rerender();
+    }
+  });
+  document.addEventListener("toggle", (e) => {
+    const t = e.target;
+    if (t instanceof HTMLDetailsElement && t.matches(".unit") && t.dataset.key) {
+      t.open ? openUnits.add(t.dataset.key) : openUnits.delete(t.dataset.key);
+    }
+  }, true);
+}
+
+setRenderer(render);
+initMap();
+initEvents();
+initPlayer();
+initProgress();
+ui.search.addEventListener("input", render);
+window.addEventListener("hashchange", () => { ui.search.value = ""; window.scrollTo(0, 0); render(); });
+
+fetch("data/paths.json")
+  .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+  .then((/** @type {PathsData} */ d) => { setData(d); render(); })
+  .catch((err) => {
+    ui.view.innerHTML = `<p class="empty">Could not load data/paths.json (${esc(err instanceof Error ? err.message : err)}).
+      Serve this folder over HTTP, e.g. <code>uv run python -m http.server -d site</code>.</p>`;
+  });
