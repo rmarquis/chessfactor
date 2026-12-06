@@ -1,15 +1,15 @@
-// Home: the landing page. A short pitch, three ways in (continue or start, the map, the topic tracks)
-// and a level chooser. The header stays above it, as on every page.
-import { DATA, watched, sumDur, countWatched } from "./state.js";
-import { $, closest, esc, fmtHours, pct, splitTitle } from "./util.js";
+// Home: the landing page. A headline with a picture of the metro map, three ways in (continue or start,
+// the map, the topic tracks) and a level chooser. Kept short on purpose; the header stays above it.
+import { DATA, watched, countWatched } from "./state.js";
+import { $, closest, esc, pct, splitTitle } from "./util.js";
 
-/** What each level covers, for the level chooser (by level key; a level without one shows none). @type {Record<string, string>} */
+/** A few words on each level, for the level chooser (by level key; a level without one shows none). @type {Record<string, string>} */
 const LEVEL_BLURB = {
-  elementary: "New to chess: the rules and first playing skills.",
-  beginner: "Board vision, basic tactics, opening principles and first plans.",
-  improver: "Tactical patterns, open files, pawn structures, evaluation.",
-  intermediate: "Attack and defense, strategic exchanges, master games.",
-  advanced: "Pawn structures, minor pieces, endgame strategy.",
+  elementary: "Rules and first skills",
+  beginner: "Tactics and first plans",
+  improver: "Patterns and structures",
+  intermediate: "Attack, defense, strategy",
+  advanced: "Structures and endgames",
 };
 
 /** @param {Level} l the lessons of a level's path (Extra groups excluded) */
@@ -39,24 +39,41 @@ const ICON = {
 const icon = (name) => `<svg class="home-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"
   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[name]}</svg>`;
 
+// The picture: metro lines in the map's theme colours (the same drawing as the link preview image,
+// scripts/og_image.html), coloured by the page's CSS so that it follows the light and dark themes.
+const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g class="home-metro-lines">
+    <path style="--c:var(--t1)" d="M760 -20 V140 L860 240 H1300"/>
+    <path style="--c:var(--t2)" d="M700 650 V470 L800 370 H960 L1060 270 V-20"/>
+    <path style="--c:var(--t3)" d="M1300 520 H1000 L900 420 V280 L860 240"/>
+    <path style="--c:var(--t7)" d="M860 650 V560 L960 470 H1300"/>
+    <path style="--c:var(--t8)" d="M1160 -20 V160 L1060 270"/>
+    <path style="--c:var(--t4)" d="M700 470 H620 L560 530 V650"/>
+  </g>
+  <g class="home-metro-st">
+    <circle cx="760" cy="140" r="16"/><circle class="ix" cx="860" cy="240" r="22"/><circle cx="1000" cy="240" r="16"/>
+    <circle cx="700" cy="470" r="16"/><circle cx="800" cy="370" r="16"/><circle cx="960" cy="370" r="16"/>
+    <circle class="ix" cx="1060" cy="270" r="22"/><circle cx="1060" cy="120" r="16"/>
+    <circle class="ix" cx="900" cy="420" r="22"/><circle cx="1000" cy="520" r="16"/><circle cx="1140" cy="520" r="16"/>
+    <circle cx="960" cy="470" r="16"/><circle cx="1120" cy="470" r="16"/><circle cx="1160" cy="160" r="16"/>
+  </g>
+</svg>`;
+
 export function renderHome() {
   const all = DATA.levels.flatMap(pathIds);
   const coaches = new Set(all.map((id) => DATA.videos[id]?.coach).filter(Boolean));
+  const top = DATA.levels[DATA.levels.length - 1]?.rating ?? "";
   const next = nextLesson();
 
   // 1. continue where you left off, or start
   const go = next?.started
     ? `<button class="home-card primary" data-play="${esc(next.id)}" data-queue="${esc(next.level.units.flatMap((u) => u.videos).join(","))}">
         ${icon("play")}<strong>Continue</strong>
-        <span>${esc(next.level.name)} · Unit ${next.unit.seq}: ${esc(next.unit.title)}</span>
+        <span>${esc(next.level.name)} · ${esc(next.unit.title)}</span>
         <small>Next: ${esc(splitTitle(DATA.videos[next.id]).main)}</small></button>`
     : next
-      ? `<button class="home-card primary" data-home-levels>
-        ${icon("play")}<strong>Start learning</strong>
-        <span>Pick your level below, or begin with ${esc(next.level.name)}.</span>
-        <small>Your progress is saved in this browser.</small></button>`
-      : `<a class="home-card primary" href="#map">${icon("play")}<strong>All levels complete 🎉</strong>
-        <span>Every lesson of the paths is watched.</span><small>Revisit any unit from the map.</small></a>`;
+      ? `<button class="home-card primary" data-home-levels>${icon("play")}<strong>Start learning</strong><span>Pick your level below</span></button>`
+      : `<a class="home-card primary" href="#map">${icon("play")}<strong>All levels complete 🎉</strong><span>Revisit any unit from the map</span></a>`;
 
   const levels = DATA.levels.map((l, i) => {
     const ids = pathIds(l), done = countWatched(ids);
@@ -64,20 +81,21 @@ export function renderHome() {
       <span class="home-level-n">${i + 1}</span>
       <strong>${esc(l.name)}</strong><span class="home-level-rating">${esc(l.rating)}</span>
       ${LEVEL_BLURB[l.key] ? `<span class="home-level-blurb">${esc(LEVEL_BLURB[l.key])}</span>` : ""}
-      <small>${ids.length} lessons · ${fmtHours(sumDur(ids))}${done ? ` · ${pct(done, ids.length)}% watched` : ""}</small>
-      <span class="bar"><span style="width:${pct(done, ids.length)}%"></span></span></a>`;
+      ${done ? `<span class="bar" title="${pct(done, ids.length)}% watched"><span style="width:${pct(done, ids.length)}%"></span></span>` : ""}</a>`;
   }).join("");
 
   return `<div class="home">
-    <p class="home-pitch">${DATA.levels.length} levels, from your first moves to 1600+: <strong>${all.length} video lessons</strong>
-      (${fmtHours(sumDur(all))}) by ${coaches.size} titled coaches, in the order ChessFactor taught them. Free, with no account:
-      watch on the page and tick off what you have seen.</p>
+    <div class="home-hero">
+      <div>
+        <h2 class="home-title">Free chess video lessons, from your first moves to ${esc(top)}.</h2>
+        <p class="home-facts"><span>${DATA.levels.length} levels</span><span>${all.length} lessons</span><span>${coaches.size} titled coaches</span></p>
+      </div>
+      <a class="home-metro-link" href="#map" title="Explore the map" aria-label="Explore the map">${METRO}</a>
+    </div>
     <div class="home-cards">
       ${go}
-      <a class="home-card" href="#map">${icon("map")}<strong>Explore the map</strong>
-        <span>Every unit as a metro station: themes are lines, levels are districts.</span><small>See the whole curriculum at a glance.</small></a>
-      <a class="home-card" href="#topics">${icon("list")}<strong>Topic tracks</strong>
-        <span>${DATA.topics.length} more playlists: openings, strategy, tactics, endgames.</span><small>Outside the level paths.</small></a>
+      <a class="home-card" href="#map">${icon("map")}<strong>Explore the map</strong><span>Every unit at a glance</span></a>
+      <a class="home-card" href="#topics">${icon("list")}<strong>Topic tracks</strong><span>Openings, endgames and more</span></a>
     </div>
     <h2 class="home-h" id="home-levels">Choose your level</h2>
     <div class="home-levels">${levels}</div>
