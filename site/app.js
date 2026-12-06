@@ -795,16 +795,17 @@ function renderAbout() {
 
 function currentRoute() {
   const h = location.hash.slice(1);
-  return DATA.levels.some((l) => l.key === h) || h === "topics" || h === "map" || h === "about" ? h : DATA.levels[0].key;
+  return DATA.levels.some((l) => l.key === h) || h === "topics" || h === "map" || h === "about" ? h : "map";
 }
 
 function render() {
   const route = currentRoute();
   const q = $("#search").value.trim();
-  $("#tabs").innerHTML = DATA.levels.map((l) => {
-    const ids = l.units.flatMap((u) => u.videos);
-    return `<a href="#${l.key}" ${!q && route === l.key ? 'aria-current="page"' : ""}>${esc(l.name)}<small>${pct(countWatched(ids), ids.length)}%</small></a>`;
-  }).join("") + `<a href="#map" ${!q && route === "map" ? 'aria-current="page"' : ""}>Map</a>`
+  $("#tabs").innerHTML = `<a href="#map" ${!q && route === "map" ? 'aria-current="page"' : ""}>Map</a>`
+    + DATA.levels.map((l) => {
+      const ids = l.units.flatMap((u) => u.videos);
+      return `<a href="#${l.key}" ${!q && route === l.key ? 'aria-current="page"' : ""}>${esc(l.name)}<small>${pct(countWatched(ids), ids.length)}%</small></a>`;
+    }).join("")
     + `<a href="#topics" ${!q && route === "topics" ? 'aria-current="page"' : ""}>Topics</a>`
     + `<a href="#about" ${!q && route === "about" ? 'aria-current="page"' : ""}>About</a>`;
   $("#progress-count").textContent = `${watched.size} lessons watched`;
