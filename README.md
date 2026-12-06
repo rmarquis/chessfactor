@@ -65,6 +65,8 @@ npm run check    # type-check site/js (also runs in CI on every push and pull re
 
 When `scripts/build.py` changes the shape of `paths.json`, update `site/js/types.d.ts` to match.
 
+- A home page (the default, also reached from the logo): a short pitch, *Continue* (or *Start learning*),
+  the map, the topic tracks, and a level chooser.
 - One tab per level, with units as collapsible cards numbered 1…n in each level, plus *Extra* units for any
   lessons that fit no unit (currently none). Whether a unit is official or reconstructed is not shown in the courses
   or maps, only on the **About** page.

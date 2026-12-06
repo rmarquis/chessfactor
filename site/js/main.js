@@ -1,16 +1,17 @@
-// Entry point: routing (#map, #<level>, #topics, #about, or a search), page-wide events, and loading
-// data/paths.json.
+// Entry point: routing (home, #map, #<level>, #topics, #about, or a search), page-wide events, and
+// loading data/paths.json.
 import { DATA, setData, watched, save, openUnits, pending, countWatched, setRenderer, rerender } from "./state.js";
 import { ui, $, closest, esc, pct } from "./util.js";
 import { renderLevel, renderTopics, renderSearch } from "./courses.js";
 import { renderMap, metroBeforeRender, metroAfterRender, initMap } from "./map.js";
 import { renderAbout } from "./about.js";
+import { renderHome, initHome } from "./home.js";
 import { play, initPlayer } from "./player.js";
 import { renderProgress, initProgress } from "./progress.js";
 
 function currentRoute() {
   const h = location.hash.slice(1);
-  return DATA.levels.some((l) => l.key === h) || h === "topics" || h === "map" || h === "about" ? h : "map";
+  return DATA.levels.some((l) => l.key === h) || h === "topics" || h === "map" || h === "about" ? h : "home";   // home: "", #home, or unknown
 }
 
 /** @param {string} route */
@@ -18,7 +19,8 @@ function renderView(route) {
   const q = ui.search.value.trim();
   if (q) return renderSearch(q);
   const level = DATA.levels.find((l) => l.key === route);
-  return level ? renderLevel(level) : route === "topics" ? renderTopics() : route === "about" ? renderAbout() : renderMap();
+  return level ? renderLevel(level) : route === "topics" ? renderTopics() : route === "about" ? renderAbout()
+    : route === "map" ? renderMap() : renderHome();
 }
 
 function render() {
@@ -82,6 +84,7 @@ function initEvents() {
 
 setRenderer(render);
 initMap();
+initHome();
 initEvents();
 initPlayer();
 initProgress();

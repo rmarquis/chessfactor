@@ -4,6 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chess Learning Paths</title>
+  <meta name="description" content="ChessFactor's free video chess curriculum, rebuilt from its YouTube lessons: five levels from first moves to 1600+, with a metro map of every unit and progress saved in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chess Learning Paths">
+  <meta property="og:description" content="ChessFactor's free video chess curriculum, rebuilt: five levels from first moves to 1600+, by IMs and GMs.">
+  <meta property="og:url" content="https://rmarquis.github.io/chessfactor/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -11,7 +16,7 @@
   <header class="top">
     <div class="wrap">
       <div class="top-row">
-        <div class="brand">
+        <div class="brand"><a class="brand-link" href="#home" title="Home">
           <!-- logo: a knight's move drawn as a metro route on a 3x3 board (same drawing as favicon.svg) -->
           <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
             <clipPath id="logo-board"><rect x="1" y="1" width="30" height="30" rx="6"/></clipPath>
@@ -24,7 +29,7 @@
             <circle cx="16" cy="6" r="3.4" fill="var(--card)" stroke="var(--accent)" stroke-width="2.2"/>
           </svg>
           <h1>Chess Learning Paths</h1>
-        </div>
+        </a></div>
         <div class="progress-menu">
           <button class="progress-btn" id="progress-btn" aria-expanded="false" aria-controls="progress-panel">
             <span id="progress-count"></span><span class="hint-dot" id="hint-dot" hidden></span>
