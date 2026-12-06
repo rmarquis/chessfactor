@@ -88,6 +88,10 @@ h3.cat { margin: 24px 0 10px; font-size: 1rem; color: var(--muted); text-transfo
 .top-row .brand { flex: 1; min-width: 0; }
 .top-row .sub { flex-basis: 100%; }   /* full width under the title and the progress button */
 .progress-menu { position: relative; flex: none; }
+.gh-link { flex: none; display: grid; place-items: center; width: 30px; height: 30px; margin-left: -4px;
+  border: 1px solid var(--line); border-radius: 50%; color: var(--muted); }
+.gh-link:hover { color: var(--ink); border-color: var(--muted); }
+.gh-link svg { width: 16px; height: 16px; }
 .progress-btn { background: transparent; color: var(--muted); border-color: var(--line); font-size: .85rem;
   padding: 4px 12px; border-radius: 999px; position: relative; white-space: nowrap; }
 .progress-btn:hover, .progress-btn[aria-expanded="true"] { color: var(--ink); border-color: var(--muted); }
