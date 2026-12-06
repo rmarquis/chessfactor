@@ -21,6 +21,8 @@
 # endgames). On the city map a unit with `also` is an interchange: those lines run through it as well.
 # `official` maps a theme to the category of ChessFactor's published path composition, used by the
 # build report to compare our tagging with the official mix.
+# A unit's optional `coach` is used for its lessons whose YouTube title names no coach (shown under
+# each lesson title). `coach_playlists` and `coach_videos` (at the end) do the same per playlist or lesson.
 [[theme]]
 key = "foundations"
 name = "Foundations"
@@ -122,6 +124,7 @@ official = { units = 10, hours = 18.5, exercises = 600, composition = { strategy
   title = "Basic Tactics - Part I"
   theme = "tactics"
   status = "confirmed"
+  coach = "IM Alex Astaneh"          # its unlisted videos have bare titles without the coach
   playlist = "PL9RQPxG_e-Lmllo_8Za-d6RpjBFJmrdCV"
 
   [[level.unit]]
@@ -672,3 +675,15 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
 "PL9RQPxG_e-Ln_veobHkgLEdjKEdupFgyG" = ""       # Top Chess Gambits
 "PL9RQPxG_e-LmkUS0hDMsaRBgrJ5iw27DI" = ""       # Opening Tricks and Traps
 "PL9RQPxG_e-LnwIWNx839n11UU--upwBpB" = ""       # Crazy & Exotic Openings
+
+# ---------------------------------------------------------------------------------------------------------
+# Coach playlists: their lessons whose YouTube title names no coach are credited to the playlist's coach.
+# Every named lesson in these playlists is by that coach; the unnamed ones are unlisted unit videos.
+
+[coach_playlists]
+"PL9RQPxG_e-LlGO4FHVMxvCi73oDp1NrpP" = "GM Sam Shankland"   # Advanced Positional Play
+"PL9RQPxG_e-Lma8xlOMgeaVj80oUb5MiDV" = "GM Sam Shankland"   # Advanced Strategy
+
+# Single lessons whose coach is clear from their series, though their own title names none.
+[coach_videos]
+"CH35UUydilY" = "IM Alex Astaneh"   # Weak Squares - Part II (Part I is his "Be aware of Weak Squares")

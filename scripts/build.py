@@ -51,6 +51,22 @@ def main():
     problems, used = [], Counter()
     levels_out = []
 
+    # Coach playlists: their lessons whose title names no coach are by that playlist's coach.
+    for pid, coach in cur.get("coach_playlists", {}).items():
+        if pid not in playlists:
+            problems.append(f"coach playlists: unknown playlist {pid}")
+            continue
+        for vid in playlists[pid]["videos"]:
+            if vid in videos and not videos[vid]["coach"]:
+                videos[vid]["coach"] = coach
+    for vid, coach in cur.get("coach_videos", {}).items():
+        if vid not in videos:
+            problems.append(f"coach videos: unknown video {vid}")
+        elif videos[vid]["coach"]:
+            problems.append(f"coach videos: {vid} already has a coach ({videos[vid]['coach']})")
+        else:
+            videos[vid]["coach"] = coach
+
     for lvl in cur["level"]:
         units_out = []
         for u in lvl["unit"]:
@@ -59,6 +75,8 @@ def main():
                 if vid not in videos:
                     problems.append(f"{lvl['name']} / {u['title']}: unknown video id {vid}")
                 used[vid] += 1
+                if u.get("coach") and vid in videos and not videos[vid]["coach"]:
+                    videos[vid]["coach"] = u["coach"]     # coach of a unit whose titles don't name one
             units_out.append({
                 "number": u.get("number"), "guessed_number": u.get("guessed_number"),
                 "title": u["title"], "status": u["status"], "theme": u.get("theme"), "also": u.get("also", []),
