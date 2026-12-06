@@ -49,8 +49,9 @@ export function renderAbout() {
       <p class="arch-cap">As published on chessfactor.com (Wayback Machine snapshots, 2019–2024), and what is on YouTube today.</p>
       <div class="arch-scroll"><table class="arch"><thead><tr><th>Path</th><th>Rating</th><th>Units</th><th>Video</th><th>Exercises</th>
         <th>Units here</th><th>Video here</th></tr></thead><tbody>${sizes}</tbody></table></div>
-      <p class="arch-cap"><span class="badge confirmed">Official unit</span> taken as-is from a ChessFactor unit playlist ·
-        <span class="badge inferred">Reconstructed</span> grouped by us · <span class="badge unplaced">Extra</span> level lessons that fit no unit</p>
+      <p class="arch-cap"><span class="item"><span class="badge confirmed">Official unit</span> taken as-is from a ChessFactor unit playlist</span> ·
+        <span class="item"><span class="badge inferred">Reconstructed</span> grouped by us</span> ·
+        <span class="item"><span class="badge unplaced">Extra</span> level lessons that fit no unit</span></p>
       ${levels}
     </div>`;
 }

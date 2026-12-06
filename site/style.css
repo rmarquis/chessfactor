@@ -314,7 +314,7 @@ kbd { font: inherit; font-size: .7rem; border: 1px solid var(--line); border-rad
 .mp-nav h4 .swatch { width: 12px; vertical-align: middle; }
 
 /* ---------- about ---------- */
-.about p { max-width: 70ch; }
+.arch-cap .item { white-space: nowrap; }   /* a legend item never breaks in the middle */
 .about .badge { margin-left: 0; }
 .arch-scroll { overflow-x: auto; }
 table.arch { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
