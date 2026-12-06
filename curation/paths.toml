@@ -653,77 +653,22 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
   ]
 
 # ---------------------------------------------------------------------------------------------------------
-# Opening tree for the Topics view: every opening playlist, grouped by first move. Each line lists its
-# playlists as versions (e.g. the same course in 3D and 2D); the build checks that none is missing.
+# First move of each opening playlist, shown after its title in Topics ("" for none, e.g. gambits & traps).
+# The build checks that every opening playlist is listed.
 
-[[opening_group]]
-first = "1.e4"
-name = "1.e4 e5 · Open games"
-
-  [[opening_group.line]]
-  name = "Italian Game"
-  playlists = ["PL9RQPxG_e-LlwrRs1AbpHiQ4sAdERLfIf"]
-
-  [[opening_group.line]]
-  name = "Ruy Lopez"
-  playlists = ["PL9RQPxG_e-Ln9GUjOTX3Zb84PqZTg5Zp3"]
-
-  [[opening_group.line]]
-  name = "King's Gambit"
-  playlists = ["PL9RQPxG_e-LmOmOUpzD9w-bzZDh0rry6h"]
-
-[[opening_group]]
-first = "1.e4"
-name = "1.e4 · Semi-open defences"
-
-  [[opening_group.line]]
-  name = "Sicilian Defense"
-  playlists = ["PL9RQPxG_e-LlZd1KglWCASjaLv0cjUpzX", "PL9RQPxG_e-Lk5kqWNNYfnZ_LgtVY4dp4X"]   # 3D, 2D
-
-  [[opening_group.line]]
-  name = "French Defense"
-  playlists = ["PL9RQPxG_e-Lm9gKP5T7dzUuhw_D45SDLP"]
-
-  [[opening_group.line]]
-  name = "Caro-Kann Defense"
-  playlists = ["PL9RQPxG_e-LmXOjbqXE_Pccyy7pvRUI1O"]
-
-[[opening_group]]
-first = "1.d4"
-name = "1.d4 · Queen's pawn openings"
-
-  [[opening_group.line]]
-  name = "Queen's Gambit"
-  playlists = ["PL9RQPxG_e-Ln7LKSgIniZQNV0gflmcK5K", "PL9RQPxG_e-LnO2-rAaXtuzGi18UTaGTGg"]   # original, 2D re-upload
-
-  [[opening_group.line]]
-  name = "Catalan"
-  playlists = ["PL9RQPxG_e-LknXaRUkDzgqHQmUmHbVuxl"]
-
-  [[opening_group.line]]
-  name = "London System"
-  playlists = ["PL9RQPxG_e-Ln-2uIhSws3CO47PQlADUhx"]
-
-[[opening_group]]
-first = "1.c4"
-name = "1.c4 · Flank openings"
-
-  [[opening_group.line]]
-  name = "English Opening"
-  playlists = ["PL9RQPxG_e-LmVMgHtPDAFX492LiVoAOJE"]
-
-[[opening_group]]
-first = "Any"
-name = "Gambits, traps & surprises"
-
-  [[opening_group.line]]
-  name = "Top Chess Gambits"
-  playlists = ["PL9RQPxG_e-Ln_veobHkgLEdjKEdupFgyG"]
-
-  [[opening_group.line]]
-  name = "Opening Tricks and Traps"
-  playlists = ["PL9RQPxG_e-LmkUS0hDMsaRBgrJ5iw27DI"]
-
-  [[opening_group.line]]
-  name = "Crazy & Exotic Openings"
-  playlists = ["PL9RQPxG_e-LnwIWNx839n11UU--upwBpB"]
+[opening_moves]
+"PL9RQPxG_e-LlwrRs1AbpHiQ4sAdERLfIf" = "1.e4"   # Italian Game
+"PL9RQPxG_e-Ln9GUjOTX3Zb84PqZTg5Zp3" = "1.e4"   # Ruy Lopez
+"PL9RQPxG_e-LmOmOUpzD9w-bzZDh0rry6h" = "1.e4"   # King's Gambit
+"PL9RQPxG_e-LlZd1KglWCASjaLv0cjUpzX" = "1.e4"   # Sicilian Defense (3D)
+"PL9RQPxG_e-Lk5kqWNNYfnZ_LgtVY4dp4X" = "1.e4"   # Sicilian Defense (2D)
+"PL9RQPxG_e-Lm9gKP5T7dzUuhw_D45SDLP" = "1.e4"   # French Defense
+"PL9RQPxG_e-LmXOjbqXE_Pccyy7pvRUI1O" = "1.e4"   # Caro-Kann Defense
+"PL9RQPxG_e-Ln7LKSgIniZQNV0gflmcK5K" = "1.d4"   # Queen's Gambit (original)
+"PL9RQPxG_e-LnO2-rAaXtuzGi18UTaGTGg" = "1.d4"   # Queen's Gambit (2D)
+"PL9RQPxG_e-LknXaRUkDzgqHQmUmHbVuxl" = "1.d4"   # Catalan
+"PL9RQPxG_e-Ln-2uIhSws3CO47PQlADUhx" = "1.d4"   # London System
+"PL9RQPxG_e-LmVMgHtPDAFX492LiVoAOJE" = "1.c4"   # English Opening
+"PL9RQPxG_e-Ln_veobHkgLEdjKEdupFgyG" = ""       # Top Chess Gambits
+"PL9RQPxG_e-LmkUS0hDMsaRBgrJ5iw27DI" = ""       # Opening Tricks and Traps
+"PL9RQPxG_e-LnwIWNx839n11UU--upwBpB" = ""       # Crazy & Exotic Openings

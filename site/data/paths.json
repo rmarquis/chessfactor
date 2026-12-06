@@ -1125,7 +1125,8 @@
     "ZWOaonwNGlM",
     "alLPVK4wCiA",
     "ruu4d_nG1TE"
-   ]
+   ],
+   "first_move": "1.e4"
   },
   {
    "id": "PL9RQPxG_e-LnDvvzEy20tEqjPZKuGOLrT",
@@ -1251,7 +1252,8 @@
     "fatULnQRPZ4",
     "brtafGXzj00",
     "ebJW67yX93g"
-   ]
+   ],
+   "first_move": "1.e4"
   },
   {
    "id": "PL9RQPxG_e-LlBUI26f3OqnnCTwYtQHWFY",
@@ -1285,7 +1287,8 @@
     "mwgDBoNty2U",
     "dHkYfxme6Zc",
     "ZK3LGv1_DSo"
-   ]
+   ],
+   "first_move": "1.d4"
   },
   {
    "id": "PL9RQPxG_e-LmVMgHtPDAFX492LiVoAOJE",
@@ -1294,7 +1297,8 @@
    "videos": [
     "R3HDOPWmHHs",
     "HfziPP7W-rM"
-   ]
+   ],
+   "first_move": "1.c4"
   },
   {
    "id": "PL9RQPxG_e-Lm6GDFs7a7DSbQziCjeDS1W",
@@ -1353,7 +1357,8 @@
     "GDdn5sP2WFc",
     "qsoHSfdKxMI",
     "Fbmb5ZBG4DM"
-   ]
+   ],
+   "first_move": "1.e4"
   },
   {
    "id": "PL9RQPxG_e-Lkff1QDLxNfcTr91AujTr3Y",
@@ -1383,7 +1388,8 @@
     "yBSEB2SeFXE",
     "jmj47Gzplzc",
     "sKfwNPiFIhw"
-   ]
+   ],
+   "first_move": "1.e4"
   },
   {
    "id": "PL9RQPxG_e-Lkpq63m0Vl_780qd5RYXKEA",
@@ -1466,7 +1472,8 @@
     "J5Qr_3boEqM",
     "fsB2cNjFeg4",
     "-wgynqCpOmY"
-   ]
+   ],
+   "first_move": "1.d4"
   },
   {
    "id": "PL9RQPxG_e-LngCUN6Wjfy6-eCXYJazAZa",
@@ -1575,7 +1582,8 @@
     "ckk1pjyfMXQ",
     "TSTnJNs9wdw",
     "TUoXHQTwBfM"
-   ]
+   ],
+   "first_move": "1.d4"
   },
   {
    "id": "PL9RQPxG_e-LnO2-rAaXtuzGi18UTaGTGg",
@@ -1588,7 +1596,8 @@
     "e1t_UEltWgA",
     "sZMnd9oSpa0",
     "KkZOzMa9jNc"
-   ]
+   ],
+   "first_move": "1.d4"
   },
   {
    "id": "PL9RQPxG_e-Ln9GUjOTX3Zb84PqZTg5Zp3",
@@ -1606,7 +1615,8 @@
     "X1tFgq8el-E",
     "U9sN1q8MrTM",
     "pFHTDarB_uo"
-   ]
+   ],
+   "first_move": "1.e4"
   },
   {
    "id": "PL9RQPxG_e-Lk5kqWNNYfnZ_LgtVY4dp4X",
@@ -1618,7 +1628,8 @@
     "T7Lk6Dtv3Bc",
     "OXINGVBw2KM",
     "9MZLx0SU1Tc"
-   ]
+   ],
+   "first_move": "1.e4"
   },
   {
    "id": "PL9RQPxG_e-LlZd1KglWCASjaLv0cjUpzX",
@@ -1631,7 +1642,8 @@
     "BHmkVqM_zJQ",
     "F9KtuwB4xIc",
     "BLDSqzILdBg"
-   ]
+   ],
+   "first_move": "1.e4"
   },
   {
    "id": "PL9RQPxG_e-LkcGMtEIlINxAcr1Qg2RhNJ",
@@ -1695,163 +1707,6 @@
     "vppbWFvHi1o",
     "6mDzYUE_zqo",
     "PzmTEz2hlak"
-   ]
-  }
- ],
- "opening_tree": [
-  {
-   "first": "1.e4",
-   "name": "1.e4 e5 · Open games",
-   "lines": [
-    {
-     "name": "Italian Game",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-LlwrRs1AbpHiQ4sAdERLfIf",
-       "label": ""
-      }
-     ]
-    },
-    {
-     "name": "Ruy Lopez",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-Ln9GUjOTX3Zb84PqZTg5Zp3",
-       "label": ""
-      }
-     ]
-    },
-    {
-     "name": "King's Gambit",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-LmOmOUpzD9w-bzZDh0rry6h",
-       "label": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "first": "1.e4",
-   "name": "1.e4 · Semi-open defences",
-   "lines": [
-    {
-     "name": "Sicilian Defense",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-LlZd1KglWCASjaLv0cjUpzX",
-       "label": "3D"
-      },
-      {
-       "playlist": "PL9RQPxG_e-Lk5kqWNNYfnZ_LgtVY4dp4X",
-       "label": "2D"
-      }
-     ]
-    },
-    {
-     "name": "French Defense",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-Lm9gKP5T7dzUuhw_D45SDLP",
-       "label": ""
-      }
-     ]
-    },
-    {
-     "name": "Caro-Kann Defense",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-LmXOjbqXE_Pccyy7pvRUI1O",
-       "label": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "first": "1.d4",
-   "name": "1.d4 · Queen's pawn openings",
-   "lines": [
-    {
-     "name": "Queen's Gambit",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-Ln7LKSgIniZQNV0gflmcK5K",
-       "label": "Original"
-      },
-      {
-       "playlist": "PL9RQPxG_e-LnO2-rAaXtuzGi18UTaGTGg",
-       "label": "2D"
-      }
-     ]
-    },
-    {
-     "name": "Catalan",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-LknXaRUkDzgqHQmUmHbVuxl",
-       "label": ""
-      }
-     ]
-    },
-    {
-     "name": "London System",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-Ln-2uIhSws3CO47PQlADUhx",
-       "label": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "first": "1.c4",
-   "name": "1.c4 · Flank openings",
-   "lines": [
-    {
-     "name": "English Opening",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-LmVMgHtPDAFX492LiVoAOJE",
-       "label": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "first": "Any",
-   "name": "Gambits, traps & surprises",
-   "lines": [
-    {
-     "name": "Top Chess Gambits",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-Ln_veobHkgLEdjKEdupFgyG",
-       "label": ""
-      }
-     ]
-    },
-    {
-     "name": "Opening Tricks and Traps",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-LmkUS0hDMsaRBgrJ5iw27DI",
-       "label": ""
-      }
-     ]
-    },
-    {
-     "name": "Crazy & Exotic Openings",
-     "versions": [
-      {
-       "playlist": "PL9RQPxG_e-LnwIWNx839n11UU--upwBpB",
-       "label": ""
-      }
-     ]
-    }
    ]
   }
  ],

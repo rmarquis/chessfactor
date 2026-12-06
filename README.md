@@ -72,8 +72,8 @@ It must be served over HTTP: it loads `data/paths.json` with `fetch`, and YouTub
   the next unit.
 - **About**: how the courses were rebuilt, the original path sizes vs what is on YouTube, and every unit with its
   source (official unit playlist, reconstructed or extra), its original or guessed number, and curation notes
-- Topic tracks: openings as a tree by first move (1.e4 / 1.d4 / 1.c4 / gambits & traps, with 3D/2D versions
-  side by side), plus strategy, tactics, endgames, visualization…; and search across all lessons
+- Topic tracks: openings (with their first move: 1.e4, 1.d4, 1.c4), strategy, tactics, endgames, visualization…;
+  and search across all lessons
 
 ## Notes on the reconstruction
 
