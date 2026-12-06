@@ -30,7 +30,7 @@ h1 { margin: 0; font-size: 1.5rem; }
 #search { width: 100%; padding: 8px 12px; border-radius: var(--radius); border: 1px solid var(--line);
   background: var(--bg); color: var(--ink); font: inherit; }
 
-main { padding-top: 20px; padding-bottom: 20px; }
+main.wrap { padding-top: 28px; padding-bottom: 20px; }   /* .wrap would otherwise reset them to 0 */
 .level-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
 .level-head h2 { margin: 0; }
 .level-head .stats { color: var(--muted); }
