@@ -9,8 +9,28 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <h1>Chess Learning Paths</h1>
-      <p class="sub">The ChessFactor video curriculum, rebuilt from its free YouTube lessons.</p>
+      <div class="top-row">
+        <div>
+          <h1>Chess Learning Paths</h1>
+          <p class="sub">The ChessFactor video curriculum, rebuilt from its free YouTube lessons.</p>
+        </div>
+        <div class="progress-menu">
+          <button class="progress-btn" id="progress-btn" aria-expanded="false" aria-controls="progress-panel">
+            <span id="progress-count"></span><span class="hint-dot" id="hint-dot" hidden></span>
+          </button>
+          <div class="progress-panel" id="progress-panel" hidden>
+            <strong>Your progress</strong>
+            <p>Saved in this browser only. Export it to back it up or move it to another device.</p>
+            <p class="backup-status" id="backup-status"></p>
+            <div class="progress-actions">
+              <button class="ghost" id="export">Export</button>
+              <button class="ghost" id="import">Import…</button>
+              <input type="file" id="import-file" accept=".json,application/json" hidden>
+            </div>
+            <p id="progress-msg" role="status"></p>
+          </div>
+        </div>
+      </div>
       <nav id="tabs" class="tabs" aria-label="Levels"></nav>
       <input id="search" type="search" placeholder="Search all lessons…" aria-label="Search all lessons">
     </div>
@@ -19,17 +39,8 @@
   <main id="view" class="wrap"></main>
 
   <footer class="wrap foot">
-    <div class="progress-tools">
-      <strong>Your progress</strong>
-      <span id="progress-count"></span>
-      <button class="ghost" id="export">Export</button>
-      <button class="ghost" id="import">Import…</button>
-      <input type="file" id="import-file" accept=".json,application/json" hidden>
-      <span id="progress-msg" role="status"></span>
-    </div>
     <p>Independent, non-commercial project, not affiliated with ChessFactor. All lessons are hosted on
-      <a href="https://www.youtube.com/@Chessfactor" target="_blank" rel="noopener">YouTube</a> and belong to their creators.
-      Progress is stored only in this browser: use Export to back it up or move it to another device.</p>
+      <a href="https://www.youtube.com/@Chessfactor" target="_blank" rel="noopener">YouTube</a> and belong to their creators.</p>
     <p><strong>Extra</strong> units are bonus lessons of a level, outside its main path.
       <a href="#about">How these courses were rebuilt</a></p>
   </footer>

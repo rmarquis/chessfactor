@@ -783,7 +783,7 @@ function render() {
     }).join("")
     + `<a href="#topics" ${!q && route === "topics" ? 'aria-current="page"' : ""}>Topics</a>`
     + `<a href="#about" ${!q && route === "about" ? 'aria-current="page"' : ""}>About</a>`;
-  $("#progress-count").textContent = `${watched.size} lessons watched`;
+  renderProgress();
   const scroll = window.scrollY;
   metroBeforeRender();
   $("#view").classList.toggle("wide", !q && route === "map");
@@ -849,7 +849,37 @@ $("#player-done").addEventListener("click", () => {
   const next = queue.slice(queuePos + 1).find((id) => !watched.has(id));
   next ? play(next, queue) : closePlayer();
 });
-/* ---------- export / import ---------- */
+/* ---------- progress menu: count, backup hint, export / import ---------- */
+// The last export ({ at: ISO date, ids: [...] }) decides the hint: a dot on the button once enough
+// lessons are not in any export and the last one (if any) is old.
+const EXPORT_STORE = "chesspaths.lastExport.v1";
+const HINT_MIN_UNSAVED = 5, HINT_MIN_DAYS = 7;
+const lastExport = () => { try { return JSON.parse(localStorage.getItem(EXPORT_STORE)); } catch { return null; } };
+function renderProgress() {
+  const last = lastExport();
+  const inExport = new Set(last?.ids || []);
+  const unsaved = [...watched].filter((id) => !inExport.has(id)).length;
+  const days = last ? (Date.now() - Date.parse(last.at)) / 864e5 : Infinity;
+  const hint = unsaved >= HINT_MIN_UNSAVED && days >= HINT_MIN_DAYS;
+  $("#progress-count").textContent = `✓ ${watched.size} watched`;
+  $("#hint-dot").hidden = !hint;
+  $("#progress-btn").setAttribute("aria-label", `Your progress: ${watched.size} lessons watched${hint ? ", not backed up recently" : ""}`);
+  const when = days < 1 ? "today" : days < 2 ? "yesterday" : `${Math.floor(days)} days ago`;
+  const status = $("#backup-status");
+  status.textContent = !last ? (watched.size ? "Never exported." : "Nothing to back up yet.")
+    : `Last export: ${when}` + (unsaved ? ` · ${unsaved} lesson${unsaved === 1 ? "" : "s"} watched since` : " · up to date");
+  status.classList.toggle("stale", hint);
+}
+function toggleProgress(open = $("#progress-panel").hidden) {
+  $("#progress-panel").hidden = !open;
+  $("#progress-btn").setAttribute("aria-expanded", open);
+}
+$("#progress-btn").addEventListener("click", () => toggleProgress());
+document.addEventListener("click", (e) => { if (!e.target.closest(".progress-menu")) toggleProgress(false); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !$("#progress-panel").hidden) { toggleProgress(false); $("#progress-btn").focus(); }
+});
+
 const VIDEO_ID = /^[\w-]{11}$/;
 function flash(msg, isError = false) {
   const el = $("#progress-msg");
@@ -864,6 +894,8 @@ $("#export").addEventListener("click", () => {
   const a = Object.assign(document.createElement("a"), { href: url, download: `chess-paths-progress-${data.exported.slice(0, 10)}.json` });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+  localStorage.setItem(EXPORT_STORE, JSON.stringify({ at: data.exported, ids: data.watched }));
+  renderProgress();
   flash(`Exported ${watched.size} watched lessons.`);
 });
 $("#import").addEventListener("click", () => $("#import-file").click());

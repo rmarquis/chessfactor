@@ -79,11 +79,26 @@ h3.cat { margin: 24px 0 10px; font-size: 1rem; color: var(--muted); text-transfo
 .empty { color: var(--muted); padding: 24px 0; }
 
 .foot { color: var(--muted); font-size: .85rem; padding-bottom: 32px; }
-.progress-tools { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 12px 16px;
-  margin: 8px 0 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
-.progress-tools strong { color: var(--ink); }
-.progress-tools button { font-size: .85rem; padding: 4px 12px; }
-#progress-msg { color: var(--accent); }
+
+/* ---------- progress menu (header, upper right) ---------- */
+.top-row { display: flex; align-items: flex-start; gap: 12px; }
+.top-row > :first-child { flex: 1; min-width: 0; }
+.progress-menu { position: relative; flex: none; }
+.progress-btn { background: transparent; color: var(--muted); border-color: var(--line); font-size: .85rem;
+  padding: 4px 12px; border-radius: 999px; position: relative; white-space: nowrap; }
+.progress-btn:hover, .progress-btn[aria-expanded="true"] { color: var(--ink); border-color: var(--muted); }
+.hint-dot { position: absolute; top: -2px; right: -2px; width: 9px; height: 9px; border-radius: 50%;
+  background: var(--warn-ink); box-shadow: 0 0 0 2px var(--card); }
+.progress-panel { position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; width: min(300px, calc(100vw - 32px));
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / .12); font-size: .85rem; color: var(--muted); }
+.progress-panel strong { color: var(--ink); }
+.progress-panel p { margin: 4px 0 8px; }
+.backup-status.stale { color: var(--warn-ink); }
+.progress-actions { display: flex; gap: 8px; }
+.progress-actions button { font-size: .85rem; padding: 4px 12px; }
+#progress-msg { color: var(--accent); margin: 8px 0 0; }
+#progress-msg:empty { display: none; }
 #progress-msg.error { color: #c0392b; }
 
 dialog#player { width: min(960px, 96vw); padding: 0; border: none; border-radius: var(--radius);
