@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!--
+  Source of site/og-image.png, the link preview image (Open Graph, 1200x630).
+  To regenerate it, screenshot this page at exactly 1200x630, e.g. with Edge or Chrome:
+    msedge --headless=new --hide-scrollbars --window-size=1200,630 --screenshot=site/og-image.png scripts/og_image.html
+  (give the browser this file's absolute path or a file:// URL). Colours are the site's light theme.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { background: #f7f6f2; color: #1d1d1b; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; position: relative; }
+  .metro { position: absolute; inset: 0; }
+  .text { position: absolute; left: 84px; top: 92px; width: 600px; }
+  .logo { width: 132px; height: 132px; display: block; margin-bottom: 34px; filter: drop-shadow(0 6px 14px rgb(0 0 0 / .08)); }
+  h1 { margin: 0; font-size: 68px; line-height: 1.02; letter-spacing: -.02em; font-weight: 800; }
+  p { margin: 22px 0 0; font-size: 29px; line-height: 1.35; color: #3d3c38; }
+  .facts { margin-top: 30px; font-size: 23px; color: #2f6b4f; font-weight: 600; }
+  .facts span + span::before { content: "·"; margin: 0 12px; color: #9c9b95; }
+</style>
+</head>
+<body>
+  <!-- a few metro lines in the map's theme colours, running off the right edge -->
+  <svg class="metro" viewBox="0 0 1200 630" aria-hidden="true">
+    <g fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+      <path stroke="#257de0" d="M760 -20 V140 L860 240 H1220"/>
+      <path stroke="#f47230" d="M700 650 V470 L800 370 H960 L1060 270 V-20"/>
+      <path stroke="#00b894" d="M1220 520 H1000 L900 420 V280 L860 240"/>
+      <path stroke="#6a4ce2" d="M860 650 V560 L960 470 H1220"/>
+      <path stroke="#ec4647" d="M1160 -20 V160 L1060 270"/>
+      <path stroke="#f2a600" d="M700 470 H620 L560 530 V650"/>
+    </g>
+    <g fill="#ffffff" stroke="#1d1d1b" stroke-width="5">
+      <circle cx="760" cy="140" r="16"/><circle cx="860" cy="240" r="22" stroke-width="7"/><circle cx="1000" cy="240" r="16"/>
+      <circle cx="700" cy="470" r="16"/><circle cx="800" cy="370" r="16"/><circle cx="960" cy="370" r="16"/>
+      <circle cx="1060" cy="270" r="22" stroke-width="7"/><circle cx="1060" cy="120" r="16"/>
+      <circle cx="900" cy="420" r="22" stroke-width="7"/><circle cx="1000" cy="520" r="16"/><circle cx="1140" cy="520" r="16"/>
+      <circle cx="960" cy="470" r="16"/><circle cx="1120" cy="470" r="16"/><circle cx="1160" cy="160" r="16"/>
+    </g>
+  </svg>
+  <div class="text">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+      <clipPath id="b"><rect x="1" y="1" width="30" height="30" rx="6"/></clipPath>
+      <g clip-path="url(#b)"><rect x="1" y="1" width="30" height="30" fill="#ffffff"/>
+        <g fill="#e3e1da"><rect x="1" y="1" width="10" height="10"/><rect x="21" y="1" width="10" height="10"/>
+          <rect x="11" y="11" width="10" height="10"/><rect x="1" y="21" width="10" height="10"/><rect x="21" y="21" width="10" height="10"/></g></g>
+      <rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="#e3e1da" stroke-width=".6"/>
+      <path d="M6 26 V10 L10 6 H16" fill="none" stroke="#2f6b4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="6" cy="26" r="3.4" fill="#ffffff" stroke="#2f6b4f" stroke-width="2.2"/>
+      <circle cx="16" cy="6" r="3.4" fill="#ffffff" stroke="#2f6b4f" stroke-width="2.2"/>
+    </svg>
+    <h1>Chess Learning<br>Paths</h1>
+    <p>ChessFactor's free video curriculum, rebuilt from its YouTube lessons.</p>
+    <div class="facts"><span>5 levels</span><span>249 lessons</span><span>13 titled coaches</span></div>
+  </div>
+</body>
+</html>
