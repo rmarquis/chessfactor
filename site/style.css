@@ -296,7 +296,7 @@ kbd { font: inherit; font-size: .7rem; border: 1px solid var(--line); border-rad
 .show-route .croute.on, .show-route .croute.hot { opacity: 1; }
 .show-route .routes:has(.croute.hot) .croute.on:not(.hot) { opacity: 0; }
 .croute .halo { stroke: var(--bg); stroke-width: 6; stroke-linecap: round; opacity: .85; }
-.croute .step { stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
+.croute .step { stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 1 5; }   /* dotted: a suggested path, not a line */
 .croute .arrow { fill: var(--ink); }
 .croute .done { opacity: .3; }
 .st .ix-ring { fill: var(--card); stroke: var(--ink); stroke-width: 2.5; }
