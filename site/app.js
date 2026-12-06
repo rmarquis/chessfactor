@@ -535,13 +535,19 @@ function metroPanel(s, L) {
 /* --- metro interactions --- */
 const labelW = () => $(".metro-rows")?.offsetWidth || 0;    // the line map's sticky line names column
 const headH = () => $(".metro-head")?.getBoundingClientRect().height || 0;   // ...and its sticky level header
-function metroScrollTo(key, smooth = true) {
+const topH = () => { const t = $(".top"); return t && getComputedStyle(t).position === "sticky" ? t.offsetHeight : 0; };
+// the map scrolls sideways in its box and up/down with the page
+function metroScrollTo(key, smooth = true, vertical = true) {
   const sc = $(".metro-scroll"), g = sc && sc.querySelector(`.st[data-st="${CSS.escape(key)}"]`);
   if (!g) return;
   const c = g.querySelector(".disc"), lw = labelW(), hh = headH();
   const x = lw + c.cx.baseVal.value, y = hh + c.cy.baseVal.value;
-  sc.scrollTo({ left: x - lw - (sc.clientWidth - lw) / 2, top: y - hh - (sc.clientHeight - hh) / 2,
-    behavior: smooth ? "smooth" : "auto" });
+  const behavior = smooth ? "smooth" : "auto";
+  sc.scrollTo({ left: x - lw - (sc.clientWidth - lw) / 2, behavior });
+  if (vertical) {
+    const r = c.getBoundingClientRect(), th = topH();
+    window.scrollBy({ top: (r.top + r.bottom) / 2 - (th + (innerHeight - th) / 2), behavior });
+  }
 }
 function metroSelect(key, scroll = true) {
   mapState.selected = key;
@@ -550,7 +556,7 @@ function metroSelect(key, scroll = true) {
   const g = key && $(`.metro .st[data-st="${CSS.escape(key)}"]`);
   if (g && scroll) {
     const sc = $(".metro-scroll"), r = g.getBoundingClientRect(), b = sc.getBoundingClientRect();
-    if (r.left < b.left + labelW() || r.right > b.right || r.top < b.top + headH() || r.bottom > b.bottom) metroScrollTo(key);
+    if (r.left < b.left + labelW() || r.right > b.right || r.top < topH() || r.bottom > innerHeight) metroScrollTo(key);
     g.focus({ preventScroll: true });
   }
 }
@@ -559,13 +565,15 @@ function metroZoom(z, ax, ay) {
   z = Math.max(0.4, Math.min(2, z));
   if (!sc || z === zoomOf()) return;
   const lw = labelW(), hh = headH();
-  ax = Math.max(ax ?? (sc.clientWidth + lw) / 2, lw); ay = Math.max(ay ?? sc.clientHeight / 2, hh);
+  const b = sc.getBoundingClientRect();
+  const visTop = Math.max(b.top, topH()), visBottom = Math.min(b.bottom, innerHeight);   // the part on screen
+  ax = Math.max(ax ?? (sc.clientWidth + lw) / 2, lw); ay = Math.max(ay ?? (visTop + visBottom) / 2 - b.top, hh);
   const k = z / zoomOf();
   // keep the map point under (ax, ay) in place
   const left = (sc.scrollLeft + ax - lw) * k - (ax - lw);
-  const top = (sc.scrollTop + ay - hh) * k - (ay - hh);
+  const pageY = scrollY + (ay - hh) * (k - 1);
   mapState.zooms[mapState.mode] = z;
-  mapState.scroll = { left, top, keep: true };
+  mapState.scroll = { left, top: 0, pageY, keep: true };
   render();
 }
 // theme: one theme key or several, space-separated (an interchange highlights all its lines)
@@ -635,13 +643,13 @@ let drag = null;
 document.addEventListener("pointerdown", (e) => {
   const sc = e.target.closest?.(".metro-scroll");
   if (!sc || e.pointerType !== "mouse" || e.button !== 0 || e.target.closest(".st, .lvl, .mrow")) return;
-  drag = { sc, x: e.clientX, y: e.clientY, left: sc.scrollLeft, top: sc.scrollTop };
+  drag = { sc, x: e.clientX, y: e.clientY, left: sc.scrollLeft, top: scrollY };
   sc.classList.add("dragging");
 });
 document.addEventListener("pointermove", (e) => {
   if (!drag) return;
   drag.sc.scrollLeft = drag.left - (e.clientX - drag.x);
-  drag.sc.scrollTop = drag.top - (e.clientY - drag.y);
+  window.scrollTo(0, drag.top - (e.clientY - drag.y));
 });
 document.addEventListener("pointerup", () => { if (drag) { drag.sc.classList.remove("dragging"); drag = null; } });
 document.addEventListener("wheel", (e) => {
@@ -653,14 +661,17 @@ document.addEventListener("wheel", (e) => {
 }, { passive: false });
 
 // keep the metro's scroll, panel scroll and focus across re-renders (progress changes re-render the view)
-// the zoom at which the map fits the window: the height for the line map, all of it for the city map
+// the zoom at which the map fits the window: the width for the city map, the height for the line map
 function fitZoom() {
   const sc = $(".metro-scroll");
   if (mapState.mode === "city") {
-    const L = cityLayout(1);
-    return Math.min((sc.clientWidth - 8) / L.W, (sc.clientHeight - 8) / L.H);
+    // labels keep their size when zooming, so refine against the real width at each guess
+    const avail = sc.clientWidth - 32;            // label widths are estimates: leave a margin
+    let z = avail / cityLayout(1).W;
+    for (let i = 0; i < 4; i++) z *= avail / cityLayout(z).W;
+    return z;
   }
-  return (sc.clientHeight - headH() - 8) / (DATA.themes.length * M.ROW);
+  return (innerHeight - topH() - headH() - 24) / (DATA.themes.length * M.ROW);
 }
 function metroBeforeRender() {
   const sc = $(".metro-scroll");
@@ -672,14 +683,16 @@ function metroAfterRender() {
   const sc = $(".metro-scroll");
   if (!sc) return;
   const mode = mapState.mode;
+  document.documentElement.style.setProperty("--top-h", `${topH()}px`);   // the station panel sticks below the header
   if (!mapState.centered[mode]) {        // first visit: fit the window (keeping labels readable), then go to the next station
     mapState.centered[mode] = true;
-    const fit = Math.max(mode === "city" ? 0.75 : 0.8, Math.min(1, fitZoom()));
+    const fit = Math.max(0.6, Math.min(1, fitZoom()));
     if (Math.abs(fit - zoomOf()) > 0.02) { mapState.zooms[mode] = fit; mapState.centered[mode] = false; render(); return; }
     const n = nextStation(metroLayout());
-    if (n) metroScrollTo(n.key, false);
+    if (n) metroScrollTo(n.key, false, false);   // sideways only: the page stays at the top
   } else if (mapState.scroll) {
-    sc.scrollLeft = mapState.scroll.left; sc.scrollTop = mapState.scroll.top;
+    sc.scrollLeft = mapState.scroll.left;
+    if (mapState.scroll.pageY != null) window.scrollTo(0, mapState.scroll.pageY);
   }
   mapState.scroll = null;
   const p = $(".metro-panel");
