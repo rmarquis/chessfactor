@@ -49,16 +49,28 @@ function render() {
     pending.unit = null;
     if (el instanceof HTMLDetailsElement) {
       el.open = true;
-      el.scrollIntoView({ block: "start" });
-      window.scrollBy(0, -($(".top")?.offsetHeight ?? 0) - 8);
+      scrollToEl(el);
     }
   }
+  if (pending.cat) {                       // arriving from the map: show a topic category
+    const el = document.querySelector(`h3.cat[data-cat="${CSS.escape(pending.cat)}"]`);
+    pending.cat = null;
+    if (el) scrollToEl(el);
+  }
+}
+
+/** Scroll an element to the top of the window, below the header. @param {Element} el */
+function scrollToEl(el) {
+  el.scrollIntoView({ block: "start" });
+  window.scrollBy(0, -($(".top")?.offsetHeight ?? 0) - 8);
 }
 
 function initEvents() {
   document.addEventListener("click", (e) => {
     const chip = closest(e, "a.chip[data-unit]")?.dataset.unit;
     if (chip) { pending.unit = chip; openUnits.add(chip); return; }   // the href switches level
+    const cat = closest(e, "a[data-topic-cat]")?.dataset.topicCat;
+    if (cat) { pending.cat = cat; return; }                            // the href switches to #topics
     const p = closest(e, "[data-play]");
     const id = p?.dataset.play;
     if (!p || !id) return;

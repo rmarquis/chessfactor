@@ -3,9 +3,9 @@
 // and the original grid of themes x levels.
 import { DATA, watched, openUnits, pending, sumDur, countWatched, rerender } from "./state.js";
 import { ui, $, closest, esc, fmtHours, pct } from "./util.js";
-import { videoRow } from "./courses.js";
+import { videoRow, TOPIC_ORDER } from "./courses.js";
 import { bulkRow } from "./bulk.js";
-import { levelMark, levelMarkSvg } from "./icons.js";
+import { icon, levelMark, levelMarkSvg } from "./icons.js";
 
 /**
  * @type {{
@@ -454,6 +454,21 @@ function renderCity() {
     `<div class="city-lines" role="group" aria-label="Lines">${legend}</div>`);
 }
 
+/** The topic category that goes deeper into a line's theme (lines without one: none). @type {Record<string, string>} */
+const THEME_TOPICS = { openings: "Openings", tactics: "Tactics & Checkmates", strategy: "Strategy & Thinking", endgames: "Endgames" };
+
+/** Links to the topic tracks on the station's themes, for going further. @param {Station} s */
+function topicLinks(s) {
+  const links = [...new Set(s.lines.map((k) => THEME_TOPICS[k]).filter(Boolean))].map((c) => {
+    const tracks = DATA.topics.filter((t) => t.category === c);
+    if (!tracks.length) return "";
+    const ic = TOPIC_ORDER.find(([name]) => name === c)?.[1] ?? "list";
+    return `<a class="mp-topic" href="#topics" data-topic-cat="${esc(c)}">${icon(ic)}<span><strong>${esc(c)}</strong>
+      <small>${tracks.length} topic track${tracks.length === 1 ? "" : "s"}, outside the levels</small></span>${icon("chevron")}</a>`;
+  }).join("");
+  return links ? `<h4>Go further</h4>${links}` : "";
+}
+
 /** The side panel of the selected station. @param {Station} s @param {MapLayout} L */
 function metroPanel(s, L) {
   /** @param {Station | undefined} x @param {-1 | 1} dir @param {string} label */
@@ -484,6 +499,7 @@ function metroPanel(s, L) {
     }).join("")}
       <h4>In study order <kbd>←</kbd><kbd>→</kbd></h4>
       <div class="nav-pair">${nav(L.stations[s.idx - 1], -1, "Previous")}${nav(L.stations[s.idx + 1], 1, "Next")}</div>
+      ${topicLinks(s)}
     </div>
   </aside>`;
 }

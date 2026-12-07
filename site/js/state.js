@@ -30,8 +30,11 @@ export const save = () => localStorage.setItem(STORE, JSON.stringify([...watched
 /** Keys of the unit cards the user has expanded. @type {Set<string>} */
 export const openUnits = new Set();
 
-/** A unit card to open and scroll to on the next render (arriving from the map). @type {{ unit: string | null }} */
-export const pending = { unit: null };
+/**
+ * Where to scroll on the next render, arriving from the map: a unit card to open, or a topic category.
+ * @type {{ unit: string | null, cat: string | null }}
+ */
+export const pending = { unit: null, cat: null };
 
 /** @param {string[]} ids */
 export const sumDur = (ids) => ids.reduce((t, id) => t + (DATA.videos[id]?.duration || 0), 0);

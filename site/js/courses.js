@@ -68,7 +68,7 @@ export function renderLevel(level) {
 }
 
 /** The topic categories, in order, with their icons. @type {[string, import("./icons.js").IconName][]} */
-const TOPIC_ORDER = [["Openings", "book"], ["Strategy & Thinking", "bulb"], ["Tactics & Checkmates", "bolt"], ["Endgames", "flag"],
+export const TOPIC_ORDER = [["Openings", "book"], ["Strategy & Thinking", "bulb"], ["Tactics & Checkmates", "bolt"], ["Endgames", "flag"],
   ["Visualization & Calculation", "eye"], ["Other", "grid"], ["Livestreams", "live"]];
 
 export function renderTopics() {
@@ -80,7 +80,7 @@ export function renderTopics() {
     TOPIC_ORDER.map(([c, ic]) => {
       const topics = byCat.get(c);
       if (!topics) return "";
-      return `<h3 class="cat">${icon(ic)}${esc(c)}</h3>` + topics.map((t) => {
+      return `<h3 class="cat" data-cat="${esc(c)}">${icon(ic)}${esc(c)}</h3>` + topics.map((t) => {
         const ids = t.videos.filter((id) => DATA.videos[id]);
         const nextId = ids.find((id) => !watched.has(id));
         const parts = t.title.split("|").map((s) => s.trim()).filter(Boolean);
