@@ -6,7 +6,7 @@ import { renderLevel, renderTopics, renderSearch } from "./courses.js";
 import { renderMap, metroBeforeRender, metroAfterRender, initMap } from "./map.js";
 import { renderAbout } from "./about.js";
 import { renderHome, initHome } from "./home.js";
-import { levelMark } from "./icons.js";
+import { icon, levelMark } from "./icons.js";
 import { play, initPlayer } from "./player.js";
 import { renderProgress, initProgress } from "./progress.js";
 import { bulkAfterRender, initBulk } from "./bulk.js";
@@ -30,15 +30,18 @@ function render() {
   const q = ui.search.value.trim();
   /** @param {string} r */
   const current = (r) => (!q && route === r ? 'aria-current="page"' : "");
+  /** Map and Topics: an icon and a name (the icon alone on phones) @param {string} r @param {Parameters<typeof icon>[0]} ic @param {string} name */
+  const pageTab = (r, ic, name) =>
+    `<a class="tab-page" href="#${r}" ${current(r)} aria-label="${name}">${icon(ic)}<span class="tab-name">${name}</span></a>`;
   // the levels as their pieces, each in a ring of its progress; the current level also shows its name
-  ui.tabs.innerHTML = `<a href="#map" ${current("map")}>Map</a><span class="tab-levels">`
+  ui.tabs.innerHTML = pageTab("map", "map", "Map") + `<span class="tab-levels">`
     + DATA.levels.map((l, i) => {
       const ids = l.units.flatMap((u) => u.videos), p = pct(countWatched(ids), ids.length);
       const label = `${l.name} · ${l.rating} · ${p}% watched`;
       return `<a class="tab-level" href="#${l.key}" ${current(l.key)} title="${esc(label)}" aria-label="${esc(label)}">
         <span class="tab-piece" style="--p:${p}%">${levelMark(l, i + 1)}</span><span class="tab-name">${esc(l.name)}</span></a>`;
     }).join("")
-    + `</span><a href="#topics" ${current("topics")}>Topics</a>`
+    + `</span>` + pageTab("topics", "list", "Topics")
     + `<a href="#about" ${current("about")}>About</a>`;
   renderProgress();
   const scroll = window.scrollY;

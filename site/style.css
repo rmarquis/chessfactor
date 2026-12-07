@@ -50,6 +50,7 @@ h1 { margin: 0; font-size: 1.02rem; font-weight: 750; letter-spacing: -.01em; wh
 .tab-level:hover .tab-piece { --in: var(--grey-soft); }
 .tab-level[aria-current] .tab-piece { --in: var(--accent-soft); }
 .tab-piece .piece { width: 17px; height: 17px; }
+.tab-page .ico { width: 17px; height: 17px; }
 .search { flex: none; display: flex; align-items: center; gap: 6px; width: 190px; height: 36px; padding: 0 8px 0 10px;
   border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); color: var(--muted); cursor: text;
   transition: width .2s, border-color .15s, background .15s; }
@@ -69,6 +70,7 @@ h1 { margin: 0; font-size: 1.02rem; font-weight: 750; letter-spacing: -.01em; wh
   .tabs { order: 3; flex-basis: 100%; overflow-x: auto; scrollbar-width: none; }
   .search, .search:focus-within { order: 4; flex-basis: 100%; width: auto; }
   .search kbd { display: none; }
+  .tab-page .tab-name { display: none; }   /* the icon alone; the link keeps its name for screen readers */
 }
 
 main.wrap { padding-top: 32px; padding-bottom: 24px; }   /* .wrap would otherwise reset them to 0 */
@@ -81,6 +83,11 @@ main.wrap { padding-top: 32px; padding-bottom: 24px; }   /* .wrap would otherwis
 .level-badge .piece { width: 68%; height: 68%; }
 .level-title { display: flex; align-items: baseline; gap: 10px; }
 .level-title .level-badge { align-self: center; font-size: 1.1rem; }
+/* Map and Topic tracks: their tab's line icon in a soft disc, quieter than a level's piece */
+.page-title { display: flex; align-items: center; gap: 10px; }
+.page-badge { display: inline-grid; place-items: center; width: 1.65rem; height: 1.65rem; border-radius: 50%; flex: none;
+  background: var(--accent-soft); color: var(--ink); font-size: 1.1rem; }
+.page-badge .ico { width: 62%; height: 62%; vertical-align: 0; }
 .level-mark .lm-disc { fill: var(--accent); }
 .level-mark svg { fill: var(--accent-ink); }
 .level-mark text { fill: var(--accent-ink); font-size: 13px; font-weight: 800; text-anchor: middle; }

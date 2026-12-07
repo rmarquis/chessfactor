@@ -36,7 +36,7 @@ export function renderMap() {
   const modes = (/** @type {MapMode[]} */ (Object.keys(MAP_MODES))).filter((m) => m !== "city" || DATA.metro);
   const toggle = `<div class="segctl" role="group" aria-label="Map style">${modes.map((m) =>
     `<button class="${mode === m ? "on" : ""}" data-map-mode="${m}">${MAP_MODES[m][0]}</button>`).join("")}</div>`;
-  return `<div class="level-head"><h2>Map</h2>
+  return `<div class="level-head"><h2 class="page-title"><span class="page-badge">${icon("map")}</span>Map</h2>
       <span class="stats">${MAP_MODES[mode][1]}</span>
       <span class="spacer"></span>${toggle}</div>` +
     (mode === "city" ? renderCity() : mode === "metro" ? renderMetro() : renderGrid());

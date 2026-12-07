@@ -88,7 +88,7 @@ export function renderTopics() {
   /** @type {Map<string, Topic[]>} */
   const byCat = new Map();
   for (const t of DATA.topics) byCat.set(t.category, [...(byCat.get(t.category) ?? []), t]);
-  return `<div class="level-head"><h2>Topic tracks</h2>
+  return `<div class="level-head"><h2 class="page-title"><span class="page-badge">${icon("list")}</span>Topic tracks</h2>
       <span class="stats">ChessFactor's other playlists, outside the level paths</span></div>` +
     TOPIC_ORDER.map(([c, ic]) => {
       const topics = byCat.get(c);
