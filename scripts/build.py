@@ -51,6 +51,14 @@ def main():
     problems, used = [], Counter()
     levels_out = []
 
+    # Misspelt coach names in YouTube titles, so one coach isn't counted twice.
+    for wrong, right in cur.get("coach_spellings", {}).items():
+        hits = [v for v in videos.values() if v["coach"] == wrong]
+        if not hits:
+            problems.append(f"coach spellings: no lesson credits {wrong!r}")
+        for v in hits:
+            v["coach"] = right
+
     # Coach playlists: their lessons whose title names no coach are by that playlist's coach.
     for pid, coach in cur.get("coach_playlists", {}).items():
         if pid not in playlists:

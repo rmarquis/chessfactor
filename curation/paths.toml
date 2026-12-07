@@ -21,6 +21,7 @@
 # build report to compare our tagging with the official mix.
 # A unit's optional `coach` is used for its lessons whose YouTube title names no coach (shown under
 # each lesson title). `coach_playlists` and `coach_videos` (at the end) do the same per playlist or lesson.
+# `coach_spellings` (at the end) corrects coach names misspelt in YouTube titles.
 [[theme]]
 key = "foundations"
 name = "Foundations"
@@ -669,6 +670,9 @@ official = { units = 15, hours = 27.5, exercises = 590, composition = { strategy
 # ---------------------------------------------------------------------------------------------------------
 # Coach playlists: their lessons whose YouTube title names no coach are credited to the playlist's coach.
 # Every named lesson in these playlists is by that coach; the unnamed ones are unlisted unit videos.
+
+[coach_spellings]
+"IM Andrey Osrovskiy" = "IM Andrey Ostrovskiy"   # mquqNLsnqn4, Fighting against the Deutz Gambit
 
 [coach_playlists]
 "PL9RQPxG_e-LlGO4FHVMxvCi73oDp1NrpP" = "GM Sam Shankland"   # Advanced Positional Play
