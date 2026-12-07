@@ -5,6 +5,7 @@ import { DATA, watched, openUnits, pending, sumDur, countWatched, rerender } fro
 import { ui, $, closest, esc, fmtHours, pct } from "./util.js";
 import { videoRow } from "./courses.js";
 import { bulkRow } from "./bulk.js";
+import { levelMark, levelMarkSvg } from "./icons.js";
 
 /**
  * @type {{
@@ -163,12 +164,13 @@ function renderMetro() {
     </g>`;
   }).join("");
 
-  const head = L.bands.map((b) => {
+  const head = L.bands.map((b, i) => {
     const ids = b.level.units.flatMap((u) => u.videos);
     return `<g class="lvl" data-level="${b.level.key}" tabindex="0" role="button" aria-label="Show the ${esc(b.level.name)} route">
       <rect x="${b.x0}" y="0" width="${b.x1 - b.x0}" height="${M.HEAD}"/>
-      <text x="${b.x0 + 10}" y="22" class="lvl-name">${esc(b.level.name)}</text>
-      <text x="${b.x0 + 10}" y="40" class="lvl-sub">${esc(b.level.rating)} · ${pct(countWatched(ids), ids.length)}%</text></g>`;
+      ${levelMarkSvg(b.level, i + 1, b.x0 + 24, 27, 14)}
+      <text x="${b.x0 + 46}" y="22" class="lvl-name">${esc(b.level.name)}</text>
+      <text x="${b.x0 + 46}" y="40" class="lvl-sub">${esc(b.level.rating)} · ${pct(countWatched(ids), ids.length)}%</text></g>`;
   }).join("");
   const rows = themes.map((t) => {
     const ids = L.stations.filter((s) => s.theme === t.key).flatMap((s) => s.u.videos);
@@ -404,7 +406,7 @@ function renderCity() {
     const ids = d.level.units.flatMap((u) => u.videos);
     return `<g class="district" data-level="${d.level.key}">
       <rect x="${d.x0}" y="${d.y0}" width="${d.x1 - d.x0}" height="${d.y1 - d.y0}" rx="22"/>
-      <text class="zone-n" x="${d.tag.x0 + 14}" y="${d.tag.y0 + 16}">${d.n}</text>
+      ${levelMarkSvg(d.level, d.n, d.tag.x0 + 14, d.tag.y0 + 12, 12)}
       <text class="zone-name" x="${d.tag.x0 + 30}" y="${d.tag.y0 + 16}">${esc(d.level.name)}
         <tspan class="zone-sub">${pct(countWatched(ids), ids.length)}%</tspan><title>${esc(`${d.level.name} · rating ${d.level.rating}`)}</title></text></g>`;
   }).join("");
@@ -517,7 +519,7 @@ function renderGrid() {
       <span class="chip complete">Complete</span></div>
     <div class="map-scroll"><div class="map" style="--cols:${levels.length}">
       <div class="map-corner"></div>
-      ${levels.map((l) => `<a class="map-level" href="#${l.key}">${esc(l.name)}<small>${esc(l.rating)}</small></a>`).join("")}
+      ${levels.map((l, i) => `<a class="map-level" href="#${l.key}"><span class="level-badge">${levelMark(l, i + 1)}</span>${esc(l.name)}<small>${esc(l.rating)}</small></a>`).join("")}
       ${rows}
     </div></div>`;
 }

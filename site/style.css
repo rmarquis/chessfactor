@@ -37,6 +37,15 @@ h1 { margin: 0; font-size: 1.5rem; }
 main.wrap { padding-top: 28px; padding-bottom: 20px; }   /* .wrap would otherwise reset them to 0 */
 .level-head { display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap; margin-bottom: 16px; }
 .level-head h2 { margin: 0; }
+/* a level's piece (site/js/icons.js), in a disc: level pages, the grid map; .level-mark is the same inside an SVG */
+.level-badge { display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; border-radius: 50%; flex: none;
+  background: var(--accent); color: var(--accent-ink); font-size: .8em; font-weight: 800; }
+.level-badge .piece { width: 68%; height: 68%; }
+.level-title { display: flex; align-items: baseline; gap: 10px; }
+.level-title .level-badge { align-self: center; font-size: 1.1rem; }
+.level-mark .lm-disc { fill: var(--accent); }
+.level-mark svg { fill: var(--accent-ink); }
+.level-mark text { fill: var(--accent-ink); font-size: 13px; font-weight: 800; text-anchor: middle; }
 .level-head .stats { color: var(--muted); }
 .level-head .spacer { flex: 1; }
 .level-go { margin-left: auto; }
@@ -180,6 +189,7 @@ dialog#player::backdrop { background: rgba(0,0,0,.7); }
   min-width: calc(150px + var(--cols) * 150px); }
 .map-level { text-align: center; font-weight: 600; text-decoration: none; color: var(--ink); padding: 6px 4px 10px;
   border-bottom: 2px solid var(--line); }
+.map-level .level-badge { display: grid; margin: 0 auto 4px; font-size: .95rem; }
 .map-level small { display: block; font-weight: 400; color: var(--muted); font-size: .75rem; }
 .map-level:hover { color: var(--accent); }
 .map-theme, .map-corner { position: sticky; left: 0; z-index: 2; background: var(--bg); }
@@ -329,8 +339,6 @@ kbd { font: inherit; font-size: .7rem; border: 1px solid var(--line); border-rad
 .metro-city .metro-scroll { background: var(--card); }
 .city-svg { display: block; }
 .district rect { fill: var(--bg); stroke: var(--line); stroke-width: 1; }
-.zone-n { font-size: 13px; font-weight: 800; fill: var(--accent-ink); paint-order: stroke; stroke: var(--accent); stroke-width: 14px;
-  stroke-linejoin: round; text-anchor: middle; }
 .zone-name { font-size: 15px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--card); stroke-width: 5px; stroke-linejoin: round; }
 .zone-sub { font-size: 12px; font-weight: 400; fill: var(--muted); }
 .metro-city .track { fill: none; stroke-width: 5.5; stroke-linejoin: round; pointer-events: none; }   /* hover reaches the district below */

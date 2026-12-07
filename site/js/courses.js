@@ -1,7 +1,7 @@
 // The course views: a level's units, the topic tracks, and search results.
 import { DATA, watched, openUnits, sumDur, countWatched } from "./state.js";
 import { esc, fmtDur, fmtHours, pct, splitTitle } from "./util.js";
-import { icon } from "./icons.js";
+import { icon, levelMark } from "./icons.js";
 import { bulkRow, bulkMenu } from "./bulk.js";
 
 /**
@@ -58,7 +58,7 @@ export function renderLevel(level) {
   const units = level.units.map((u, i) =>
     unitBlock(`${level.key}:${i}`, { num: `Unit ${u.seq}`, title: u.title }, "", "", u.videos, nextId)).join("");
   return `<div class="level-head">
-      <h2>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
+      <h2 class="level-title"><span class="level-badge">${levelMark(level, DATA.levels.indexOf(level) + 1)}</span>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
       <span class="stats">${level.units.length} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched</span>
       <a class="map-link" href="#map">${icon("map")}View on the map</a>
       <span class="level-go">${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete 🎉</strong>`}</span>

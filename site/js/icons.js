@@ -32,15 +32,16 @@ const PATHS = {
 export const icon = (name, cls = "") => `<svg class="ico${cls ? ` ${cls}` : ""}" viewBox="0 0 24 24" aria-hidden="true"
   fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${PATHS[name]}</svg>`;
 
-// Chess pieces, filled silhouettes on the same 24x24 grid: the home page's level markers, from the pawn
-// (the first level) to the queen.
-const BASE = `<rect x="5.5" y="17.8" width="13" height="3" rx="1.2"/>`;
+// Chess pieces, filled silhouettes on the same 24x24 grid: the levels' markers, from the pawn (the first
+// level) to the queen, on the home page, the level pages and the maps. Paths only: the maps' CSS styles
+// their own circles and rects, and must not catch a piece's.
+const BASE = `<path d="M6.7 17.8h10.6a1.2 1.2 0 0 1 1.2 1.2v.6a1.2 1.2 0 0 1-1.2 1.2H6.7a1.2 1.2 0 0 1-1.2-1.2V19a1.2 1.2 0 0 1 1.2-1.2z"/>`;
 const PIECES = {
-  pawn: `<circle cx="12" cy="6.8" r="3.3"/><path d="M9.2 10.6h5.6c-.3 2.3.3 4.5 1.9 6.4H7.3c1.6-1.9 2.2-4.1 1.9-6.4z"/>`,
+  pawn: `<path d="M8.7 6.8a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0 -6.6 0z"/><path d="M9.2 10.6h5.6c-.3 2.3.3 4.5 1.9 6.4H7.3c1.6-1.9 2.2-4.1 1.9-6.4z"/>`,
   knight: `<path d="M7 17.2c.3-2.6 2.2-4 4.3-5.4l-.3-1.7c-1.2 1-2.3 1.3-3.6 1.7l-1.2-1.6C7.4 7.9 9.4 5.1 11.6 4l-.2-1.8 2 1.3c3.5.5 5.6 4.3 5.6 9.3v4.4z"/>`,
-  bishop: `<circle cx="12" cy="3.6" r="1.5"/><path d="M12 5.3c2.6 1.6 4.3 4 4.3 6.6 0 1.6-.9 2.8-2.1 3.4l.5 1.9H9.3l.5-1.9c-1.2-.6-2.1-1.8-2.1-3.4 0-1.7.7-3.3 1.9-4.6l2.6 2.6 1-1-2.6-2.6c.4-.4.9-.7 1.4-1z"/>`,
+  bishop: `<path d="M10.5 3.6a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0z"/><path d="M12 5.3c2.6 1.6 4.3 4 4.3 6.6 0 1.6-.9 2.8-2.1 3.4l.5 1.9H9.3l.5-1.9c-1.2-.6-2.1-1.8-2.1-3.4 0-1.7.7-3.3 1.9-4.6l2.6 2.6 1-1-2.6-2.6c.4-.4.9-.7 1.4-1z"/>`,
   rook: `<path d="M6.5 3.5h2.6v2h1.6v-2h2.6v2h1.6v-2h2.6v4.8l-1.8 1.6.6 7.2H7.7l.6-7.2-1.8-1.6z"/>`,
-  queen: `<circle cx="3.8" cy="6.2" r="1.6"/><circle cx="8" cy="4.2" r="1.6"/><circle cx="12" cy="3.4" r="1.6"/><circle cx="16" cy="4.2" r="1.6"/><circle cx="20.2" cy="6.2" r="1.6"/><path d="M4.3 7.8l2.9 9.4h9.6l2.9-9.4-3.9 4.4-.1-6.3-2.8 5.8L12 5l-.9 6.7-2.8-5.8-.1 6.3z"/>`,
+  queen: `<path d="M2.2 6.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0z"/><path d="M6.4 4.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0z"/><path d="M10.4 3.4a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0z"/><path d="M14.4 4.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0z"/><path d="M18.6 6.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0z"/><path d="M4.3 7.8l2.9 9.4h9.6l2.9-9.4-3.9 4.4-.1-6.3-2.8 5.8L12 5l-.9 6.7-2.8-5.8-.1 6.3z"/>`,
 };
 
 /** @typedef {keyof typeof PIECES} PieceName */
@@ -52,3 +53,25 @@ const PIECES = {
  */
 export const piece = (name, cls = "") => `<svg class="piece${cls ? ` ${cls}` : ""}" viewBox="0 0 24 24" aria-hidden="true"
   fill="currentColor">${PIECES[name]}${BASE}</svg>`;
+
+/** Each level's piece, by level key (a level without one shows its number instead). @type {Record<string, PieceName>} */
+const LEVEL_PIECE = { elementary: "pawn", beginner: "knight", improver: "bishop", intermediate: "rook", advanced: "queen" };
+
+/**
+ * A level's piece, or its number when it has none.
+ * @param {Level} level
+ * @param {number} n the level's number, 1..n
+ * @param {string} [cls] extra class names for the piece
+ */
+export const levelMark = (level, n, cls = "") => (LEVEL_PIECE[level.key] ? piece(LEVEL_PIECE[level.key], cls) : `${n}`);
+
+/**
+ * A level's marker inside an SVG drawing: a disc with the piece (or the number) in it, centred on (cx, cy).
+ * @param {Level} level @param {number} n @param {number} cx @param {number} cy @param {number} r
+ */
+export function levelMarkSvg(level, n, cx, cy, r) {
+  const name = LEVEL_PIECE[level.key], s = r * 1.3;
+  return `<g class="level-mark"><circle class="lm-disc" cx="${cx}" cy="${cy}" r="${r}"/>${name
+    ? `<svg x="${cx - s / 2}" y="${cy - s / 2}" width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true">${PIECES[name]}${BASE}</svg>`
+    : `<text x="${cx}" y="${cy + 4}">${n}</text>`}</g>`;
+}
