@@ -455,7 +455,8 @@ function renderCity() {
 }
 
 /** The topic category that goes deeper into a line's theme (lines without one: none). @type {Record<string, string>} */
-const THEME_TOPICS = { openings: "Openings", tactics: "Tactics & Checkmates", strategy: "Strategy & Thinking", endgames: "Endgames" };
+const THEME_TOPICS = { openings: "Openings", tactics: "Tactics & Checkmates", strategy: "Strategy & Thinking",
+  "piece-play": "Strategy & Thinking", "pawn-structures": "Strategy & Thinking", endgames: "Endgames" };
 
 /** Links to the topic tracks on the station's themes, for going further. @param {Station} s */
 function topicLinks(s) {
