@@ -75,7 +75,7 @@ export function renderHome() {
     const ids = pathIds(l), done = countWatched(ids);
     return `<a class="home-level" href="#${l.key}">
       <span class="home-level-n">${levelMark(l, i + 1)}</span>
-      <strong>${esc(l.name)}</strong><span class="home-level-rating">${esc(l.rating)}</span>
+      <span class="home-level-k">${String(i + 1).padStart(2, "0")}</span><strong>${esc(l.name)}</strong><span class="home-level-rating">${esc(l.rating)}</span>
       ${LEVEL_BLURB[l.key] ? `<span class="home-level-blurb">${esc(LEVEL_BLURB[l.key])}</span>` : ""}
       ${done ? `<span class="bar" title="${pct(done, ids.length)}% watched"><span style="width:${pct(done, ids.length)}%"></span></span>` : ""}</a>`;
   }).join("");
@@ -93,7 +93,7 @@ export function renderHome() {
       <a class="home-card" href="#map">${icon("map")}<strong>Explore the map</strong><span>Every unit at a glance</span></a>
       <a class="home-card" href="#topics">${icon("list")}<strong>Topic tracks</strong><span>Openings, endgames and more</span></a>
     </div>
-    <h2 class="home-h" id="home-levels">Choose your level</h2>
+    <h2 class="home-h" id="home-levels"><span class="label">${DATA.levels.length} levels, ${DATA.levels.reduce((n, l) => n + l.units.length, 0)} units</span>Choose your level</h2>
     <div class="home-levels">${levels}</div>
   </div>`;
 }
