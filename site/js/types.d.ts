@@ -33,13 +33,13 @@ interface Level {
   source_playlist: string | null;
   /** The path's size as published on chessfactor.com, when known. */
   official: { units: number; hours: number; exercises: number; composition: Record<OfficialCategory, number> } | null;
-  /** Hours of video in the path, Extra groups excluded. */
+  /** Hours of video in the path. */
   path_hours: number;
   units: Unit[];
 }
 
-/** confirmed: an official unit playlist · inferred: rebuilt by us · unplaced: lessons that fit no unit (Extra). */
-type UnitStatus = "confirmed" | "inferred" | "unplaced";
+/** confirmed: an official unit playlist · inferred: rebuilt by us. */
+type UnitStatus = "confirmed" | "inferred";
 
 interface Unit {
   /** Official unit number (confirmed units). */
@@ -48,15 +48,15 @@ interface Unit {
   guessed_number: number | null;
   title: string;
   status: UnitStatus;
-  /** Primary theme key; may be missing for Extra groups. */
-  theme: string | null;
+  /** Primary theme key. */
+  theme: string;
   /** Secondary theme keys: the unit is an interchange on the city map. */
   also: string[];
   source_playlist: string | null;
   note: string | null;
   /** Video ids, in lesson order. */
   videos: string[];
-  /** Display number 1..n within the level, set on load (not in the file); absent for Extra groups. */
+  /** Display number 1..n within the level, set on load (not in the file). */
   seq?: number;
 }
 
@@ -134,12 +134,8 @@ interface Station {
   idx: number;
   done: number;
   total: number;
-  /** An Extra group, drawn as a branch. */
-  extra: boolean;
   /** Theme keys whose lines run through the station. */
   lines: string[];
-  /** City map: the station an Extra branch leaves from. */
-  anchor?: Station;
 }
 
 interface LabelPlacement extends Box {

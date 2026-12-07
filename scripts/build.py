@@ -85,17 +85,19 @@ def main():
             })
         theme_keys = {t["key"] for t in cur.get("theme", [])}
         for u in lvl["unit"]:
-            if u["status"] != "unplaced" and u.get("theme") not in theme_keys:
+            if u["status"] not in ("confirmed", "inferred"):
+                problems.append(f"{lvl['name']} / {u['title']}: status must be confirmed or inferred, not {u['status']!r}")
+            if u.get("theme") not in theme_keys:
                 problems.append(f"{lvl['name']} / {u['title']}: missing or unknown theme {u.get('theme')!r}")
             for a in u.get("also", []):
                 if a not in theme_keys or a == u.get("theme"):
                     problems.append(f"{lvl['name']} / {u['title']}: bad secondary theme {a!r}")
-        nums = [u.get("number") or u.get("guessed_number") for u in lvl["unit"] if u["status"] != "unplaced"]
+        nums = [u.get("number") or u.get("guessed_number") for u in lvl["unit"]]
         if None in nums:
             problems.append(f"{lvl['name']}: a unit has no number or guessed_number")
         elif nums != sorted(set(nums)):
             problems.append(f"{lvl['name']}: unit numbers are duplicated or out of order: {nums}")
-        path_ids = [v for u in units_out if u["status"] != "unplaced" for v in u["videos"]]
+        path_ids = [v for u in units_out for v in u["videos"]]
         levels_out.append({"key": lvl["key"], "name": lvl["name"], "rating": lvl["rating"],
                            "source_playlist": lvl["playlist"], "official": lvl.get("official"),
                            "path_hours": round(sum(videos[v]["duration"] or 0 for v in path_ids) / 3600, 2),
@@ -167,16 +169,16 @@ def main():
 
     # Report
     L = ["# Build report", ""]
-    L += ["| Level | Units (confirmed / inferred / extra) | Official units | Path hours (official) | Videos in path | Level playlist covered | Level playlist placed in another level | Added beyond level playlist |",
+    L += ["| Level | Units (confirmed / inferred) | Official units | Path hours (official) | Videos in path | Level playlist covered | Level playlist placed in another level | Added beyond level playlist |",
           "|---|---|---|---|---|---|---|---|"]
     for lo, (name, n, cov, extra, moved) in zip(levels_out, coverage):
         st = Counter(u["status"] for u in lo["units"])
         nv = sum(len(u["videos"]) for u in lo["units"])
         off = lo["official"] or {}
         share = f" = {100 * lo['path_hours'] / off['hours']:.0f}%" if off.get("hours") else ""
-        L.append(f"| {name} | {st['confirmed']} / {st['inferred']} / {st['unplaced']} | {off.get('units', '?')} "
+        L.append(f"| {name} | {st['confirmed']} / {st['inferred']} | {off.get('units', '?')} "
                  f"| {lo['path_hours']:.1f} h ({off.get('hours', '?')} h{share}) | {nv} | {cov}/{n} | {moved} | {extra} |")
-    L += ["", "Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024)."]
+    L += ["", "Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024)."]
 
     # Themes: units per theme and level, and our hours per official category vs the published composition.
     themes = cur.get("theme", [])
@@ -186,7 +188,7 @@ def main():
     for t in themes:
         cells = []
         for lo in levels_out:
-            us = [u for u in lo["units"] if u["theme"] == t["key"] and u["status"] != "unplaced"]
+            us = [u for u in lo["units"] if u["theme"] == t["key"]]
             cells.append(", ".join(str(u["number"] or u["guessed_number"]) for u in us) or "")
         L.append(f"| {t['name']} | " + " | ".join(cells) + " |")
     cats = ["strategy", "tactics", "opening", "positional", "endgame"]
@@ -195,7 +197,7 @@ def main():
           "| Level | " + " | ".join(c.capitalize() for c in cats) + " |", "|---|" + "---|" * len(cats)]
     for lo in levels_out:
         comp = (lo["official"] or {}).get("composition")
-        path = [u for u in lo["units"] if u["status"] != "unplaced"]
+        path = lo["units"]
         total = hours([v for u in path for v in u["videos"]]) or 1
         ours = {c: 100 * hours([v for u in path if to_cat.get(u["theme"]) == c for v in u["videos"]]) / total for c in cats}
         L.append(f"| {lo['name']} | " + " | ".join(f"{ours[c]:.0f}% ({comp[c]}%)" if comp else f"{ours[c]:.0f}%" for c in cats) + " |")
@@ -205,7 +207,7 @@ def main():
         L += [f"## {lo['name']} ({lo['rating']})", ""]
         for u in lo["units"]:
             n = u["number"] or u["guessed_number"]
-            num = "Extra" if u["status"] == "unplaced" else f"Unit {n}" + ("" if u["number"] else " (guessed number)")
+            num = f"Unit {n}" + ("" if u["number"] else " (guessed number)")
             L.append(f"### {num}: {u['title']} — *{u['status']}*")
             if u["note"]:
                 L.append(f"> {u['note']}")

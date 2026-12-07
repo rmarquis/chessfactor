@@ -19,8 +19,8 @@ const LEVEL_BLURB = {
 /** Each level's piece, from the pawn to the queen (by level key; a level without one shows its number). @type {Record<string, import("./icons.js").PieceName>} */
 const LEVEL_PIECE = { elementary: "pawn", beginner: "knight", improver: "bishop", intermediate: "rook", advanced: "queen" };
 
-/** @param {Level} l the lessons of a level's path (Extra groups excluded) */
-const pathIds = (l) => l.units.filter((u) => u.status !== "unplaced").flatMap((u) => u.videos);
+/** @param {Level} l the lessons of a level's path */
+const pathIds = (l) => l.units.flatMap((u) => u.videos);
 
 /**
  * The lesson to watch next: in the level being studied (the last one started and not finished, else the
@@ -31,7 +31,7 @@ function nextLesson() {
   const started = lv.filter(({ ids }) => countWatched(ids) > 0 && countWatched(ids) < ids.length);
   const cur = started[started.length - 1] || lv.find(({ ids }) => countWatched(ids) < ids.length);
   if (!cur) return null;
-  const unit = cur.l.units.find((u) => u.status !== "unplaced" && u.videos.some((id) => !watched.has(id)));
+  const unit = cur.l.units.find((u) => u.videos.some((id) => !watched.has(id)));
   const id = unit?.videos.find((id) => !watched.has(id));
   return unit && id ? { level: cur.l, unit, id, started: countWatched(cur.ids) > 0 } : null;
 }
@@ -57,8 +57,8 @@ const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRa
 </svg>`;
 
 export function renderHome() {
-  // every lesson on the site, once: the level paths, their Extra groups and the topic tracks
-  const all = [...new Set([...DATA.levels.flatMap((l) => l.units.flatMap((u) => u.videos)), ...DATA.topics.flatMap((t) => t.videos)])]
+  // every lesson on the site, once: the level paths and the topic tracks
+  const all = [...new Set([...DATA.levels.flatMap(pathIds), ...DATA.topics.flatMap((t) => t.videos)])]
     .filter((id) => DATA.videos[id]);
   const coaches = new Set(all.map((id) => DATA.videos[id].coach).filter(Boolean));
   const top = DATA.levels[DATA.levels.length - 1]?.rating ?? "";

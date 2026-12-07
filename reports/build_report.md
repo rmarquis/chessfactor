@@ -1,14 +1,14 @@
 # Build report
 
-| Level | Units (confirmed / inferred / extra) | Official units | Path hours (official) | Videos in path | Level playlist covered | Level playlist placed in another level | Added beyond level playlist |
+| Level | Units (confirmed / inferred) | Official units | Path hours (official) | Videos in path | Level playlist covered | Level playlist placed in another level | Added beyond level playlist |
 |---|---|---|---|---|---|---|---|
-| Elementary | 0 / 2 / 0 | 2 | 4.7 h (4.75 h = 99%) | 16 | 16/16 | 0 | 0 |
-| Beginner | 10 / 0 / 0 | 10 | 18.2 h (18.5 h = 99%) | 61 | 45/55 | 10 | 16 |
-| Improver | 5 / 9 / 0 | 15 | 15.3 h (28.4 h = 54%) | 59 | 46/46 | 0 | 13 |
-| Intermediate | 2 / 11 / 0 | 15 | 18.3 h (34 h = 54%) | 60 | 37/37 | 0 | 23 |
-| Advanced | 2 / 8 / 0 | 15 | 15.5 h (27.5 h = 56%) | 53 | 34/34 | 0 | 19 |
+| Elementary | 0 / 2 | 2 | 4.7 h (4.75 h = 99%) | 16 | 16/16 | 0 | 0 |
+| Beginner | 10 / 0 | 10 | 18.2 h (18.5 h = 99%) | 61 | 45/55 | 10 | 16 |
+| Improver | 5 / 9 | 15 | 15.3 h (28.4 h = 54%) | 59 | 46/46 | 0 | 13 |
+| Intermediate | 2 / 11 | 15 | 18.3 h (34 h = 54%) | 60 | 37/37 | 0 | 23 |
+| Advanced | 2 / 8 | 15 | 15.5 h (27.5 h = 56%) | 53 | 34/34 | 0 | 19 |
 
-Path hours exclude *Extra* groups. Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024).
+Official figures: chessfactor.com/explore/ via the Wayback Machine (2019-2024).
 
 ## Themes
 

@@ -78,7 +78,6 @@ details.unit > summary:hover .unit-chev { color: var(--accent); }
   margin-left: 8px; vertical-align: middle; }
 .badge.confirmed { background: var(--accent-soft); color: var(--accent); }
 .badge.inferred { background: var(--warn-soft); color: var(--warn-ink); }
-.badge.unplaced { background: var(--grey-soft); color: var(--muted); }
 
 ol.videos { list-style: none; margin: 0; padding: 0 0 8px; border-top: 1px solid var(--line); }
 ol.videos li { display: grid; grid-template-columns: 28px 28px 1fr auto; gap: 8px; align-items: center;
@@ -197,7 +196,6 @@ dialog#player::backdrop { background: rgba(0,0,0,.7); }
 .chip-num { font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
 .chip-title { overflow-wrap: anywhere; }
 .chip .bar { grid-column: 1 / 3; height: 3px; margin-top: 4px; }
-.chip.unplaced { opacity: .6; }
 .chip.started { border-color: var(--accent); }
 .chip.complete { background: var(--accent-soft); border-color: var(--accent); }
 .chip.complete .chip-title::after { content: " ✓"; color: var(--accent); }
@@ -265,7 +263,6 @@ main.wrap.wide { max-width: 2000px; }
 
 .track { stroke: var(--c); stroke-width: 6; stroke-linecap: round; opacity: .35; transition: opacity .15s; }
 .track.travelled { opacity: 1; }
-.track.dashed { stroke-dasharray: 2 9; stroke-width: 4; }
 .route { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 5; opacity: 0; transition: opacity .2s; pointer-events: none; }
 .show-route .route { opacity: .45; }
 .route.hot { opacity: .8; }
@@ -278,9 +275,7 @@ main.wrap.wide { max-width: 2000px; }
 .st.complete .disc { fill: var(--c); }
 .st.complete .num { fill: var(--card); }
 .st .num { text-anchor: middle; font-size: 12px; font-weight: 700; fill: var(--ink); font-variant-numeric: tabular-nums; pointer-events: none; }
-.st.extra .num { font-size: 13px; fill: var(--muted); }
 .st .lbl { text-anchor: middle; font-size: 11px; fill: var(--ink); pointer-events: none; }
-.st.extra .lbl { fill: var(--muted); }
 .st:hover .disc, .st:focus-visible .disc { stroke: var(--c); stroke-width: 2; }
 .st:hover .lbl, .st:focus-visible .lbl { font-weight: 700; }
 .st.sel .disc { stroke: var(--ink); stroke-width: 2.5; }

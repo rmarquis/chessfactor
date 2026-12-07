@@ -55,15 +55,11 @@ export function renderLevel(level) {
   const all = level.units.flatMap((u) => u.videos);
   const nextId = all.find((id) => !watched.has(id));
   const done = countWatched(all);
-  let n = 0;
-  const units = level.units.map((u, i) => {
-    const num = u.status === "unplaced" ? "Extra" : `Unit ${u.seq}`;
-    if (u.status !== "unplaced") n++;
-    return unitBlock(`${level.key}:${i}`, { num, title: u.title }, "", "", u.videos, nextId);
-  }).join("");
+  const units = level.units.map((u, i) =>
+    unitBlock(`${level.key}:${i}`, { num: `Unit ${u.seq}`, title: u.title }, "", "", u.videos, nextId)).join("");
   return `<div class="level-head">
       <h2>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
-      <span class="stats">${n} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched</span>
+      <span class="stats">${level.units.length} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched</span>
       <a class="map-link" href="#map">${icon("map")}View on the map</a>
       <span class="level-go">${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete 🎉</strong>`}</span>
     </div>

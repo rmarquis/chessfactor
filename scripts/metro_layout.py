@@ -43,22 +43,16 @@ W = dict(length=1.0, bend=2.5, cross=10.0, through=60.0, overlap=40.0, turn45=1.
 def load():
     d = json.loads(DATA.read_text(encoding="utf-8"))
     themes = [t["key"] for t in d["themes"]]
-    stations, lines, spurs = {}, {t: [] for t in themes}, []
+    stations, lines = {}, {t: [] for t in themes}
     for l in d["levels"]:
         units = [(i, u) for i, u in enumerate(l["units"]) if u["theme"] in themes]
-        order = lambda iu: 1000 if iu[1]["status"] == "unplaced" else (iu[1]["number"] or iu[1]["guessed_number"])
+        order = lambda iu: iu[1]["number"] or iu[1]["guessed_number"]
         for i, u in sorted(units, key=order):
             key = f"{l['key']}:{i}"
-            if u["status"] == "unplaced":
-                # extra lessons are a short branch off their line, from its last station so far
-                stations[key] = {"level": l["key"], "lines": [], "title": u["title"]}
-                if lines[u["theme"]]:
-                    spurs.append((lines[u["theme"]][-1], key, u["theme"]))
-                continue
             stations[key] = {"level": l["key"], "lines": [u["theme"], *u.get("also", [])], "title": u["title"]}
             for t in stations[key]["lines"]:
                 lines[t].append(key)
-    return themes, stations, lines, spurs
+    return themes, stations, lines
 
 
 # ---------- geometry ----------
@@ -123,7 +117,7 @@ def turn_cost(d_in, d_out):
 
 
 class Layout:
-    def __init__(self, themes, stations, lines, spurs, rng, pinned):
+    def __init__(self, themes, stations, lines, rng, pinned):
         self.themes, self.st, self.lines, self.rng = themes, stations, lines, rng
         self.pinned = pinned
         # unique geometric edges (a shared stretch of track is one edge)
@@ -131,8 +125,6 @@ class Layout:
         for t, seq in lines.items():
             for a, b in zip(seq, seq[1:]):
                 self.edges.setdefault(tuple(sorted((a, b))), set()).add(t)
-        for a, b, t in spurs:
-            self.edges.setdefault(tuple(sorted((a, b))), set()).add(t)
         self.elist = list(self.edges)
         self.inc = {s: [e for e in self.elist if s in e] for s in stations}
         self.opt = {e: rng.randint(0, 1) for e in self.elist}
@@ -298,14 +290,14 @@ def main():
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--restarts", type=int, default=3)
     args = ap.parse_args()
-    themes, stations, lines, spurs = load()
+    themes, stations, lines = load()
     pinned = {}
     if OUT.exists():
         old = json.loads(OUT.read_text(encoding="utf-8"))
         pinned = {s: old["stations"][s] for s in old.get("pinned", []) if s in old["stations"] and s in stations}
     best = None
     for r in range(args.restarts):
-        lay = Layout(themes, stations, lines, spurs, random.Random(args.seed + r), pinned)
+        lay = Layout(themes, stations, lines, random.Random(args.seed + r), pinned)
         lay.init()
         cost = lay.anneal(args.iterations)
         print(f"restart {r}: cost {cost:.1f} · {lay.report()}")

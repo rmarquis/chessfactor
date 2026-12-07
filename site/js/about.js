@@ -4,14 +4,14 @@ import { DATA, sumDur } from "./state.js";
 import { esc, fmtHours } from "./util.js";
 
 /** @type {Record<UnitStatus, string>} */
-const STATUS = { confirmed: "Official unit", inferred: "Reconstructed", unplaced: "Extra" };
+const STATUS = { confirmed: "Official unit", inferred: "Reconstructed" };
 
 /** @param {string} id */
 const plUrl = (id) => `https://www.youtube.com/playlist?list=${encodeURIComponent(id)}`;
 
 export function renderAbout() {
   const sizes = DATA.levels.map((l) => {
-    const off = l.official, n = l.units.filter((u) => u.status !== "unplaced").length;
+    const off = l.official, n = l.units.length;
     const share = off ? Math.round((100 * l.path_hours) / off.hours) : null;
     return `<tr><th scope="row">${esc(l.name)}</th><td>${esc(l.rating)}</td><td>${off ? off.units : "–"}</td><td>${off ? `${off.hours} h` : "–"}</td>
       <td>${off ? off.exercises : "–"}</td><td>${n}</td><td>${l.path_hours.toFixed(1)} h${share != null ? ` <small>(${Math.min(share, 100)}%)</small>` : ""}</td></tr>`;
@@ -20,7 +20,7 @@ export function renderAbout() {
     <h3 class="cat">${esc(l.name)}${l.source_playlist ? ` <a class="pl" href="${plUrl(l.source_playlist)}" target="_blank" rel="noopener">level playlist</a>` : ""}</h3>
     <div class="arch-scroll"><table class="arch"><thead><tr><th>Here</th><th>Original</th><th>Unit</th><th>Source</th><th>Lessons</th></tr></thead><tbody>
     ${l.units.map((u) => `<tr>
-      <td>${u.status === "unplaced" ? "Extra" : u.seq}</td>
+      <td>${u.seq}</td>
       <td>${u.number != null ? `Unit ${u.number}` : u.guessed_number != null ? `<span title="our guess">~${u.guessed_number}</span>` : "–"}</td>
       <td><strong>${esc(u.title)}</strong>${u.note ? `<small class="arch-note">${esc(u.note)}</small>` : ""}</td>
       <td><span class="badge ${u.status}">${STATUS[u.status]}</span>${u.source_playlist ? ` <a href="${plUrl(u.source_playlist)}" target="_blank" rel="noopener">playlist</a>` : ""}</td>
@@ -50,8 +50,7 @@ export function renderAbout() {
       <div class="arch-scroll"><table class="arch"><thead><tr><th>Path</th><th>Rating</th><th>Units</th><th>Video</th><th>Exercises</th>
         <th>Units here</th><th>Video here</th></tr></thead><tbody>${sizes}</tbody></table></div>
       <p class="arch-cap"><span class="item"><span class="badge confirmed">Official unit</span> taken as-is from a ChessFactor unit playlist</span> ·
-        <span class="item"><span class="badge inferred">Reconstructed</span> grouped by us</span> ·
-        <span class="item"><span class="badge unplaced">Extra</span> level lessons that fit no unit</span></p>
+        <span class="item"><span class="badge inferred">Reconstructed</span> grouped by us</span></p>
       ${levels}
     </div>`;
 }

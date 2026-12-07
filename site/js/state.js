@@ -9,7 +9,7 @@ export let DATA = /** @type {PathsData} */ (/** @type {unknown} */ (null));
 export function setData(d) {
   for (const l of d.levels) {             // display numbers: 1..n per level, in curriculum order
     let n = 0;
-    for (const u of l.units) if (u.status !== "unplaced") u.seq = ++n;
+    for (const u of l.units) u.seq = ++n;
   }
   DATA = d;
 }

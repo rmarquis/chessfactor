@@ -4,8 +4,6 @@
 #   status = "confirmed"  -> taken verbatim (content + order) from an official "<Level> - N.Unit: ..." playlist
 #   status = "inferred"   -> reconstructed by us from the level playlist + title/series analysis
 #
-#   status = "unplaced"   -> level lessons that fit no unit (shown last, unnumbered)
-#
 # `number` is an official unit number. `guessed_number` is our guess for an inferred unit: inferred
 # units fill the gaps between official numbers in a best-guess pedagogical order (the level playlists
 # are in release order, round-robin across units, so they do not reveal the original unit order).

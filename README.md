@@ -26,8 +26,7 @@ This project rebuilds the paths from the channel's playlists and video titles.
    `scripts/parse_wayback.py` extracts the official path figures and course outlines into `raw/wayback/parsed.json`.
 2. **Curate** — `curation/paths.toml` defines every unit of every level. Each unit is either
    - `confirmed`: taken as-is from an official `<Level> - N.Unit: …` playlist, or
-   - `inferred`: reconstructed from the level playlist plus title and series analysis, or
-   - `unplaced`: level lessons that fit no unit.
+   - `inferred`: reconstructed from the level playlist plus title and series analysis.
 3. **Lay out the city map** — `scripts/metro_layout.py` places every station on an octilinear grid inside its
    level's district, by simulated annealing (short lines, few bends and crossings, no sharp turns, no line through
    another line's station), and writes `curation/metro_layout.json`, which the build merges in. It reads the built
@@ -67,8 +66,7 @@ When `scripts/build.py` changes the shape of `paths.json`, update `site/js/types
 
 - A home page (the default, also reached from the logo): a short pitch, *Continue* (or *Start learning*),
   the map, the topic tracks, and a level chooser.
-- One tab per level, with units as collapsible cards numbered 1…n in each level, plus *Extra* units for any
-  lessons that fit no unit (currently none). Whether a unit is official or reconstructed is not shown in the courses
+- One tab per level, with units as collapsible cards numbered 1…n in each level. Whether a unit is official or reconstructed is not shown in the courses
   or maps, only on the **About** page.
 - Embedded player with "Mark watched & next"; watched lessons are saved in the browser (`localStorage`)
 - Per-unit and per-level progress, plus a *Continue* button that opens the next unwatched lesson
@@ -85,7 +83,7 @@ When `scripts/build.py` changes the shape of `paths.json`, update `site/js/types
   order (←/→). Line names isolate a line; drag to pan, Ctrl+wheel or the buttons to zoom; "Where am I?" jumps to
   the next unit.
 - **About**: how the courses were rebuilt, the original path sizes vs what is on YouTube, and every unit with its
-  source (official unit playlist, reconstructed or extra), its original or guessed number, and curation notes
+  source (official unit playlist or reconstructed), its original or guessed number, and curation notes
 - Topic tracks: openings (with their first move: 1.e4, 1.d4, 1.c4), strategy, tactics, endgames, visualization…;
   and search across all lessons
 
