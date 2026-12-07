@@ -1,5 +1,5 @@
-// Home: the landing page. A headline with a picture of the metro map, three ways in (continue or start,
-// the map, the topic tracks) and a level chooser. Kept short on purpose; the header stays above it.
+// Home: the landing page. A dark band with the headline over faint metro lines, three ways in (continue or
+// start, the map, the topic tracks) and a level chooser. Kept short on purpose; the header stays above it.
 import { DATA, watched, countWatched } from "./state.js";
 import { $, closest, esc, pct, splitTitle } from "./util.js";
 import { icon as ico, levelMark } from "./icons.js";
@@ -33,9 +33,9 @@ function nextLesson() {
   return unit && id ? { level: cur.l, unit, id, started: countWatched(cur.ids) > 0 } : null;
 }
 
-// The picture: metro lines in the map's theme colours (the same drawing as the link preview image,
-// scripts/og_image.html), coloured by the page's CSS so that it follows the light and dark themes.
-const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+// Behind the headline: metro lines in the map's theme colours (the drawing of the link preview image,
+// scripts/og_image.html), with a light running along each line now and then.
+const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
   <g class="home-metro-lines">
     <path style="--c:var(--t1)" d="M760 -20 V140 L860 240 H1300"/>
     <path style="--c:var(--t2)" d="M700 650 V470 L800 370 H960 L1060 270 V-20"/>
@@ -44,12 +44,20 @@ const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRa
     <path style="--c:var(--t8)" d="M1160 -20 V160 L1060 270"/>
     <path style="--c:var(--t4)" d="M700 470 H620 L560 530 V650"/>
   </g>
+  <g class="home-metro-trains">
+    <path style="--delay:0.0s" pathLength="1000" d="M760 -20 V140 L860 240 H1300"/>
+    <path style="--delay:-2.3s" pathLength="1000" d="M700 650 V470 L800 370 H960 L1060 270 V-20"/>
+    <path style="--delay:-4.6s" pathLength="1000" d="M1300 520 H1000 L900 420 V280 L860 240"/>
+    <path style="--delay:-6.9s" pathLength="1000" d="M860 650 V560 L960 470 H1300"/>
+    <path style="--delay:-9.2s" pathLength="1000" d="M1160 -20 V160 L1060 270"/>
+    <path style="--delay:-11.5s" pathLength="1000" d="M700 470 H620 L560 530 V650"/>
+  </g>
   <g class="home-metro-st">
-    <circle cx="760" cy="140" r="16"/><circle class="ix" cx="860" cy="240" r="22"/><circle cx="1000" cy="240" r="16"/>
-    <circle cx="700" cy="470" r="16"/><circle cx="800" cy="370" r="16"/><circle cx="960" cy="370" r="16"/>
-    <circle class="ix" cx="1060" cy="270" r="22"/><circle cx="1060" cy="120" r="16"/>
-    <circle class="ix" cx="900" cy="420" r="22"/><circle cx="1000" cy="520" r="16"/><circle cx="1140" cy="520" r="16"/>
-    <circle cx="960" cy="470" r="16"/><circle cx="1120" cy="470" r="16"/><circle cx="1160" cy="160" r="16"/>
+    <circle cx="760" cy="140" r="11"/><circle class="ix" cx="860" cy="240" r="15"/><circle cx="1000" cy="240" r="11"/>
+    <circle cx="700" cy="470" r="11"/><circle cx="800" cy="370" r="11"/><circle cx="960" cy="370" r="11"/>
+    <circle class="ix" cx="1060" cy="270" r="15"/><circle cx="1060" cy="120" r="11"/>
+    <circle class="ix" cx="900" cy="420" r="15"/><circle cx="1000" cy="520" r="11"/><circle cx="1140" cy="520" r="11"/>
+    <circle cx="960" cy="470" r="11"/><circle cx="1120" cy="470" r="11"/><circle cx="1160" cy="160" r="11"/>
   </g>
 </svg>`;
 
@@ -81,12 +89,12 @@ export function renderHome() {
   }).join("");
 
   return `<div class="home">
-    <div class="home-hero">
-      <div>
+    <div class="home-hero">${METRO}
+      <div class="home-hero-text">
+        <p class="label home-eyebrow">ChessFactor's YouTube curriculum, rebuilt</p>
         <h2 class="home-title">Free chess video lessons, from your first moves to ${esc(top)}.</h2>
         <p class="home-facts"><span>${DATA.levels.length} levels</span><span>${all.length} lessons</span><span>${coaches.size} titled coaches</span></p>
       </div>
-      <a class="home-metro-link" href="#map" title="Explore the map" aria-label="Explore the map">${METRO}</a>
     </div>
     <div class="home-cards">
       ${go}

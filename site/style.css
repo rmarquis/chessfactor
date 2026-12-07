@@ -27,7 +27,7 @@
 }
 * { box-sizing: border-box; }
 html { scrollbar-gutter: stable; }   /* the map fits the page width: keep it from changing when a scrollbar appears */
-body { margin: 0; background: var(--bg); color: var(--ink);
+body { margin: 0; overflow-x: clip; background: var(--bg); color: var(--ink);
   font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: from-font; }
 h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.02em; }
@@ -457,18 +457,28 @@ table.arch small { color: var(--muted); }
 h3.cat .pl { font-family: system-ui, sans-serif; font-size: .8rem; text-transform: none; letter-spacing: 0; font-weight: 400; margin-left: 8px; }
 
 /* ---------- home ---------- */
-.home-hero { display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: center; margin: 0 0 24px; }
-.home-title { margin: 0; font-size: 2.7rem; line-height: 1.06; letter-spacing: -.04em; font-weight: 700; }
-.home-facts { margin: 18px 0 0; color: var(--muted); }
+/* the band: dark in both themes, the full width of the page; the text stays in line with the content below */
+.home-hero { --hero: #14161b; position: relative; overflow: hidden; margin: -32px calc(50% - 50vw) 28px; padding: 56px calc(50vw - 50%) 52px;
+  background: var(--hero); color: #f3f4f6; }
+.home-hero-text { position: relative; max-width: 560px; }
+.home-eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: #9a9da6; }
+.home-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--hi); }
+.home-title { margin: 0; font-size: 2.9rem; line-height: 1.04; letter-spacing: -.045em; font-weight: 700; }
+.home-facts { margin: 22px 0 0; color: #9a9da6; }
 .home-facts span + span::before { content: "/"; margin: 0 10px; opacity: .5; }
-/* the picture: a link to the map, drawn with the theme colours so it follows light and dark */
-.home-metro-link { display: block; border-radius: var(--radius); overflow: hidden; background: var(--card); border: 1px solid var(--line);
-  transition: border-color .15s; }
-.home-metro-link:hover, .home-metro-link:focus-visible { border-color: color-mix(in srgb, var(--ink) 28%, var(--line)); }
-.home-metro { display: block; width: 100%; height: 200px; }
-.home-metro-lines path { fill: none; stroke: var(--c); stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; }
-.home-metro-st circle { fill: var(--card); stroke: var(--ink); stroke-width: 5; }
-.home-metro-st circle.ix { stroke-width: 7; }
+/* the metro lines, fading out towards the text */
+.home-metro { position: absolute; top: 0; right: 0; width: min(720px, 70%); height: 100%; overflow: visible;
+  mask-image: linear-gradient(to right, transparent, #000 40%); }
+.home-metro-lines path { fill: none; stroke: var(--c); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: .5; }
+.home-metro-st circle { fill: var(--hero); stroke: #c9ccd3; stroke-width: 3.5; opacity: .6; }
+.home-metro-st circle.ix { stroke-width: 4.5; }
+.home-metro-trains path { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 24 976; stroke-dashoffset: 1000; opacity: .85; animation: train 14s linear var(--delay) infinite; }
+@keyframes train { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .home-metro-trains { display: none; } }
+@media (prefers-color-scheme: dark) {
+  .home-hero { --hero: #0a0b0d; border-bottom: 1px solid var(--line); }
+}
 /* hairline grids: the gaps show the line colour behind the cells */
 .home-cards, .home-levels { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .home-cards { grid-template-columns: repeat(3, 1fr); }
@@ -501,11 +511,11 @@ h3.cat .pl { font-family: system-ui, sans-serif; font-size: .8rem; text-transfor
 .home-level-blurb { color: var(--muted); font-size: .9rem; }
 .home-level .bar { height: 3px; margin-top: 8px; max-width: 320px; }
 @media (max-width: 700px) {
-  .home-hero { grid-template-columns: 1fr; gap: 16px; }
-  .home-title { font-size: 1.9rem; }
+  .home-hero { padding-top: 40px; padding-bottom: 36px; }
+  .home-title { font-size: 2.1rem; }
   .home-level { grid-template-columns: 36px 1fr auto; padding: 14px 16px; }
   .home-level-k { display: none; }
   .home-level-blurb, .home-level .bar { grid-column: 2 / 4; }
-  .home-metro { height: 130px; }
+  .home-metro { width: 100%; opacity: .3; }
   .home-cards { grid-template-columns: 1fr; }
 }
