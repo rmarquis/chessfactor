@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <!-- the header logo (index.html), with the site's light and dark colours written out: a favicon can't read the page's CSS -->
   <style>
-    .card { fill: #ffffff; } .sq { fill: #e3e1da; } .edge { stroke: #e3e1da; } .line { stroke: #2f6b4f; }
+    .card { fill: #ffffff; } .sq { fill: #e5e5e1; } .edge { stroke: #e5e5e1; } .line { stroke: #1f2433; }
     @media (prefers-color-scheme: dark) {
-      .card { fill: #1f201e; } .sq { fill: #33342f; } .edge { stroke: #33342f; } .line { stroke: #6fbf95; }
+      .card { fill: #1a1b1f; } .sq { fill: #2b2d33; } .edge { stroke: #2b2d33; } .line { stroke: #eceef3; }
     }
   </style>
   <clipPath id="board"><rect x="1" y="1" width="30" height="30" rx="6"/></clipPath>
