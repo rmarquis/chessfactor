@@ -1,6 +1,7 @@
 // The course views: a level's units, the topic tracks, and search results.
 import { DATA, watched, openUnits, sumDur, countWatched } from "./state.js";
 import { esc, fmtDur, fmtHours, pct, splitTitle } from "./util.js";
+import { icon } from "./icons.js";
 
 /**
  * One lesson row.
@@ -15,7 +16,7 @@ export function videoRow(id, i, nextId) {
   return `<li class="${cls}" data-id="${esc(id)}">
     <span class="idx">${i}</span>
     <input type="checkbox" ${watched.has(id) ? "checked" : ""} aria-label="Watched">
-    <button class="v-title" data-play="${esc(id)}">${esc(t.main)}<span class="v-sub">${esc(t.sub)}</span></button>
+    <button class="v-title" data-play="${esc(id)}">${icon("triangle", "v-play")}<span class="v-text">${esc(t.main)}<span class="v-sub">${esc(t.sub)}</span></span></button>
     <span class="dur">${fmtDur(v.duration)}</span>
   </li>`;
 }
@@ -36,7 +37,7 @@ function unitBlock(key, head, badge, note, ids, nextId) {
     <summary>
       <span class="unit-num">${esc(head.num)}</span>
       <span class="unit-title">${esc(head.title)}${badge}</span>
-      <span class="unit-meta">${done}/${ids.length} · ${fmtHours(sumDur(ids))}</span>
+      <span class="unit-meta">${done}/${ids.length} · ${fmtHours(sumDur(ids))}${icon("chevron", "unit-chev")}</span>
       <span class="bar"><span style="width:${pct(done, ids.length)}%"></span></span>
     </summary>
     ${note ? `<p class="unit-note">${esc(note)}</p>` : ""}
@@ -61,15 +62,17 @@ export function renderLevel(level) {
   return `<div class="level-head">
       <h2>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
       <span class="stats">${n} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched</span>
-      <a class="map-link" href="#map">View on the map</a>
+      <a class="map-link" href="#map">${icon("map")}View on the map</a>
       <span class="spacer"></span>
-      ${nextId ? `<button data-play="${esc(nextId)}" data-continue>${done ? "Continue" : "Start"}</button>` : "<strong>Level complete 🎉</strong>"}
+      ${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete 🎉</strong>`}
     </div>
     <div class="bar level-bar"><span style="width:${pct(done, all.length)}%"></span></div>
     ${units}`;
 }
 
-const TOPIC_ORDER = ["Openings", "Strategy & Thinking", "Tactics & Checkmates", "Endgames", "Visualization & Calculation", "Other", "Livestreams"];
+/** The topic categories, in order, with their icons. @type {[string, import("./icons.js").IconName][]} */
+const TOPIC_ORDER = [["Openings", "book"], ["Strategy & Thinking", "bulb"], ["Tactics & Checkmates", "bolt"], ["Endgames", "flag"],
+  ["Visualization & Calculation", "eye"], ["Other", "grid"], ["Livestreams", "live"]];
 
 export function renderTopics() {
   /** @type {Map<string, Topic[]>} */
@@ -77,10 +80,10 @@ export function renderTopics() {
   for (const t of DATA.topics) byCat.set(t.category, [...(byCat.get(t.category) ?? []), t]);
   return `<div class="level-head"><h2>Topic tracks</h2>
       <span class="stats">ChessFactor's other playlists, outside the level paths</span></div>` +
-    TOPIC_ORDER.map((c) => {
+    TOPIC_ORDER.map(([c, ic]) => {
       const topics = byCat.get(c);
       if (!topics) return "";
-      return `<h3 class="cat">${esc(c)}</h3>` + topics.map((t) => {
+      return `<h3 class="cat">${icon(ic)}${esc(c)}</h3>` + topics.map((t) => {
         const ids = t.videos.filter((id) => DATA.videos[id]);
         const nextId = ids.find((id) => !watched.has(id));
         const parts = t.title.split("|").map((s) => s.trim()).filter(Boolean);
@@ -107,7 +110,7 @@ export function renderSearch(q) {
   if (!hits.length) return `<p class="empty">No lessons match “${esc(q)}”.</p>`;
   const rows = hits.map((v, i) => videoRow(v.id, i + 1, null).replace('<span class="v-sub">',
     `<span class="v-sub">${esc((where.get(v.id) || []).slice(0, 2).join(" · "))} — `)).join("");
-  return `<div class="level-head"><h2>${hits.length} lessons</h2><span class="stats">matching “${esc(q)}”</span></div>
+  return `<div class="level-head"><h2 class="with-ico">${icon("search")}${hits.length} lessons</h2><span class="stats">matching “${esc(q)}”</span></div>
     <details class="unit" open><summary><span class="unit-num"></span><span class="unit-title">Results</span><span class="unit-meta"></span></summary>
     <ol class="videos" data-queue="${esc(hits.map((v) => v.id).join(","))}">${rows}</ol></details>`;
 }

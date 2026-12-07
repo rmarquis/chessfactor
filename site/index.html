@@ -76,13 +76,13 @@
   <dialog id="player">
     <div class="player-head">
       <h2 id="player-title"></h2>
-      <button class="icon" id="player-close" aria-label="Close">✕</button>
+      <button class="icon" id="player-close" aria-label="Close"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
     <div class="frame"><iframe id="player-frame" title="Lesson video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
     <div class="player-actions">
-      <a id="player-yt" target="_blank" rel="noopener">Open on YouTube</a>
+      <a id="player-yt" class="with-ico" target="_blank" rel="noopener">Open on YouTube<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
       <span class="spacer"></span>
-      <button id="player-done">Mark watched &amp; next</button>
+      <button id="player-done" class="with-ico">Mark watched &amp; next</button>
     </div>
   </dialog>
 

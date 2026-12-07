@@ -1,0 +1,31 @@
+// Small line icons, drawn on a 24x24 grid with the stroke in currentColor, so that they take the colour
+// of the text around them (and follow the light and dark themes). The player dialog in index.html draws its
+// two icons (close, open on YouTube) inline.
+
+const PATHS = {
+  play: `<path d="M9 7.5v9l7.5-4.5z" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="9.5"/>`,
+  triangle: `<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>`,
+  map: `<path d="M5 18V8l4-4h6"/><path d="M5 12h9l5 5"/><circle cx="5" cy="18" r="2.2" fill="var(--card)"/><circle cx="15" cy="4" r="2.2" fill="var(--card)"/><circle cx="19" cy="17" r="2.2" fill="var(--card)"/>`,
+  list: `<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor"/>`,
+  check: `<path d="M4.5 12.5l5 5L19.5 7"/>`,
+  chevron: `<path d="M9 5.5l6.5 6.5L9 18.5"/>`,
+  search: `<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20.5 20.5"/>`,
+  // topic categories
+  book: `<path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/>`,
+  bulb: `<path d="M9 17.5h6M10 21h4"/><path d="M8.5 14.5C7 13.3 6 11.6 6 9.5a6 6 0 0 1 12 0c0 2.1-1 3.8-2.5 5-.6.5-.9 1.2-.9 2v1h-5.2v-1c0-.8-.3-1.5-.9-2z"/>`,
+  bolt: `<path d="M13.5 2.5L5 13.5h6.5L10.5 21.5 19 10.5h-6.5z"/>`,
+  flag: `<path d="M5 21.5V3.5"/><path d="M5 4.5h12l-2.5 4 2.5 4H5"/>`,
+  eye: `<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>`,
+  grid: `<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>`,
+  live: `<circle cx="12" cy="12" r="2.2" fill="currentColor"/><path d="M8 8a5.6 5.6 0 0 0 0 8M16 8a5.6 5.6 0 0 1 0 8M5 5a9.9 9.9 0 0 0 0 14M19 5a9.9 9.9 0 0 1 0 14"/>`,
+};
+
+/** @typedef {keyof typeof PATHS} IconName */
+
+/**
+ * An inline SVG icon (decorative: hidden from screen readers, the text beside it says what it means).
+ * @param {IconName} name
+ * @param {string} [cls] extra class names
+ */
+export const icon = (name, cls = "") => `<svg class="ico${cls ? ` ${cls}` : ""}" viewBox="0 0 24 24" aria-hidden="true"
+  fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${PATHS[name]}</svg>`;

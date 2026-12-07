@@ -1,6 +1,7 @@
 // The video player: a dialog with a YouTube embed that plays through a queue of lessons.
 import { DATA, watched, save, rerender } from "./state.js";
-import { ui, splitTitle } from "./util.js";
+import { ui, esc, splitTitle } from "./util.js";
+import { icon } from "./icons.js";
 
 /** @type {string[]} the lessons being played through, by id */
 let queue = [];
@@ -17,7 +18,7 @@ export function play(id, ids) {
   ui.playerFrame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
   ui.playerYt.href = `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
   const last = queuePos === queue.length - 1;
-  ui.playerDone.textContent = last ? "Mark watched" : "Mark watched & next";
+  ui.playerDone.innerHTML = icon("check") + esc(last ? "Mark watched" : "Mark watched & next");
   if (!ui.player.open) ui.player.showModal();
 }
 

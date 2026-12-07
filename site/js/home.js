@@ -2,6 +2,10 @@
 // the map, the topic tracks) and a level chooser. Kept short on purpose; the header stays above it.
 import { DATA, watched, countWatched } from "./state.js";
 import { $, closest, esc, pct, splitTitle } from "./util.js";
+import { icon as ico } from "./icons.js";
+
+/** @param {import("./icons.js").IconName} name */
+const icon = (name) => ico(name, "home-icon");
 
 /** A few words on each level, for the level chooser (by level key; a level without one shows none). @type {Record<string, string>} */
 const LEVEL_BLURB = {
@@ -29,16 +33,6 @@ function nextLesson() {
   return unit && id ? { level: cur.l, unit, id, started: countWatched(cur.ids) > 0 } : null;
 }
 
-// Small line icons for the three cards (stroke = currentColor).
-const ICON = {
-  play: `<path d="M9 7.5v9l7.5-4.5z" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="9.5"/>`,
-  map: `<path d="M5 18V8l4-4h6"/><path d="M5 12h9l5 5"/><circle cx="5" cy="18" r="2.2" fill="var(--card)"/><circle cx="15" cy="4" r="2.2" fill="var(--card)"/><circle cx="19" cy="17" r="2.2" fill="var(--card)"/>`,
-  list: `<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor"/>`,
-};
-/** @param {keyof typeof ICON} name */
-const icon = (name) => `<svg class="home-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"
-  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[name]}</svg>`;
-
 // The picture: metro lines in the map's theme colours (the same drawing as the link preview image,
 // scripts/og_image.html), coloured by the page's CSS so that it follows the light and dark themes.
 const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -60,8 +54,10 @@ const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRa
 </svg>`;
 
 export function renderHome() {
-  const all = DATA.levels.flatMap(pathIds);
-  const coaches = new Set(all.map((id) => DATA.videos[id]?.coach).filter(Boolean));
+  // every lesson on the site, once: the level paths, their Extra groups and the topic tracks
+  const all = [...new Set([...DATA.levels.flatMap((l) => l.units.flatMap((u) => u.videos)), ...DATA.topics.flatMap((t) => t.videos)])]
+    .filter((id) => DATA.videos[id]);
+  const coaches = new Set(all.map((id) => DATA.videos[id].coach).filter(Boolean));
   const top = DATA.levels[DATA.levels.length - 1]?.rating ?? "";
   const next = nextLesson();
 
