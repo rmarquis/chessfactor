@@ -2,7 +2,7 @@
 // the map, the topic tracks) and a level chooser. Kept short on purpose; the header stays above it.
 import { DATA, watched, countWatched } from "./state.js";
 import { $, closest, esc, pct, splitTitle } from "./util.js";
-import { icon as ico } from "./icons.js";
+import { icon as ico, piece } from "./icons.js";
 
 /** @param {import("./icons.js").IconName} name */
 const icon = (name) => ico(name, "home-icon");
@@ -15,6 +15,9 @@ const LEVEL_BLURB = {
   intermediate: "Attack, defense, strategy",
   advanced: "Structures and endgames",
 };
+
+/** Each level's piece, from the pawn to the queen (by level key; a level without one shows its number). @type {Record<string, import("./icons.js").PieceName>} */
+const LEVEL_PIECE = { elementary: "pawn", beginner: "knight", improver: "bishop", intermediate: "rook", advanced: "queen" };
 
 /** @param {Level} l the lessons of a level's path (Extra groups excluded) */
 const pathIds = (l) => l.units.filter((u) => u.status !== "unplaced").flatMap((u) => u.videos);
@@ -74,7 +77,7 @@ export function renderHome() {
   const levels = DATA.levels.map((l, i) => {
     const ids = pathIds(l), done = countWatched(ids);
     return `<a class="home-level" href="#${l.key}">
-      <span class="home-level-n">${i + 1}</span>
+      <span class="home-level-n">${LEVEL_PIECE[l.key] ? piece(LEVEL_PIECE[l.key]) : i + 1}</span>
       <strong>${esc(l.name)}</strong><span class="home-level-rating">${esc(l.rating)}</span>
       ${LEVEL_BLURB[l.key] ? `<span class="home-level-blurb">${esc(LEVEL_BLURB[l.key])}</span>` : ""}
       ${done ? `<span class="bar" title="${pct(done, ids.length)}% watched"><span style="width:${pct(done, ids.length)}%"></span></span>` : ""}</a>`;
