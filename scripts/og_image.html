@@ -3,27 +3,33 @@
   Source of site/og-image.png, the link preview image (Open Graph, 1200x630).
   To regenerate it, screenshot this page at exactly 1200x630, e.g. with Edge or Chrome:
     msedge --headless=new --hide-scrollbars --window-size=1200,630 --screenshot=site/og-image.png scripts/og_image.html
-  (give the browser this file's absolute path or a file:// URL). Colours are the site's light theme.
+  (give the browser this file's absolute path or a file:// URL). Dark, like the home page's opening band;
+  the fonts come from site/fonts.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <style>
+  @font-face { font-family: "Space Grotesk"; src: url(../site/fonts/space-grotesk.woff2) format("woff2"); font-weight: 300 700; }
+  @font-face { font-family: "JetBrains Mono"; src: url(../site/fonts/jetbrains-mono.woff2) format("woff2"); font-weight: 100 800; }
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
-  body { background: #f6f6f3; color: #17191e; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; position: relative; }
-  .metro { position: absolute; inset: 0; }
-  .text { position: absolute; left: 84px; top: 92px; width: 600px; }
-  .logo { width: 132px; height: 132px; display: block; margin-bottom: 34px; filter: drop-shadow(0 6px 14px rgb(0 0 0 / .08)); }
-  h1 { margin: 0; font-size: 70px; line-height: 1.0; letter-spacing: -.035em; font-weight: 800; }
-  p { margin: 22px 0 0; font-size: 29px; line-height: 1.35; color: #4a4d56; }
-  .facts { margin-top: 30px; font-size: 23px; color: #1f2433; font-weight: 700; }
-  .facts span + span::before { content: "·"; margin: 0 12px; color: #656871; }
+  body { background: #14161b; color: #f3f4f6; font-family: "Space Grotesk", system-ui, sans-serif; position: relative; }
+  .metro { position: absolute; inset: 0; mask-image: linear-gradient(to right, transparent 48%, #000 70%); }   /* fading out towards the text */
+  .text { position: absolute; left: 84px; top: 84px; width: 620px; }
+  .logo { width: 112px; height: 112px; display: block; margin-bottom: 40px; }
+  .label { display: flex; align-items: center; gap: 14px; margin: 0 0 22px; font: 500 19px "JetBrains Mono", monospace;
+    text-transform: uppercase; letter-spacing: .1em; color: #9a9da6; }
+  .label::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #f0b429; }
+  h1 { margin: 0; font-size: 84px; line-height: .98; letter-spacing: -.045em; font-weight: 700; }
+  p { margin: 24px 0 0; font-size: 28px; line-height: 1.35; color: #b4b7bf; letter-spacing: -.01em; }
+  .facts { margin-top: 30px; font: 500 20px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: .08em; color: #9a9da6; }
+  .facts span + span::before { content: "/"; margin: 0 14px; opacity: .5; }
 </style>
 </head>
 <body>
   <!-- a few metro lines in the map's theme colours, running off the right edge -->
   <svg class="metro" viewBox="0 0 1200 630" aria-hidden="true">
-    <g fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <g fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
       <path stroke="#257de0" d="M760 -20 V140 L860 240 H1220"/>
       <path stroke="#f47230" d="M700 650 V470 L800 370 H960 L1060 270 V-20"/>
       <path stroke="#00b894" d="M1220 520 H1000 L900 420 V280 L860 240"/>
@@ -31,7 +37,7 @@
       <path stroke="#ec4647" d="M1160 -20 V160 L1060 270"/>
       <path stroke="#f2a600" d="M700 470 H620 L560 530 V650"/>
     </g>
-    <g fill="#ffffff" stroke="#17191e" stroke-width="5">
+    <g fill="#14161b" stroke="#d5d7dc" stroke-width="5">
       <circle cx="760" cy="140" r="16"/><circle cx="860" cy="240" r="22" stroke-width="7"/><circle cx="1000" cy="240" r="16"/>
       <circle cx="700" cy="470" r="16"/><circle cx="800" cy="370" r="16"/><circle cx="960" cy="370" r="16"/>
       <circle cx="1060" cy="270" r="22" stroke-width="7"/><circle cx="1060" cy="120" r="16"/>
@@ -42,16 +48,17 @@
   <div class="text">
     <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
       <clipPath id="b"><rect x="1" y="1" width="30" height="30" rx="6"/></clipPath>
-      <g clip-path="url(#b)"><rect x="1" y="1" width="30" height="30" fill="#ffffff"/>
-        <g fill="#e5e5e1"><rect x="1" y="1" width="10" height="10"/><rect x="21" y="1" width="10" height="10"/>
+      <g clip-path="url(#b)"><rect x="1" y="1" width="30" height="30" fill="#1a1b1f"/>
+        <g fill="#2b2d33"><rect x="1" y="1" width="10" height="10"/><rect x="21" y="1" width="10" height="10"/>
           <rect x="11" y="11" width="10" height="10"/><rect x="1" y="21" width="10" height="10"/><rect x="21" y="21" width="10" height="10"/></g></g>
-      <rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="#e5e5e1" stroke-width=".6"/>
-      <path d="M6 26 V10 L10 6 H16" fill="none" stroke="#1f2433" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="6" cy="26" r="3.4" fill="#ffffff" stroke="#1f2433" stroke-width="2.2"/>
-      <circle cx="16" cy="6" r="3.4" fill="#ffffff" stroke="#1f2433" stroke-width="2.2"/>
+      <rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="#2b2d33" stroke-width=".6"/>
+      <path d="M6 26 V10 L10 6 H16" fill="none" stroke="#eceef3" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="6" cy="26" r="3.4" fill="#1a1b1f" stroke="#eceef3" stroke-width="2.2"/>
+      <circle cx="16" cy="6" r="3.4" fill="#1a1b1f" stroke="#eceef3" stroke-width="2.2"/>
     </svg>
+    <div class="label">Free chess video lessons</div>
     <h1>Chess Learning<br>Paths</h1>
-    <p>ChessFactor's free video curriculum, rebuilt from its YouTube lessons.</p>
+    <p>ChessFactor's curriculum, rebuilt from its YouTube lessons.</p>
     <div class="facts"><span>5 levels</span><span>518 lessons</span><span>13 titled coaches</span></div>
   </div>
 </body>
