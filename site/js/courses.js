@@ -23,23 +23,34 @@ export function videoRow(id, i, nextId) {
 }
 
 /**
+ * A unit's progress, as on the map's stations: a ring that fills as lessons are watched, around a label.
+ * @param {number} done @param {number} total @param {string} label
+ */
+function progressRing(done, total, label) {
+  const r = 16, c = 2 * Math.PI * r, f = total ? done / total : 0;
+  return `<svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="${r}"/>${f
+    ? `<circle class="ring-fill" cx="20" cy="20" r="${r}" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 20 20)"/>` : ""}
+    <text x="20" y="24.5">${esc(label)}</text></svg>`;
+}
+
+/**
  * A collapsible card of lessons (a unit or a topic track).
  * @param {string} key remembers whether the card is open
- * @param {{ num: string, title: string }} head
- * @param {string} badge HTML after the title
+ * @param {{ mark: string, kicker: string, title: string }} head the ring's label, a word before the counts, the title
  * @param {string} note
  * @param {string[]} ids
  * @param {string | null | undefined} nextId
  */
-function unitBlock(key, head, badge, note, ids, nextId) {
-  const done = countWatched(ids);
-  const isOpen = openUnits.has(key) || (nextId != null && ids.includes(nextId));
-  return `<details class="unit ${done === ids.length ? "complete" : ""}" data-key="${esc(key)}" ${isOpen ? "open" : ""}>
+function unitBlock(key, head, note, ids, nextId) {
+  const done = countWatched(ids), here = nextId != null && ids.includes(nextId);
+  const isOpen = openUnits.has(key) || here;
+  const cls = ["unit", done === ids.length && "complete", here && "current"].filter(Boolean).join(" ");
+  return `<details class="${cls}" data-key="${esc(key)}" ${isOpen ? "open" : ""}>
     <summary>
-      <span class="unit-num">${esc(head.num)}</span>
-      <span class="unit-title">${esc(head.title)}${badge}</span>
-      <span class="unit-meta">${done}/${ids.length} · ${fmtHours(sumDur(ids))}${icon("chevron", "unit-chev")}</span>
-      <span class="bar"><span style="width:${pct(done, ids.length)}%"></span></span>
+      ${progressRing(done, ids.length, head.mark)}
+      <span class="unit-head"><span class="unit-title">${esc(head.title)}</span>
+        <span class="unit-sub">${head.kicker ? `${esc(head.kicker)} · ` : ""}${done}/${ids.length} watched · ${fmtHours(sumDur(ids))}</span></span>
+      ${icon("chevron", "unit-chev")}
     </summary>
     ${note ? `<p class="unit-note">${esc(note)}</p>` : ""}
     ${bulkRow(ids)}
@@ -56,11 +67,13 @@ export function renderLevel(level) {
   const nextId = all.find((id) => !watched.has(id));
   const done = countWatched(all);
   const units = level.units.map((u, i) =>
-    unitBlock(`${level.key}:${i}`, { num: `Unit ${u.seq}`, title: u.title }, "", "", u.videos, nextId)).join("");
+    unitBlock(`${level.key}:${i}`, { mark: `${u.seq}`, kicker: `Unit ${u.seq}`, title: u.title }, "", u.videos, nextId)).join("");
   return `<div class="level-head">
-      <h2 class="level-title"><span class="level-badge">${levelMark(level, DATA.levels.indexOf(level) + 1)}</span>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
-      <span class="stats">${level.units.length} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched</span>
-      <a class="map-link" href="#map">${icon("map")}View on the map</a>
+      <div class="level-head-main">
+        <h2 class="level-title"><span class="level-badge">${levelMark(level, DATA.levels.indexOf(level) + 1)}</span>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
+        <span class="stats">${level.units.length} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched
+          <a class="map-link" href="#map">${icon("map")}View on the map</a></span>
+      </div>
       <span class="level-go">${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete 🎉</strong>`}</span>
     </div>
     <div class="level-bar-row"><div class="bar level-bar"><span style="width:${pct(done, all.length)}%"></span></div>${bulkMenu(all, level.name)}</div>
@@ -86,7 +99,7 @@ export function renderTopics() {
         const parts = t.title.split("|").map((s) => s.trim()).filter(Boolean);
         const fmt = parts.find((s) => /^[23]D$/.test(s));       // the same course published in 3D and 2D
         const title = parts[0] + (fmt ? ` · ${fmt}` : "") + (t.first_move ? ` (${t.first_move})` : "");
-        return unitBlock(`topic:${t.id}`, { num: `${ids.length} videos`, title }, "", "", ids, openUnits.has(`topic:${t.id}`) ? nextId : null);
+        return unitBlock(`topic:${t.id}`, { mark: `${ids.length}`, kicker: "", title }, "", ids, openUnits.has(`topic:${t.id}`) ? nextId : null);
       }).join("");
     }).join("");
 }
@@ -108,6 +121,6 @@ export function renderSearch(q) {
   const rows = hits.map((v, i) => videoRow(v.id, i + 1, null).replace('<span class="v-sub">',
     `<span class="v-sub">${esc((where.get(v.id) || []).slice(0, 2).join(" · "))} — `)).join("");
   return `<div class="level-head"><h2 class="with-ico">${icon("search")}${hits.length} lessons</h2><span class="stats">matching “${esc(q)}”</span></div>
-    <details class="unit" open><summary><span class="unit-num"></span><span class="unit-title">Results</span><span class="unit-meta"></span></summary>
+    <details class="unit results" open><summary><span class="unit-head"><span class="unit-title">Results</span></span></summary>
     <ol class="videos" data-queue="${esc(hits.map((v) => v.id).join(","))}">${rows}</ol></details>`;
 }

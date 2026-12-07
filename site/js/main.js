@@ -6,6 +6,7 @@ import { renderLevel, renderTopics, renderSearch } from "./courses.js";
 import { renderMap, metroBeforeRender, metroAfterRender, initMap } from "./map.js";
 import { renderAbout } from "./about.js";
 import { renderHome, initHome } from "./home.js";
+import { levelMark } from "./icons.js";
 import { play, initPlayer } from "./player.js";
 import { renderProgress, initProgress } from "./progress.js";
 import { bulkAfterRender, initBulk } from "./bulk.js";
@@ -29,12 +30,15 @@ function render() {
   const q = ui.search.value.trim();
   /** @param {string} r */
   const current = (r) => (!q && route === r ? 'aria-current="page"' : "");
-  ui.tabs.innerHTML = `<a href="#map" ${current("map")}>Map</a>`
-    + DATA.levels.map((l) => {
-      const ids = l.units.flatMap((u) => u.videos);
-      return `<a href="#${l.key}" ${current(l.key)}>${esc(l.name)}<small>${pct(countWatched(ids), ids.length)}%</small></a>`;
+  // the levels as their pieces, each in a ring of its progress; the current level also shows its name
+  ui.tabs.innerHTML = `<a href="#map" ${current("map")}>Map</a><span class="tab-levels">`
+    + DATA.levels.map((l, i) => {
+      const ids = l.units.flatMap((u) => u.videos), p = pct(countWatched(ids), ids.length);
+      const label = `${l.name} · ${l.rating} · ${p}% watched`;
+      return `<a class="tab-level" href="#${l.key}" ${current(l.key)} title="${esc(label)}" aria-label="${esc(label)}">
+        <span class="tab-piece" style="--p:${p}%">${levelMark(l, i + 1)}</span><span class="tab-name">${esc(l.name)}</span></a>`;
     }).join("")
-    + `<a href="#topics" ${current("topics")}>Topics</a>`
+    + `</span><a href="#topics" ${current("topics")}>Topics</a>`
     + `<a href="#about" ${current("about")}>About</a>`;
   renderProgress();
   const scroll = window.scrollY;
@@ -104,6 +108,13 @@ initBulk();
 initPlayer();
 initProgress();
 ui.search.addEventListener("input", render);
+document.addEventListener("keydown", (e) => {     // "/" jumps to the search field, as on many sites
+  const t = e.target;
+  if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || ui.player.open) return;
+  if (t instanceof HTMLInputElement || t instanceof HTMLTextAreaElement || (t instanceof HTMLElement && t.isContentEditable)) return;
+  e.preventDefault();
+  ui.search.focus();
+});
 window.addEventListener("hashchange", () => { ui.search.value = ""; window.scrollTo(0, 0); render(); });
 
 fetch("data/paths.json")
