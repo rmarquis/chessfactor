@@ -92,8 +92,9 @@ export function renderHome() {
     <div class="home-hero">${METRO}
       <div class="home-hero-text">
         <p class="label home-eyebrow">ChessFactor's YouTube curriculum, rebuilt</p>
-        <h2 class="home-title">Free chess video lessons, from your first moves to ${esc(top)}.</h2>
-        <p class="home-facts"><span>${DATA.levels.length} levels</span><span>${all.length} lessons</span><span>${coaches.size} titled coaches</span></p>
+        <h2 class="home-title">From pawn to queen.</h2>
+        <p class="home-sub">Stop playing random moves. Follow a plan.</p>
+        <p class="home-facts"><span>${DATA.levels.length} levels</span>${top ? `<span>up to ${esc(top)}</span>` : ""}<span>${all.length} lessons</span><span>${coaches.size} titled coaches</span></p>
       </div>
     </div>
     <div class="home-cards">
