@@ -2,6 +2,7 @@
 import { DATA, watched, openUnits, sumDur, countWatched } from "./state.js";
 import { esc, fmtDur, fmtHours, pct, splitTitle } from "./util.js";
 import { icon } from "./icons.js";
+import { bulkRow, bulkMenu } from "./bulk.js";
 
 /**
  * One lesson row.
@@ -41,6 +42,7 @@ function unitBlock(key, head, badge, note, ids, nextId) {
       <span class="bar"><span style="width:${pct(done, ids.length)}%"></span></span>
     </summary>
     ${note ? `<p class="unit-note">${esc(note)}</p>` : ""}
+    ${bulkRow(ids)}
     <ol class="videos" data-queue="${esc(ids.join(","))}">${ids.map((id, i) => videoRow(id, i + 1, nextId)).join("")}</ol>
   </details>`;
 }
@@ -63,10 +65,9 @@ export function renderLevel(level) {
       <h2>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
       <span class="stats">${n} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched</span>
       <a class="map-link" href="#map">${icon("map")}View on the map</a>
-      <span class="spacer"></span>
-      ${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete 🎉</strong>`}
+      <span class="level-go">${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete 🎉</strong>`}</span>
     </div>
-    <div class="bar level-bar"><span style="width:${pct(done, all.length)}%"></span></div>
+    <div class="level-bar-row"><div class="bar level-bar"><span style="width:${pct(done, all.length)}%"></span></div>${bulkMenu(all, level.name)}</div>
     ${units}`;
 }
 

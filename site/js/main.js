@@ -8,6 +8,7 @@ import { renderAbout } from "./about.js";
 import { renderHome, initHome } from "./home.js";
 import { play, initPlayer } from "./player.js";
 import { renderProgress, initProgress } from "./progress.js";
+import { bulkAfterRender, initBulk } from "./bulk.js";
 
 function currentRoute() {
   const h = location.hash.slice(1);
@@ -40,6 +41,7 @@ function render() {
   metroBeforeRender();
   ui.view.classList.toggle("wide", !q && route === "map");
   ui.view.innerHTML = renderView(route);
+  bulkAfterRender(ui.view);
   window.scrollTo(0, scroll);
   metroAfterRender();
   if (pending.unit) {                      // arriving from the map: open and show the chosen unit
@@ -86,6 +88,7 @@ setRenderer(render);
 initMap();
 initHome();
 initEvents();
+initBulk();
 initPlayer();
 initProgress();
 ui.search.addEventListener("input", render);

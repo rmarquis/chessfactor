@@ -35,10 +35,13 @@ h1 { margin: 0; font-size: 1.5rem; }
   background: var(--bg); color: var(--ink); font: inherit; }
 
 main.wrap { padding-top: 28px; padding-bottom: 20px; }   /* .wrap would otherwise reset them to 0 */
-.level-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.level-head { display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap; margin-bottom: 16px; }
 .level-head h2 { margin: 0; }
 .level-head .stats { color: var(--muted); }
 .level-head .spacer { flex: 1; }
+.level-go { margin-left: auto; }
+.level-bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+.level-bar-row .level-bar { flex: 1; margin: 0; }
 .bar { height: 8px; background: var(--grey-soft); border-radius: 999px; overflow: hidden; }
 .bar > span { display: block; height: 100%; background: var(--accent); transition: width .2s; }
 .level-bar { width: 100%; margin-bottom: 20px; }
@@ -91,6 +94,31 @@ ol.videos input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--
 .v-title:hover { color: var(--accent); }
 .watched .v-title { color: var(--muted); }
 .v-sub { display: block; color: var(--muted); font-size: .8rem; }
+
+/* marking many lessons at once (site/js/bulk.js) */
+.bulk-row { display: grid; grid-template-columns: 28px 28px 1fr; gap: 8px; align-items: center; padding: 6px 16px;
+  border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; cursor: pointer; }
+.bulk-row:hover { color: var(--ink); }
+.bulk-row input { width: 18px; height: 18px; accent-color: var(--accent); margin: 0 3px 0 4px; cursor: pointer; }
+.more { position: relative; }
+.more > summary { list-style: none; cursor: pointer; display: grid; place-items: center; width: 30px; height: 26px;
+  border: 1px solid var(--line); border-radius: 8px; color: var(--muted); }
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary:hover, .more[open] > summary { color: var(--ink); border-color: var(--muted); }
+.more > summary .ico { width: 20px; height: 20px; }
+.more-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; display: flex; flex-direction: column;
+  min-width: 240px; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgb(0 0 0 / .12); }
+.more-menu button { display: flex; align-items: center; gap: 8px; background: transparent; border: none; color: var(--ink);
+  text-align: left; padding: 8px 10px; font-size: .9rem; white-space: nowrap; }
+.more-menu button:hover:not(:disabled) { background: var(--accent-soft); }
+.more-menu button:disabled { color: var(--muted); opacity: .5; cursor: default; }
+.more-menu .ico { width: 1em; height: 1em; color: var(--accent); }
+.toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 50; display: flex; align-items: center;
+  gap: 14px; padding: 8px 8px 8px 16px; background: var(--ink); color: var(--card); border-radius: 10px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / .2); font-size: .9rem; }
+.toast[hidden] { display: none; }
+.toast button { color: var(--card); border-color: color-mix(in srgb, var(--card) 40%, transparent); padding: 4px 12px; }
 .dur { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 
 h3.cat { margin: 24px 0 10px; font-size: 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em;
@@ -142,6 +170,7 @@ dialog#player::backdrop { background: rgba(0,0,0,.7); }
   .unit-num { grid-column: 1 / 3; }
   .unit .bar { grid-column: 1 / 3; }
   ol.videos li { grid-template-columns: 28px 1fr auto; }
+  .bulk-row { grid-template-columns: 28px 1fr; }
   .idx { display: none; }
 }
 
@@ -277,6 +306,7 @@ main.wrap.wide { max-width: 2000px; }
 .metro-panel ol.videos { margin: 0 -16px; }
 .metro-panel ol.videos li { padding: 7px 16px; grid-template-columns: 28px 1fr auto; }
 .metro-panel .idx { display: none; }
+.metro-panel .bulk-row { margin: 0 -16px; padding: 6px 16px; grid-template-columns: 28px 1fr; }
 .mp-nav h4 { margin: 16px 0 6px; font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; font-weight: 600; }
 kbd { font: inherit; font-size: .7rem; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-left: 4px; }
 .nav-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }

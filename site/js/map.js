@@ -4,6 +4,7 @@
 import { DATA, watched, openUnits, pending, sumDur, countWatched, rerender } from "./state.js";
 import { ui, $, closest, esc, fmtHours, pct } from "./util.js";
 import { videoRow } from "./courses.js";
+import { bulkRow } from "./bulk.js";
 
 /**
  * @type {{
@@ -483,6 +484,7 @@ function metroPanel(s, L) {
       ${nextId ? `<button data-play="${esc(nextId)}" data-queue="${esc(s.u.videos.join(","))}">${s.done ? "Continue" : "Start"}</button>` : "<strong>Unit complete ✓</strong>"}
       <a href="#${s.level.key}" data-goto-unit="${esc(s.key)}">Open in ${esc(s.level.name)}</a>
     </div>
+    ${bulkRow(s.u.videos)}
     <ol class="videos" data-queue="${esc(s.u.videos.join(","))}">${s.u.videos.map((id, i) => videoRow(id, i + 1, nextId)).join("")}</ol>
     <div class="mp-nav">${s.lines.map((k) => {
       const line = L.line(k), li = line.indexOf(s);
