@@ -2,7 +2,7 @@
 // start, the map, the topic tracks) and a level chooser. Kept short on purpose; the header stays above it.
 import { DATA, watched, countWatched } from "./state.js";
 import { $, closest, esc, pct, splitTitle } from "./util.js";
-import { icon as ico, levelMark } from "./icons.js";
+import { icon as ico, levelMark, pieceAt } from "./icons.js";
 
 /** @param {import("./icons.js").IconName} name */
 const icon = (name) => ico(name, "home-icon");
@@ -34,11 +34,14 @@ function nextLesson() {
 }
 
 // Beside the headline: metro lines in the map's theme colours (the drawing of the link preview image,
-// scripts/og_image.html). Still: nothing moves on the home page.
+// scripts/og_image.html). Still: nothing moves on the home page. The orange line is the headline's route:
+// its five stations are the levels' pieces, the pawn at the bottom and the queen at the top.
+/** @type {[import("./icons.js").PieceName, number, number][]} */
+const ROUTE = [["pawn", 700, 470], ["knight", 800, 370], ["bishop", 960, 370], ["rook", 1060, 270], ["queen", 1060, 120]];
 const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
   <g class="home-metro-lines">
     <path style="--c:var(--t1)" d="M760 -20 V140 L860 240 H1300"/>
-    <path style="--c:var(--t2)" d="M700 650 V470 L800 370 H960 L1060 270 V-20"/>
+    <path class="home-route" style="--c:var(--t2)" d="M700 650 V470 L800 370 H960 L1060 270 V-20"/>
     <path style="--c:var(--t3)" d="M1300 520 H1000 L900 420 V280 L860 240"/>
     <path style="--c:var(--t7)" d="M860 650 V560 L960 470 H1300"/>
     <path style="--c:var(--t8)" d="M1160 -20 V160 L1060 270"/>
@@ -46,11 +49,10 @@ const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRa
   </g>
   <g class="home-metro-st">
     <circle cx="760" cy="140" r="11"/><circle class="ix" cx="860" cy="240" r="15"/><circle cx="1000" cy="240" r="11"/>
-    <circle cx="700" cy="470" r="11"/><circle cx="800" cy="370" r="11"/><circle cx="960" cy="370" r="11"/>
-    <circle class="ix" cx="1060" cy="270" r="15"/><circle cx="1060" cy="120" r="11"/>
     <circle class="ix" cx="900" cy="420" r="15"/><circle cx="1000" cy="520" r="11"/><circle cx="1140" cy="520" r="11"/>
     <circle cx="960" cy="470" r="11"/><circle cx="1120" cy="470" r="11"/><circle cx="1160" cy="160" r="11"/>
   </g>
+  <g class="home-metro-pieces">${ROUTE.map(([name, x, y]) => `<circle cx="${x}" cy="${y}" r="28"/>${pieceAt(name, x, y, 34)}`).join("")}</g>
 </svg>`;
 
 export function renderHome() {

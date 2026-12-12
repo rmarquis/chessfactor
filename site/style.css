@@ -462,6 +462,9 @@ h3.cat .pl { font-size: .8rem; font-weight: 400; margin-left: 8px; }
 .home-metro-lines path { fill: none; stroke: var(--c); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: .5; }
 .home-metro-st circle { fill: var(--hero); stroke: #c9ccd3; stroke-width: 3.5; opacity: .6; }
 .home-metro-st circle.ix { stroke-width: 4.5; }
+.home-metro-lines .home-route { opacity: .8; }   /* the route from pawn to queen, a step brighter than the others */
+.home-metro-pieces circle { fill: var(--hero); stroke: var(--t2); stroke-width: 3.5; }
+.home-metro-pieces svg { fill: #e6e8ec; }
 @media (max-width: 960px) { .home-metro { display: none; } }
 @media (prefers-color-scheme: dark) {
   .home-hero { --hero: #0a0b0d; border-bottom: 1px solid var(--line); }

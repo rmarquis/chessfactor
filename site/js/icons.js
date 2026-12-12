@@ -70,8 +70,14 @@ export const levelMark = (level, n, cls = "") => (LEVEL_PIECE[level.key] ? piece
  * @param {Level} level @param {number} n @param {number} cx @param {number} cy @param {number} r
  */
 export function levelMarkSvg(level, n, cx, cy, r) {
-  const name = LEVEL_PIECE[level.key], s = r * 1.3;
+  const name = LEVEL_PIECE[level.key];
   return `<g class="level-mark"><circle class="lm-disc" cx="${cx}" cy="${cy}" r="${r}"/>${name
-    ? `<svg x="${cx - s / 2}" y="${cy - s / 2}" width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true">${PIECES[name]}${BASE}</svg>`
-    : `<text x="${cx}" y="${cy + 4}">${n}</text>`}</g>`;
+    ? pieceAt(name, cx, cy, r * 1.3) : `<text x="${cx}" y="${cy + 4}">${n}</text>`}</g>`;
 }
+
+/**
+ * A chess piece inside an SVG drawing, size x size, centred on (cx, cy); it takes the fill of its parent.
+ * @param {PieceName} name @param {number} cx @param {number} cy @param {number} size
+ */
+export const pieceAt = (name, cx, cy, size) =>
+  `<svg x="${cx - size / 2}" y="${cy - size / 2}" width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true">${PIECES[name]}${BASE}</svg>`;
