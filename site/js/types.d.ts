@@ -105,6 +105,8 @@ interface ProgressFile {
   version: 1;
   exported: string;
   watched: string[];
+  /** the key of the level being studied (state.js, studyLevel); absent in files exported before it existed */
+  studying?: string;
 }
 
 /* ---------- map views ---------- */

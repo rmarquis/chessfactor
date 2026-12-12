@@ -87,15 +87,19 @@ main.wrap { padding-top: 32px; padding-bottom: 24px; }   /* .wrap would otherwis
 .level-head { display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap; margin-bottom: 16px; }
 .level-head h2 { margin: 0; font-size: 1.6rem; font-weight: 700; letter-spacing: -.02em; }
 .level-head h2 small { font-size: .55em; font-weight: 400; letter-spacing: 0; color: var(--muted); }
-/* a level's piece (site/js/icons.js), in a disc: level pages, the grid map; .level-mark is the same inside an SVG */
+/* a level's piece (site/js/icons.js), in a disc: level pages, the grid map; .level-mark is the same inside an SVG.
+   Everywhere a level's piece is shown, it sits on a soft disc and is filled in (.done) once the level is complete. */
 .level-badge { display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; border-radius: 50%; flex: none;
-  background: var(--accent); color: var(--accent-ink); font-size: .8em; font-weight: 800; }
+  background: var(--accent-soft); color: var(--ink); font-size: .8em; font-weight: 800; }
+.level-badge.done { background: var(--accent); color: var(--accent-ink); }
 .level-badge .piece { width: 68%; height: 68%; }
 .level-title { display: flex; align-items: baseline; gap: 10px; }
 .level-title .level-badge { align-self: center; font-size: 1.1rem; }
-.level-mark .lm-disc { fill: var(--accent); }
-.level-mark svg { fill: var(--accent-ink); }
-.level-mark text { fill: var(--accent-ink); font-size: 13px; font-weight: 800; text-anchor: middle; }
+.level-mark .lm-disc { fill: var(--accent-soft); }
+.level-mark svg, .level-mark text { fill: var(--ink); }
+.level-mark text { font-size: 13px; font-weight: 800; text-anchor: middle; }
+.level-mark.done .lm-disc { fill: var(--accent); }
+.level-mark.done svg, .level-mark.done text { fill: var(--accent-ink); }
 .level-head .stats { color: var(--muted); }
 .level-head-main { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .level-head-main > .stats { font-size: .85rem; }

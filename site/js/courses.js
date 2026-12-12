@@ -1,5 +1,5 @@
 // The course views: a level's units, the topic tracks, and search results.
-import { DATA, watched, openUnits, sumDur, countWatched } from "./state.js";
+import { DATA, watched, openUnits, sumDur, countWatched, levelDone } from "./state.js";
 import { esc, fmtDur, fmtHours, pct, splitTitle } from "./util.js";
 import { icon, levelMark } from "./icons.js";
 import { bulkRow, bulkMenu } from "./bulk.js";
@@ -71,7 +71,7 @@ export function renderLevel(level) {
   // data-level: playing or ticking a lesson here makes this the level being studied (state.js, setStudying)
   return `<div data-level="${esc(level.key)}"><div class="level-head">
       <div class="level-head-main">
-        <h2 class="level-title"><span class="level-badge">${levelMark(level, DATA.levels.indexOf(level) + 1)}</span>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
+        <h2 class="level-title"><span class="level-badge${levelDone(level) ? " done" : ""}">${levelMark(level, DATA.levels.indexOf(level) + 1)}</span>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
         <span class="stats">${level.units.length} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched
           <a class="map-link" href="#map">${icon("map")}View on the map</a></span>
       </div>

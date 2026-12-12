@@ -28,10 +28,15 @@ function loadWatched() {
 export const watched = new Set(loadWatched());
 export const save = () => localStorage.setItem(STORE, JSON.stringify([...watched]));
 
+/** The key of the level last studied, or null. */
+export function getStudying() {
+  try { return localStorage.getItem(STUDYING); } catch { return null; }
+}
+
 /**
  * Remember the level being studied: called when a lesson is played or ticked from a level page, a map
  * station or the home page's Continue card (not from a topic track or search, even for a lesson that is
- * also on a level's path).
+ * also on a level's path), and on import when this browser has none.
  * @param {string} key
  */
 export function setStudying(key) {
@@ -47,8 +52,7 @@ export function setStudying(key) {
 export function studyLevel() {
   const unfinished = DATA.levels.map((l) => ({ l, ids: l.units.flatMap((u) => u.videos) }))
     .filter(({ ids }) => countWatched(ids) < ids.length);
-  let saved = null;
-  try { saved = localStorage.getItem(STUDYING); } catch { /* as above */ }
+  const saved = getStudying();
   return (unfinished.find(({ l }) => l.key === saved) || unfinished.find(({ ids }) => countWatched(ids) > 0) || unfinished[0])?.l;
 }
 
@@ -65,6 +69,8 @@ export const pending = { unit: null, cat: null };
 export const sumDur = (ids) => ids.reduce((t, id) => t + (DATA.videos[id]?.duration || 0), 0);
 /** @param {string[]} ids */
 export const countWatched = (ids) => ids.filter((id) => watched.has(id)).length;
+/** Every lesson of the level's path is watched: its piece is shown filled in. @param {Level} l */
+export const levelDone = (l) => l.units.every((u) => u.videos.every((id) => watched.has(id)));
 
 let renderer = () => {};
 /** @param {() => void} fn */

@@ -67,12 +67,13 @@ const LEVEL_PIECE = { elementary: "pawn", beginner: "knight", improver: "bishop"
 export const levelMark = (level, n, cls = "") => (LEVEL_PIECE[level.key] ? piece(LEVEL_PIECE[level.key], cls) : `${n}`);
 
 /**
- * A level's marker inside an SVG drawing: a disc with the piece (or the number) in it, centred on (cx, cy).
- * @param {Level} level @param {number} n @param {number} cx @param {number} cy @param {number} r
+ * A level's marker inside an SVG drawing: a disc with the piece (or the number) in it, centred on (cx, cy);
+ * filled in when the level is complete, as everywhere a level's piece is shown.
+ * @param {Level} level @param {number} n @param {number} cx @param {number} cy @param {number} r @param {boolean} done
  */
-export function levelMarkSvg(level, n, cx, cy, r) {
+export function levelMarkSvg(level, n, cx, cy, r, done) {
   const name = LEVEL_PIECE[level.key];
-  return `<g class="level-mark"><circle class="lm-disc" cx="${cx}" cy="${cy}" r="${r}"/>${name
+  return `<g class="level-mark${done ? " done" : ""}"><circle class="lm-disc" cx="${cx}" cy="${cy}" r="${r}"/>${name
     ? pieceAt(name, cx, cy, r * 1.3) : `<text x="${cx}" y="${cy + 4}">${n}</text>`}</g>`;
 }
 

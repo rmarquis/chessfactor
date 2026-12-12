@@ -1,5 +1,5 @@
 // The progress menu (header, upper right): the watched count, a backup hint, export and import.
-import { watched, save, rerender } from "./state.js";
+import { DATA, watched, save, rerender, getStudying, setStudying } from "./state.js";
 import { ui } from "./util.js";
 import { icon } from "./icons.js";
 
@@ -54,6 +54,8 @@ function flash(msg, isError = false) {
 function exportProgress() {
   /** @type {ProgressFile} */
   const data = { app: "chess-learning-paths", version: 1, exported: new Date().toISOString(), watched: [...watched].sort() };
+  const studying = getStudying();
+  if (studying) data.studying = studying;
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: "application/json" }));
   const a = Object.assign(document.createElement("a"), { href: url, download: `chess-paths-progress-${data.exported.slice(0, 10)}.json` });
   document.body.append(a); a.click(); a.remove();
@@ -75,6 +77,9 @@ async function importProgress(file) {
     const valid = ids.filter((id) => typeof id === "string" && VIDEO_ID.test(id));
     const added = valid.filter((id) => !watched.has(id));
     added.forEach((id) => watched.add(id));
+    // the level being studied: taken from the file only when this browser has none (existing progress is kept)
+    const st = data?.studying;
+    if (!getStudying() && typeof st === "string" && DATA.levels.some((l) => l.key === st)) setStudying(st);
     save(); rerender();
     flash(`Imported ${valid.length} lessons (${added.length} new). Existing progress was kept.`);
   } catch (err) {
