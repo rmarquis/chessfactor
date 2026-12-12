@@ -4,26 +4,21 @@
   To regenerate it, screenshot this page at exactly 1200x630, e.g. with Edge or Chrome:
     msedge --headless=new --hide-scrollbars --window-size=1200,630 --screenshot=site/og-image.png scripts/og_image.html
   (give the browser this file's absolute path or a file:// URL). Dark, like the home page's opening band;
-  the fonts come from site/fonts.
+  the system UI font, as on the site.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <style>
-  @font-face { font-family: "Space Grotesk"; src: url(../site/fonts/space-grotesk.woff2) format("woff2"); font-weight: 300 700; }
-  @font-face { font-family: "JetBrains Mono"; src: url(../site/fonts/jetbrains-mono.woff2) format("woff2"); font-weight: 100 800; }
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
-  body { background: #14161b; color: #f3f4f6; font-family: "Space Grotesk", system-ui, sans-serif; position: relative; }
+  body { background: #14161b; color: #f3f4f6; font-family: system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif; position: relative; }
   .metro { position: absolute; inset: 0; mask-image: linear-gradient(to right, transparent 48%, #000 70%); }   /* fading out towards the text */
   .text { position: absolute; left: 84px; top: 84px; width: 620px; }
   .logo { width: 112px; height: 112px; display: block; margin-bottom: 40px; }
-  .label { display: flex; align-items: center; gap: 14px; margin: 0 0 22px; font: 500 19px "JetBrains Mono", monospace;
-    text-transform: uppercase; letter-spacing: .1em; color: #9a9da6; }
-  .label::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #f0b429; }
-  h1 { margin: 0; font-size: 84px; line-height: .98; letter-spacing: -.045em; font-weight: 700; }
+  h1 { margin: 0; font-size: 80px; line-height: 1; letter-spacing: -.03em; font-weight: 700; }
   p { margin: 24px 0 0; font-size: 28px; line-height: 1.35; color: #b4b7bf; letter-spacing: -.01em; }
-  .facts { margin-top: 30px; font: 500 18px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: .08em; color: #9a9da6; }
-  .facts span + span::before { content: "/"; margin: 0 14px; opacity: .5; }
+  .facts { margin-top: 26px; font-size: 22px; color: #9a9da6; }
+  .facts span + span::before { content: "·"; margin: 0 12px; }
 </style>
 </head>
 <body>
@@ -56,9 +51,8 @@
       <circle cx="6" cy="26" r="3.4" fill="#1a1b1f" stroke="#eceef3" stroke-width="2.2"/>
       <circle cx="16" cy="6" r="3.4" fill="#1a1b1f" stroke="#eceef3" stroke-width="2.2"/>
     </svg>
-    <div class="label">From pawn to queen.</div>
-    <h1>Chess Learning<br>Paths</h1>
-    <p>ChessFactor's curriculum, rebuilt from its YouTube lessons.</p>
+    <h1>From pawn<br>to queen.</h1>
+    <p>Chess Learning Paths: ChessFactor's YouTube lessons, put in order.</p>
     <div class="facts"><span>up to 1600+</span><span>518 lessons</span><span>13 titled coaches</span></div>
   </div>
 </body>

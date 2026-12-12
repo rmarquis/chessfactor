@@ -1,4 +1,4 @@
-// Home: the landing page. A dark band with the headline over faint metro lines, three ways in (continue or
+// Home: the landing page. A dark band with the headline beside faint metro lines, three ways in (continue or
 // start, the map, the topic tracks) and a level chooser. Kept short on purpose; the header stays above it.
 import { DATA, watched, countWatched } from "./state.js";
 import { $, closest, esc, pct, splitTitle } from "./util.js";
@@ -33,8 +33,8 @@ function nextLesson() {
   return unit && id ? { level: cur.l, unit, id, started: countWatched(cur.ids) > 0 } : null;
 }
 
-// Behind the headline: metro lines in the map's theme colours (the drawing of the link preview image,
-// scripts/og_image.html), with a light running along each line now and then.
+// Beside the headline: metro lines in the map's theme colours (the drawing of the link preview image,
+// scripts/og_image.html). Still: nothing moves on the home page.
 const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
   <g class="home-metro-lines">
     <path style="--c:var(--t1)" d="M760 -20 V140 L860 240 H1300"/>
@@ -43,14 +43,6 @@ const METRO = `<svg class="home-metro" viewBox="550 80 705 470" preserveAspectRa
     <path style="--c:var(--t7)" d="M860 650 V560 L960 470 H1300"/>
     <path style="--c:var(--t8)" d="M1160 -20 V160 L1060 270"/>
     <path style="--c:var(--t4)" d="M700 470 H620 L560 530 V650"/>
-  </g>
-  <g class="home-metro-trains">
-    <path style="--delay:0.0s" pathLength="1000" d="M760 -20 V140 L860 240 H1300"/>
-    <path style="--delay:-2.3s" pathLength="1000" d="M700 650 V470 L800 370 H960 L1060 270 V-20"/>
-    <path style="--delay:-4.6s" pathLength="1000" d="M1300 520 H1000 L900 420 V280 L860 240"/>
-    <path style="--delay:-6.9s" pathLength="1000" d="M860 650 V560 L960 470 H1300"/>
-    <path style="--delay:-9.2s" pathLength="1000" d="M1160 -20 V160 L1060 270"/>
-    <path style="--delay:-11.5s" pathLength="1000" d="M700 470 H620 L560 530 V650"/>
   </g>
   <g class="home-metro-st">
     <circle cx="760" cy="140" r="11"/><circle class="ix" cx="860" cy="240" r="15"/><circle cx="1000" cy="240" r="11"/>
@@ -83,7 +75,7 @@ export function renderHome() {
     const ids = pathIds(l), done = countWatched(ids);
     return `<a class="home-level" href="#${l.key}">
       <span class="home-level-n">${levelMark(l, i + 1)}</span>
-      <span class="home-level-k">${String(i + 1).padStart(2, "0")}</span><strong>${esc(l.name)}</strong><span class="home-level-rating">${esc(l.rating)}</span>
+      <strong>${esc(l.name)}</strong><span class="home-level-rating">${esc(l.rating)}</span>
       ${LEVEL_BLURB[l.key] ? `<span class="home-level-blurb">${esc(LEVEL_BLURB[l.key])}</span>` : ""}
       ${done ? `<span class="bar" title="${pct(done, ids.length)}% watched"><span style="width:${pct(done, ids.length)}%"></span></span>` : ""}</a>`;
   }).join("");
@@ -91,9 +83,8 @@ export function renderHome() {
   return `<div class="home">
     <div class="home-hero">${METRO}
       <div class="home-hero-text">
-        <p class="label home-eyebrow">ChessFactor's YouTube curriculum, rebuilt</p>
         <h2 class="home-title">From pawn to queen.</h2>
-        <p class="home-sub">Stop playing random moves. Follow a plan.</p>
+        <p class="home-sub">ChessFactor's free YouTube lessons, put in order: follow a plan instead of playing random moves.</p>
         <p class="home-facts"><span>${DATA.levels.length} levels</span>${top ? `<span>up to ${esc(top)}</span>` : ""}<span>${all.length} lessons</span><span>${coaches.size} titled coaches</span></p>
       </div>
     </div>
@@ -102,7 +93,7 @@ export function renderHome() {
       <a class="home-card" href="#map">${icon("map")}<strong>Explore the map</strong><span>Every unit at a glance</span></a>
       <a class="home-card" href="#topics">${icon("list")}<strong>Topic tracks</strong><span>Openings, endgames and more</span></a>
     </div>
-    <h2 class="home-h" id="home-levels"><span class="label">${DATA.levels.length} levels, ${DATA.levels.reduce((n, l) => n + l.units.length, 0)} units</span>Choose your level</h2>
+    <h2 class="home-h" id="home-levels">Choose your level <small>${DATA.levels.length} levels, ${DATA.levels.reduce((n, l) => n + l.units.length, 0)} units</small></h2>
     <div class="home-levels">${levels}</div>
   </div>`;
 }
