@@ -1,7 +1,7 @@
 // The map: three views of the same graph. A city metro map (themes are lines, units are stations, levels
 // are districts, units with secondary themes are interchanges), a line map (the x axis is the study order)
 // and the original grid of themes x levels.
-import { DATA, watched, openUnits, pending, sumDur, countWatched, rerender } from "./state.js";
+import { DATA, watched, openUnits, pending, sumDur, countWatched, rerender, studyLevel } from "./state.js";
 import { ui, $, closest, esc, fmtHours, pct } from "./util.js";
 import { videoRow, TOPIC_ORDER } from "./courses.js";
 import { bulkRow } from "./bulk.js";
@@ -82,13 +82,11 @@ function metroLayout(z = zoomOf()) {
     line: (t) => stations.filter((s) => s.lines.includes(t)) };
 }
 
-// The station to study next: in the level you are working on (the last one started and not finished,
-// else the first unfinished), the first unit with an unwatched lesson.
+// The station to study next: in the level being studied (studyLevel, as the home page's Continue), the
+// first unit with an unwatched lesson.
 /** @param {MapLayout} L @returns {Station | undefined} */
 function nextStation(L) {
-  const lv = DATA.levels.map((l) => ({ l, ids: l.units.flatMap((u) => u.videos) }));
-  const started = lv.filter(({ ids }) => countWatched(ids) > 0 && countWatched(ids) < ids.length);
-  const cur = (started[started.length - 1] || lv.find(({ ids }) => countWatched(ids) < ids.length))?.l;
+  const cur = studyLevel();
   return cur && L.stations.find((s) => s.level === cur && s.done < s.total);
 }
 
@@ -477,7 +475,7 @@ function metroPanel(s, L) {
     ? `<button class="nav" data-st="${esc(x.key)}"><small>${dir === -1 ? "← " : ""}${esc(label)}${dir === 1 ? " →" : ""}</small>${esc(x.u.title)}<em>${esc(x.level.name)}</em></button>`
     : `<span class="nav none"></span>`;
   const nextId = s.u.videos.find((id) => !watched.has(id));
-  return `<aside class="metro-panel" style="--c:${themeColor(s.theme)}" aria-label="Unit details">
+  return `<aside class="metro-panel" data-level="${esc(s.level.key)}" style="--c:${themeColor(s.theme)}" aria-label="Unit details">
     <div class="mp-head">
       <span class="mp-theme">${s.lines.map((k) => `<span class="swatch" style="--c:${themeColor(k)}"></span>`).join("")}
         ${s.lines.length > 1 ? `Interchange · ${s.lines.map((k) => esc(themeName(k))).join(" & ")}` : `${esc(themeName(s.theme))} line`}</span>

@@ -68,7 +68,8 @@ export function renderLevel(level) {
   const done = countWatched(all);
   const units = level.units.map((u, i) =>
     unitBlock(`${level.key}:${i}`, { mark: `${u.seq}`, kicker: `Unit ${u.seq}`, title: u.title }, "", u.videos, nextId)).join("");
-  return `<div class="level-head">
+  // data-level: playing or ticking a lesson here makes this the level being studied (state.js, setStudying)
+  return `<div data-level="${esc(level.key)}"><div class="level-head">
       <div class="level-head-main">
         <h2 class="level-title"><span class="level-badge">${levelMark(level, DATA.levels.indexOf(level) + 1)}</span>${esc(level.name)} <small class="stats">· rating ${esc(level.rating)}</small></h2>
         <span class="stats">${level.units.length} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched
@@ -77,7 +78,7 @@ export function renderLevel(level) {
       <span class="level-go">${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete</strong>`}</span>
     </div>
     <div class="level-bar-row"><div class="bar level-bar"><span style="width:${pct(done, all.length)}%"></span></div>${bulkMenu(all, level.name)}</div>
-    ${units}`;
+    ${units}</div>`;
 }
 
 /** The topic categories, in order, with their icons. @type {[string, import("./icons.js").IconName][]} */

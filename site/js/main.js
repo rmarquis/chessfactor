@@ -1,6 +1,6 @@
 // Entry point: routing (home, #map, #<level>, #topics, #about, or a search), page-wide events, and
 // loading data/paths.json.
-import { DATA, setData, watched, save, openUnits, pending, countWatched, setRenderer, rerender } from "./state.js";
+import { DATA, setData, watched, save, openUnits, pending, countWatched, setRenderer, rerender, setStudying } from "./state.js";
 import { ui, $, closest, esc, pct } from "./util.js";
 import { renderLevel, renderTopics, renderSearch } from "./courses.js";
 import { renderMap, metroBeforeRender, metroAfterRender, initMap } from "./map.js";
@@ -82,6 +82,8 @@ function initEvents() {
     const p = closest(e, "[data-play]");
     const id = p?.dataset.play;
     if (!p || !id) return;
+    const lvl = p.closest("[data-level]")?.getAttribute("data-level");
+    if (lvl) setStudying(lvl);
     const ids = p.hasAttribute("data-continue")
       ? DATA.levels.find((l) => l.key === currentRoute())?.units.flatMap((u) => u.videos) ?? []
       : (p.closest("[data-queue]")?.getAttribute("data-queue") || "").split(",").filter(Boolean);
@@ -92,6 +94,8 @@ function initEvents() {
     if (t instanceof HTMLInputElement && t.matches('ol.videos input[type="checkbox"]')) {
       const id = t.closest("li")?.dataset.id;
       if (!id) return;
+      const lvl = t.closest("[data-level]")?.getAttribute("data-level");
+      if (lvl && t.checked) setStudying(lvl);
       t.checked ? watched.add(id) : watched.delete(id);
       save(); rerender();
     }

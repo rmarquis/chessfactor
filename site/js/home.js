@@ -1,6 +1,6 @@
 // Home: the landing page. A dark band with the headline beside faint metro lines, three ways in (continue or
 // start, the map, the topic tracks) and a level chooser. Kept short on purpose; the header stays above it.
-import { DATA, watched, countWatched } from "./state.js";
+import { DATA, watched, countWatched, studyLevel } from "./state.js";
 import { $, closest, esc, pct, splitTitle } from "./util.js";
 import { icon as ico, levelMark, pieceAt } from "./icons.js";
 
@@ -19,18 +19,13 @@ const LEVEL_BLURB = {
 /** @param {Level} l the lessons of a level's path */
 const pathIds = (l) => l.units.flatMap((u) => u.videos);
 
-/**
- * The lesson to watch next: in the level being studied (the last one started and not finished, else the
- * first unfinished), the first unwatched lesson. Same rule as the map's "Where am I?".
- */
+/** The lesson to watch next: in the level being studied (studyLevel, as the map's "Where am I?"), the first unwatched one. */
 function nextLesson() {
-  const lv = DATA.levels.map((l) => ({ l, ids: pathIds(l) }));
-  const started = lv.filter(({ ids }) => countWatched(ids) > 0 && countWatched(ids) < ids.length);
-  const cur = started[started.length - 1] || lv.find(({ ids }) => countWatched(ids) < ids.length);
-  if (!cur) return null;
-  const unit = cur.l.units.find((u) => u.videos.some((id) => !watched.has(id)));
+  const level = studyLevel();
+  if (!level) return null;
+  const unit = level.units.find((u) => u.videos.some((id) => !watched.has(id)));
   const id = unit?.videos.find((id) => !watched.has(id));
-  return unit && id ? { level: cur.l, unit, id, started: countWatched(cur.ids) > 0 } : null;
+  return unit && id ? { level, unit, id, started: countWatched(pathIds(level)) > 0 } : null;
 }
 
 // Beside the headline: metro lines in the map's theme colours (the drawing of the link preview image,
@@ -65,7 +60,7 @@ export function renderHome() {
 
   // 1. continue where you left off, or start
   const go = next?.started
-    ? `<button class="home-card primary" data-play="${esc(next.id)}" data-queue="${esc(next.level.units.flatMap((u) => u.videos).join(","))}">
+    ? `<button class="home-card primary" data-level="${esc(next.level.key)}" data-play="${esc(next.id)}" data-queue="${esc(next.level.units.flatMap((u) => u.videos).join(","))}">
         ${icon("play")}<strong>Continue</strong>
         <span>${esc(next.level.name)} · ${esc(next.unit.title)}</span>
         <small>Next: ${esc(splitTitle(DATA.videos[next.id]).main)}</small></button>`

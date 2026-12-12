@@ -1,6 +1,7 @@
 // Shared state: the loaded data, the watched lessons, which units are open, and a way to re-render.
 
 const STORE = "chesspaths.watched.v1";
+const STUDYING = "chesspaths.studying.v1";   // the key of the level last studied, see studyLevel()
 
 /** data/paths.json. Loaded once at start-up, before the first render, so every view can rely on it. */
 export let DATA = /** @type {PathsData} */ (/** @type {unknown} */ (null));
@@ -26,6 +27,30 @@ function loadWatched() {
 /** Ids of the watched lessons, saved in this browser. @type {Set<string>} */
 export const watched = new Set(loadWatched());
 export const save = () => localStorage.setItem(STORE, JSON.stringify([...watched]));
+
+/**
+ * Remember the level being studied: called when a lesson is played or ticked from a level page, a map
+ * station or the home page's Continue card (not from a topic track or search, even for a lesson that is
+ * also on a level's path).
+ * @param {string} key
+ */
+export function setStudying(key) {
+  try { localStorage.setItem(STUDYING, key); } catch { /* storage full or blocked: fall back to the rule below */ }
+}
+
+/**
+ * The level being studied, for the home page's Continue and the map's "Where am I?": the level last
+ * studied while it is unfinished; else the first level started and not finished; else the first
+ * unfinished one. Undefined when every level is complete.
+ * @returns {Level | undefined}
+ */
+export function studyLevel() {
+  const unfinished = DATA.levels.map((l) => ({ l, ids: l.units.flatMap((u) => u.videos) }))
+    .filter(({ ids }) => countWatched(ids) < ids.length);
+  let saved = null;
+  try { saved = localStorage.getItem(STUDYING); } catch { /* as above */ }
+  return (unfinished.find(({ l }) => l.key === saved) || unfinished.find(({ ids }) => countWatched(ids) > 0) || unfinished[0])?.l;
+}
 
 /** Keys of the unit cards the user has expanded. @type {Set<string>} */
 export const openUnits = new Set();
