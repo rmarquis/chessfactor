@@ -36,7 +36,7 @@ export function renderMap() {
   const modes = (/** @type {MapMode[]} */ (Object.keys(MAP_MODES))).filter((m) => m !== "city" || DATA.metro);
   const toggle = `<div class="segctl" role="group" aria-label="Map style">${modes.map((m) =>
     `<button class="${mode === m ? "on" : ""}" data-map-mode="${m}">${MAP_MODES[m][0]}</button>`).join("")}</div>`;
-  return `<div class="level-head"><h2 class="page-title"><span class="page-badge">${icon("map")}</span>Map</h2>
+  return `<div class="level-head"><h2>Map</h2>
       <span class="stats">${MAP_MODES[mode][1]}</span>
       <span class="spacer"></span>${toggle}</div>` +
     (mode === "city" ? renderCity() : mode === "metro" ? renderMetro() : renderGrid());
@@ -481,14 +481,14 @@ function metroPanel(s, L) {
     <div class="mp-head">
       <span class="mp-theme">${s.lines.map((k) => `<span class="swatch" style="--c:${themeColor(k)}"></span>`).join("")}
         ${s.lines.length > 1 ? `Interchange · ${s.lines.map((k) => esc(themeName(k))).join(" & ")}` : `${esc(themeName(s.theme))} line`}</span>
-      <button class="icon" data-metro="close" aria-label="Close">✕</button>
+      <button class="icon" data-metro="close" aria-label="Close">${icon("x")}</button>
     </div>
     <div class="mp-kicker">${esc(s.level.name)} · Unit ${esc(s.u.seq)}</div>
     <h3>${esc(s.u.title)}</h3>
     <div class="mp-stats">${s.done}/${s.total} watched · ${fmtHours(sumDur(s.u.videos))}</div>
     <div class="bar"><span style="width:${pct(s.done, s.total)}%"></span></div>
     <div class="mp-actions">
-      ${nextId ? `<button data-play="${esc(nextId)}" data-queue="${esc(s.u.videos.join(","))}">${s.done ? "Continue" : "Start"}</button>` : "<strong>Unit complete ✓</strong>"}
+      ${nextId ? `<button data-play="${esc(nextId)}" data-queue="${esc(s.u.videos.join(","))}">${s.done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Unit complete</strong>`}
       <a href="#${s.level.key}" data-goto-unit="${esc(s.key)}">Open in ${esc(s.level.name)}</a>
     </div>
     ${bulkRow(s.u.videos)}
@@ -524,7 +524,7 @@ function renderGrid() {
       nextUnit.get(lvl.key) === i && "next"].filter(Boolean).join(" ");
     return `<a class="${cls}" href="#${lvl.key}" data-unit="${esc(`${lvl.key}:${i}`)}"
         title="${esc(`${lvl.name} · Unit ${num} · ${done}/${total} watched`)}">
-      <span class="chip-num">${esc(num)}</span><span class="chip-title">${esc(u.title)}</span>
+      <span class="chip-num">${esc(num)}</span><span class="chip-title">${esc(u.title)}${done === total ? icon("check", "chip-check") : ""}</span>
       <span class="bar"><span style="width:${pct(done, total)}%"></span></span></a>`;
   };
   const rows = themes.map((t) => {

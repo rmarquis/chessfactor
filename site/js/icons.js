@@ -8,6 +8,7 @@ const PATHS = {
   map: `<path d="M5 18V8l4-4h6"/><path d="M5 12h9l5 5"/><circle cx="5" cy="18" r="2.2" fill="var(--card)"/><circle cx="15" cy="4" r="2.2" fill="var(--card)"/><circle cx="19" cy="17" r="2.2" fill="var(--card)"/>`,
   list: `<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor"/>`,
   check: `<path d="M4.5 12.5l5 5L19.5 7"/>`,
+  x: `<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>`,
   chevron: `<path d="M9 5.5l6.5 6.5L9 18.5"/>`,
   dots: `<circle cx="5.5" cy="12" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="18.5" cy="12" r="1.4" fill="currentColor"/>`,
   undo: `<path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>`,

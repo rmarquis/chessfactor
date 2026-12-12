@@ -54,6 +54,7 @@ h1 { margin: 0; font-size: 1rem; font-weight: 650; white-space: nowrap; }
   background: radial-gradient(closest-side, var(--in) 80%, transparent 82%), conic-gradient(var(--accent) var(--p), var(--line) 0); }
 .tab-level:hover .tab-piece { --in: var(--grey-soft); }
 .tab-level[aria-current] .tab-piece { --in: var(--accent-soft); }
+.tab-level.complete .tab-piece { --in: var(--accent); color: var(--accent-ink); }   /* the level is complete: its piece is filled in */
 .tab-piece .piece { width: 17px; height: 17px; }
 .tab-page .ico { width: 17px; height: 17px; }
 .search { flex: none; display: flex; align-items: center; gap: 6px; width: 220px; height: 34px; padding: 0 8px 0 10px;
@@ -92,11 +93,6 @@ main.wrap { padding-top: 32px; padding-bottom: 24px; }   /* .wrap would otherwis
 .level-badge .piece { width: 68%; height: 68%; }
 .level-title { display: flex; align-items: baseline; gap: 10px; }
 .level-title .level-badge { align-self: center; font-size: 1.1rem; }
-/* Map and Topic tracks: their tab's line icon in a soft disc, quieter than a level's piece */
-.page-title { display: flex; align-items: center; gap: 10px; }
-.page-badge { display: inline-grid; place-items: center; width: 1.65rem; height: 1.65rem; border-radius: 50%; flex: none;
-  background: var(--accent-soft); color: var(--ink); font-size: 1.1rem; }
-.page-badge .ico { width: 62%; height: 62%; vertical-align: 0; }
 .level-mark .lm-disc { fill: var(--accent); }
 .level-mark svg { fill: var(--accent-ink); }
 .level-mark text { fill: var(--accent-ink); font-size: 13px; font-weight: 800; text-anchor: middle; }
@@ -141,7 +137,6 @@ details.unit > summary::-webkit-details-marker { display: none; }
 details.unit[open] > summary .unit-chev { transform: rotate(90deg); }
 details.unit > summary:hover .unit-chev { color: var(--ink); }
 .unit-note { margin: 0 18px 8px; color: var(--muted); font-size: .85rem; }
-.complete .unit-title::after { content: " ✓"; color: var(--accent); }
 /* the progress ring, like a map station: filled when the unit is complete, gold around the unit to study next */
 .ring { flex: none; width: 40px; height: 40px; }
 .ring-track { fill: var(--card); stroke: var(--grey-soft); stroke-width: 3.5; }
@@ -204,6 +199,13 @@ ol.videos input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--
 h3.cat { margin: 32px 0 10px; font-size: 1.05rem; font-weight: 650; display: flex; align-items: center; gap: 8px; }
 h3.cat .ico { width: 18px; height: 18px; color: var(--accent); }
 .empty { color: var(--muted); padding: 24px 0; }
+/* topic tracks: one bordered list per category, rows split by hairlines (denser than separate cards) */
+.unit-list { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.unit-list details.unit { margin: 0; border: none; border-radius: 0; }
+.unit-list details.unit + details.unit { border-top: 1px solid var(--line); }
+.unit-list details.unit > summary { padding-top: 10px; padding-bottom: 10px; }
+.unit-list details.unit > summary:hover { background: color-mix(in srgb, var(--card) 70%, var(--bg)); }
+.unit-list details.unit.current { box-shadow: inset 3px 0 0 var(--hi); }
 
 .foot { color: var(--muted); font-size: .85rem; padding-bottom: 32px; }
 
@@ -213,9 +215,11 @@ h3.cat .ico { width: 18px; height: 18px; color: var(--accent); }
   border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--muted); }
 .gh-link:hover { color: var(--ink); border-color: var(--muted); }
 .gh-link svg { width: 16px; height: 16px; }
-.progress-btn { background: transparent; color: var(--muted); border-color: var(--line); font-size: .85rem; height: 34px;
+.progress-btn { display: inline-flex; align-items: center; background: transparent; color: var(--muted); border-color: var(--line); font-size: .85rem; height: 34px;
   padding: 0 12px; position: relative; white-space: nowrap; }
 .progress-btn:hover:not(:disabled), .progress-btn[aria-expanded="true"] { color: var(--ink); border-color: var(--muted); background: transparent; }
+#progress-count { display: inline-flex; align-items: center; gap: 5px; }
+#progress-count .ico { width: 14px; height: 14px; }
 .hint-dot { position: absolute; top: -2px; right: -2px; width: 9px; height: 9px; border-radius: 50%;
   background: var(--hi); box-shadow: 0 0 0 2px var(--card); }
 .progress-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 10; width: min(300px, calc(100vw - 32px));
@@ -273,7 +277,7 @@ dialog#player::backdrop { background: rgb(10 11 15 / .72); }
 .chip .bar { grid-column: 1 / 3; height: 3px; margin-top: 4px; }
 .chip.started { border-color: var(--accent); }
 .chip.complete { background: var(--accent-soft); border-color: var(--accent); }
-.chip.complete .chip-title::after { content: " ✓"; color: var(--accent); }
+.chip-check { width: 12px; height: 12px; margin-left: 4px; vertical-align: -1px; color: var(--accent); }
 .chip.next { box-shadow: 0 0 0 2px var(--hi); }
 .map-legend { display: flex; flex-wrap: wrap; gap: 8px; margin: -6px 0 14px; }
 .map-legend .chip { display: inline-block; padding: 2px 10px; font-size: .75rem; }
@@ -493,8 +497,10 @@ h3.cat .pl { font-size: .8rem; font-weight: 400; margin-left: 8px; }
   background: var(--card); padding: 14px 20px; transition: background .15s; }
 .home-level:hover, .home-level:focus-visible { background: color-mix(in srgb, var(--card) 70%, var(--bg)); }
 .home-level:focus-visible { outline-offset: -2px; }
+/* a level's piece: on a soft disc, filled in once the level is complete (as in the header's level tabs) */
 .home-level-n { grid-row: span 2; align-self: center; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
-  background: var(--accent); color: var(--accent-ink); font-size: .8rem; font-weight: 800; }
+  background: var(--accent-soft); color: var(--ink); font-size: .8rem; font-weight: 800; }
+.home-level-n.done { background: var(--accent); color: var(--accent-ink); }
 .home-level-n .piece { width: 23px; height: 23px; }
 .home-level strong { font-size: 1.05rem; font-weight: 600; }
 .home-level-rating { color: var(--muted); font-size: .85rem; }

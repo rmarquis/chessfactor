@@ -71,12 +71,12 @@ export function renderHome() {
         <small>Next: ${esc(splitTitle(DATA.videos[next.id]).main)}</small></button>`
     : next
       ? `<button class="home-card primary" data-home-levels>${icon("play")}<strong>Start learning</strong><span>Pick your level below</span></button>`
-      : `<a class="home-card primary" href="#map">${icon("play")}<strong>All levels complete 🎉</strong><span>Revisit any unit from the map</span></a>`;
+      : `<a class="home-card primary" href="#map">${icon("play")}<strong>All levels complete</strong><span>Revisit any unit from the map</span></a>`;
 
   const levels = DATA.levels.map((l, i) => {
     const ids = pathIds(l), done = countWatched(ids);
     return `<a class="home-level" href="#${l.key}">
-      <span class="home-level-n">${levelMark(l, i + 1)}</span>
+      <span class="home-level-n${done === ids.length ? " done" : ""}">${levelMark(l, i + 1)}</span>
       <strong>${esc(l.name)}</strong><span class="home-level-rating">${esc(l.rating)}</span>
       ${LEVEL_BLURB[l.key] ? `<span class="home-level-blurb">${esc(LEVEL_BLURB[l.key])}</span>` : ""}
       ${done ? `<span class="bar" title="${pct(done, ids.length)}% watched"><span style="width:${pct(done, ids.length)}%"></span></span>` : ""}</a>`;

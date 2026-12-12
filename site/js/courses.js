@@ -74,7 +74,7 @@ export function renderLevel(level) {
         <span class="stats">${level.units.length} units · ${all.length} lessons · ${fmtHours(sumDur(all))} · ${done} watched
           <a class="map-link" href="#map">${icon("map")}View on the map</a></span>
       </div>
-      <span class="level-go">${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete 🎉</strong>`}</span>
+      <span class="level-go">${nextId ? `<button class="with-ico" data-play="${esc(nextId)}" data-continue>${icon("triangle")}${done ? "Continue" : "Start"}</button>` : `<strong class="level-done">${icon("check")}Level complete</strong>`}</span>
     </div>
     <div class="level-bar-row"><div class="bar level-bar"><span style="width:${pct(done, all.length)}%"></span></div>${bulkMenu(all, level.name)}</div>
     ${units}`;
@@ -88,19 +88,20 @@ export function renderTopics() {
   /** @type {Map<string, Topic[]>} */
   const byCat = new Map();
   for (const t of DATA.topics) byCat.set(t.category, [...(byCat.get(t.category) ?? []), t]);
-  return `<div class="level-head"><h2 class="page-title"><span class="page-badge">${icon("list")}</span>Topic tracks</h2>
+  return `<div class="level-head"><h2>Topic tracks</h2>
       <span class="stats">ChessFactor's other playlists, outside the level paths</span></div>` +
     TOPIC_ORDER.map(([c, ic]) => {
       const topics = byCat.get(c);
       if (!topics) return "";
-      return `<h3 class="cat" data-cat="${esc(c)}">${icon(ic)}${esc(c)}</h3>` + topics.map((t) => {
+      // one bordered list per category; each track's ring shows its place in the list, as a unit's shows its number
+      return `<h3 class="cat" data-cat="${esc(c)}">${icon(ic)}${esc(c)}</h3><div class="unit-list">` + topics.map((t, i) => {
         const ids = t.videos.filter((id) => DATA.videos[id]);
         const nextId = ids.find((id) => !watched.has(id));
         const parts = t.title.split("|").map((s) => s.trim()).filter(Boolean);
         const fmt = parts.find((s) => /^[23]D$/.test(s));       // the same course published in 3D and 2D
         const title = parts[0] + (fmt ? ` · ${fmt}` : "") + (t.first_move ? ` (${t.first_move})` : "");
-        return unitBlock(`topic:${t.id}`, { mark: `${ids.length}`, kicker: "", title }, "", ids, openUnits.has(`topic:${t.id}`) ? nextId : null);
-      }).join("");
+        return unitBlock(`topic:${t.id}`, { mark: `${i + 1}`, kicker: "", title }, "", ids, openUnits.has(`topic:${t.id}`) ? nextId : null);
+      }).join("") + `</div>`;
     }).join("");
 }
 
@@ -120,7 +121,7 @@ export function renderSearch(q) {
   if (!hits.length) return `<p class="empty">No lessons match “${esc(q)}”.</p>`;
   const rows = hits.map((v, i) => videoRow(v.id, i + 1, null).replace('<span class="v-sub">',
     `<span class="v-sub">${esc((where.get(v.id) || []).slice(0, 2).join(" · "))} — `)).join("");
-  return `<div class="level-head"><h2 class="with-ico">${icon("search")}${hits.length} lessons</h2><span class="stats">matching “${esc(q)}”</span></div>
+  return `<div class="level-head"><h2>${hits.length} lessons</h2><span class="stats">matching “${esc(q)}”</span></div>
     <details class="unit results" open><summary><span class="unit-head"><span class="unit-title">Results</span></span></summary>
     <ol class="videos" data-queue="${esc(hits.map((v) => v.id).join(","))}">${rows}</ol></details>`;
 }

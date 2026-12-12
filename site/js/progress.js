@@ -1,6 +1,7 @@
 // The progress menu (header, upper right): the watched count, a backup hint, export and import.
 import { watched, save, rerender } from "./state.js";
 import { ui } from "./util.js";
+import { icon } from "./icons.js";
 
 // The last export ({ at: ISO date, ids: [...] }) decides the hint: a dot on the button once enough
 // lessons are not in any export and the last one (if any) is old.
@@ -24,7 +25,7 @@ export function renderProgress() {
   const unsaved = [...watched].filter((id) => !inExport.has(id)).length;
   const days = last ? (Date.now() - Date.parse(last.at)) / 864e5 : Infinity;
   const hint = unsaved >= HINT_MIN_UNSAVED && days >= HINT_MIN_DAYS;
-  ui.progressCount.textContent = `✓ ${watched.size} watched`;
+  ui.progressCount.innerHTML = `${icon("check")}${watched.size} watched`;
   ui.hintDot.hidden = !hint;
   ui.progressBtn.setAttribute("aria-label", `Your progress: ${watched.size} lessons watched${hint ? ", not backed up recently" : ""}`);
   const when = days < 1 ? "today" : days < 2 ? "yesterday" : `${Math.floor(days)} days ago`;

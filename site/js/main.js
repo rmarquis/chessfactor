@@ -36,9 +36,10 @@ function render() {
   // the levels as their pieces, each in a ring of its progress; the current level also shows its name
   ui.tabs.innerHTML = pageTab("map", "map", "Map") + `<span class="tab-levels">`
     + DATA.levels.map((l, i) => {
-      const ids = l.units.flatMap((u) => u.videos), p = pct(countWatched(ids), ids.length);
+      const ids = l.units.flatMap((u) => u.videos), done = countWatched(ids), p = pct(done, ids.length);
       const label = `${l.name} · ${l.rating} · ${p}% watched`;
-      return `<a class="tab-level" href="#${l.key}" ${current(l.key)} title="${esc(label)}" aria-label="${esc(label)}">
+      // a complete level's piece is filled in, as on the home page
+      return `<a class="tab-level${done === ids.length ? " complete" : ""}" href="#${l.key}" ${current(l.key)} title="${esc(label)}" aria-label="${esc(label)}">
         <span class="tab-piece" style="--p:${p}%">${levelMark(l, i + 1)}</span><span class="tab-name">${esc(l.name)}</span></a>`;
     }).join("")
     + `</span>` + pageTab("topics", "list", "Topics")
